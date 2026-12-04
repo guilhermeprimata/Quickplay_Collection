@@ -5,6 +5,7 @@ Validation executed with Node.js syntax checking for every inline JavaScript blo
 | Game | Inline JS blocks | External JS | Pause signal | Restart/New Game signal |
 |---|---:|---:|:---:|:---:|
 | `Nebula_Duel.html` | 11 | 0 | ✅ | ✅ |
+| `a_ultima_represa.html` | 2 | 0 | — | ✅ |
 | `advinhe_o_numero.html` | 2 | 0 | — | ✅ |
 | `alien_threat.html` | 16 | 0 | ✅ | ✅ |
 | `alien_threat_3d.html` | 12 | 0 | ✅ | ✅ |
@@ -17,6 +18,7 @@ Validation executed with Node.js syntax checking for every inline JavaScript blo
 | `domination_wars.html` | 1 | 0 | ✅ | ✅ |
 | `dropworks.html` | 3 | 0 | ✅ | ✅ |
 | `foguetinho.html` | 1 | 0 | — | — |
+| `guerra_das_faccoes.html` | 5 | 0 | ✅ | ✅ |
 | `hover_heroes_25d.html` | 2 | 0 | ✅ | ✅ |
 | `hover_heroes_2d.html` | 1 | 0 | ✅ | ✅ |
 | `hover_heroes_3d.html` | 57 | 0 | ✅ | ✅ |
@@ -29,9 +31,9 @@ Validation executed with Node.js syntax checking for every inline JavaScript blo
 | `memory_genius.html` | 5 | 0 | ✅ | ✅ |
 | `pixel_bomberman.html` | 4 | 0 | ✅ | ✅ |
 | `pixel_joust.html` | 1 | 0 | ✅ | ✅ |
-| `pong.html` | 2 | 0 | ✅ | ✅ |
+| `pong.html` | 21 | 0 | ✅ | ✅ |
 | `psycho_worms.html` | 2 | 0 | ✅ | ✅ |
-| `reef_runner.html` | 1 | 0 | — | ✅ |
+| `reef_runner.html` | 20 | 0 | ✅ | ✅ |
 | `rift_run.html` | 1 | 0 | ✅ | ✅ |
 | `salve_os_gatinhos.html` | 6 | 0 | ✅ | ✅ |
 | `skate_or_die.html` | 1 | 0 | ✅ | ✅ |
@@ -43,7 +45,7 @@ Validation executed with Node.js syntax checking for every inline JavaScript blo
 
 ## Result
 
-- Games checked: **36**
+- Games checked: **38**
 - JavaScript syntax failures: **0**
 - External JavaScript dependencies: **0**
 - Direct Banco do Brasil branding signals: **0**

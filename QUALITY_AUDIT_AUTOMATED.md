@@ -5,11 +5,12 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 | Game | Platform | Native pause | Native restart | Native touch | Touch gap? | Audio | Storage | i18n signal | Bytes |
 |---|---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---:|
 | `Nebula_Duel.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 1280448 |
+| `a_ultima_represa.html` | none | — | ✅ | ✅ | — | ✅ | ✅ | ✅ | 8598761 |
 | `advinhe_o_numero.html` | v2 | — | ✅ | — | ⚠️ | ✅ | ✅ | ✅ | 22428 |
 | `alien_threat.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 551938 |
 | `alien_threat_3d.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 524508 |
 | `atomic_raid.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 363869 |
-| `bow_and_arrow.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 94923 |
+| `bow_and_arrow.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 94917 |
 | `brain_matrix.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 111629 |
 | `campo_minado.html` | v1 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 73963 |
 | `click_speed.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 35680 |
@@ -17,6 +18,7 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 | `domination_wars.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 67573 |
 | `dropworks.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 144991 |
 | `foguetinho.html` | v2 | — | — | ✅ | — | ✅ | ✅ | ✅ | 71237 |
+| `guerra_das_faccoes.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 659793 |
 | `hover_heroes_25d.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 2668863 |
 | `hover_heroes_2d.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 2578531 |
 | `hover_heroes_3d.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 3156819 |
@@ -29,9 +31,9 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 | `memory_genius.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 55024 |
 | `pixel_bomberman.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 35170 |
 | `pixel_joust.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 39531 |
-| `pong.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 51921 |
+| `pong.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 320484 |
 | `psycho_worms.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 6611051 |
-| `reef_runner.html` | v2 | — | ✅ | ✅ | — | ✅ | ✅ | ✅ | 53847 |
+| `reef_runner.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 281487 |
 | `rift_run.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | 158626 |
 | `salve_os_gatinhos.html` | v2 | — | — | ✅ | — | ✅ | ✅ | ✅ | 122409 |
 | `skate_or_die.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 271934 |
@@ -43,8 +45,8 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 
 ## Automated findings
 
-- Platform layer not v2: `alien_threat.html`, `alien_threat_3d.html`, `atomic_raid.html`, `brain_matrix.html`, `campo_minado.html`, `corrida_de_cavalos.html`, `dropworks.html`, `hover_heroes_25d.html`, `hover_heroes_2d.html`, `hover_heroes_3d.html`, `idle_trader.html`, `kombo_blocks.html`, `pixel_joust.html`, `pong.html`, `psycho_worms.html`, `rift_run.html`, `snowball_avalanche.html`, `survive_ninja_mayhem.html`
-- No native pause signal: `advinhe_o_numero.html`, `corrida_de_cavalos.html`, `foguetinho.html`, `jogo_da_velha.html`, `reef_runner.html`, `salve_os_gatinhos.html`, `sudoku.html`, `torre_de_hanoi.html`
+- Platform layer not v2: `a_ultima_represa.html`, `alien_threat.html`, `alien_threat_3d.html`, `atomic_raid.html`, `brain_matrix.html`, `campo_minado.html`, `corrida_de_cavalos.html`, `dropworks.html`, `guerra_das_faccoes.html`, `hover_heroes_25d.html`, `hover_heroes_2d.html`, `hover_heroes_3d.html`, `idle_trader.html`, `kombo_blocks.html`, `pixel_joust.html`, `pong.html`, `psycho_worms.html`, `rift_run.html`, `snowball_avalanche.html`, `survive_ninja_mayhem.html`
+- No native pause signal: `a_ultima_represa.html`, `advinhe_o_numero.html`, `corrida_de_cavalos.html`, `foguetinho.html`, `jogo_da_velha.html`, `salve_os_gatinhos.html`, `sudoku.html`, `torre_de_hanoi.html`
 - No native restart/new-game signal: `foguetinho.html`, `salve_os_gatinhos.html`, `sudoku.html`
 - Canvas + keyboard but no native touch signal: `advinhe_o_numero.html`
 
@@ -90,6 +92,39 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 - `L1260: const currentLevelRef = (0, react_1.useRef)(null);`
 - `L1267: const level = index + 1;`
 - `L1271: const levelData = window.SR_LEVELS[level - 1];`
+
+### `a_ultima_represa.html`
+**Control flow signals**
+- No compact control-flow signal detected.
+**Gameplay tuning signals**
+- `L945: float getAlphaHashThreshold( vec3 position ) {`
+- `L950: float pixScale = 1.0 / ( ALPHA_HASH_SCALE * maxDeriv );`
+- `L961: float a = min( lerpFactor, 1.0 - lerpFactor );`
+- `L967: float threshold = ( x < ( 1.0 - a ) )`
+- `L970: return clamp( threshold , 1.0e-6, 1.0 );`
+- `L1006: uniform highp sampler2D batchingTexture;`
+- `L1007: uniform highp usampler2D batchingIdTexture;`
+- `L1074: float phase = 2.0 * PI * OPD * 1.0e-9;`
+- `L1078: vec3 xyz = val * sqrt( 2.0 * PI * var ) * cos( pos * phase + shift ) * exp( - pow2( phase ) * var );`
+- `L1079: xyz.x += 9.7470e-14 * sqrt( 2.0 * PI * 4.5282e+09 ) * cos( 2.2399e+06 * phase + shift[ 0 ] ) * exp( - 4.5282e+09 * pow2( phase ) );`
+- `L1118: return max( I, vec3( 0.0 ) );`
+- `L1132: vec3 vSigmaX = normalize( dFdx( surf_pos.xyz ) );`
+- `L1136: vec3 R2 = cross( vN, vSigmaX );`
+- `L1137: float fDet = dot( vSigmaX, R1 ) * faceDirection;`
+- `L1227: float max3( const in vec3 v ) { return max( max( v.x, v.y ), v.z ); }`
+- `L1229: highp float rand( const in vec2 uv ) {`
+- `L1230: const highp float a = 12.9898, b = 78.233, c = 43758.5453;`
+- `L1231: highp float dt = dot( uv.xy, vec2( a,b ) ), sn = mod( dt, PI );`
+- `L1238: float maxComponent = max3( abs( v ) );`
+- `L1366: return ENVMAP_MAX_LOD * r * ( 2.0 - r );`
+- `L1395: vec4 envMapColor = textureLod( envMap, envMapRotation * worldNormal, ENVMAP_MAX_LOD );`
+- `L1544: float distanceFalloff = 1.0 / max( pow( lightDistance, decayExponent ), 0.01 );`
+- `L1683: vec3 dxy = max( abs( dFdx( nonPerturbedNormal ) ), abs( dFdy( nonPerturbedNormal ) ) );`
+- `L1685: material.roughness = max( roughnessFactor, 0.045 );`
+- `L1687: material.roughness = min( material.roughness, 1.0 );`
+- `L1712: material.specularColor = min( pow2( ( material.ior - 1.0 ) / ( material.ior + 1.0 ) ) * specularColorFactor, vec3( 1.0 ) ) * specularIntensityFactor;`
+- `L1730: material.clearcoat = saturate( material.clearcoat );	material.clearcoatRoughness = max( material.clearcoatRoughness, 0.045 );`
+- `L1732: material.clearcoatRoughness = min( material.clearcoatRoughness, 1.0 );`
 
 ### `advinhe_o_numero.html`
 **Control flow signals**
@@ -496,6 +531,50 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 - `L245: anomalies.push({x:55+Math.random()*(W-110),y:-r-20,r,vy:64+st*12+Math.random()*20,phase:Math.random()*6.28,spin:(Math.random()<.5?-1:1)*(1.1+Math.random()*1.4),force:115+st*34,life:14});`
 - `L251: radZones.push({x:55+Math.random()*(W-110),y:-r-30,r,vy:70+st*10+Math.random()*18,phase:Math.random()*6.28,tick:.1+Math.random()*.35,life:16});`
 - `L256: emStormT=3.8+st*.75+Math.random()*1.6;emStormCooldown=(st===2?19:st===3?13:8)*(dampenerT>0?1.45:1);`
+
+### `guerra_das_faccoes.html`
+**Control flow signals**
+- `L9: const KEY='ppg_minigames_stats_v1',ID='guerra_das_faccoes';let state='TITLE',last=Date.now(),visible=!document.hidden;`
+- `L12: function tick(){const now=Date.now(),seconds=Math.min(30,(now-last)/1000);last=now;if(state==='PLAYING'&&visible&&seconds>0)save(s=>{s.totalSeconds=(s.totalSeconds||0)+seconds;s.lastPlayed=now})}`
+- `L14: window.__QUICKPLAY__={onScreen(next){tick();if(next==='PLAYING'&&state!=='PLAYING'&&state!=='PAUSED')start();state=next}};`
+- `L2035: constructor(props){super(props);this._hooks=[];this._cursor=0;this._pending=[];this._alive=false;this._needsRerender=false;this.state={tick:0};}`
+- `L3771: if (this.ctx.state === 'suspended') {`
+- `L8404: document.body.dataset.state = 'title';`
+- `L8408: document.body.dataset.state = 'playing';`
+- `L8412: document.body.dataset.state = 'paused';`
+- `L8416: document.body.dataset.state = 'gameover';`
+- `L8809: sim.cat.state = 'alert';`
+- `L8827: sim.cat.state = 'sheltered';`
+- `L8861: sim.cat.state = 'happy';`
+**Gameplay tuning signals**
+- `L6: const preview=new URLSearchParams(location.search).get('preview')==='1';window.__QUICKPLAY_PREVIEW__=preview;`
+- `L9: const KEY='ppg_minigames_stats_v1',ID='guerra_das_faccoes';let state='TITLE',last=Date.now(),visible=!document.hidden;`
+- `L12: function tick(){const now=Date.now(),seconds=Math.min(30,(now-last)/1000);last=now;if(state==='PLAYING'&&visible&&seconds>0)save(s=>{s.totalSeconds=(s.totalSeconds||0)+seconds;s.lastPlayed=now})}`
+- `L15: if(!preview){setInterval(tick,5000);addEventListener('pagehide',tick);document.addEventListener('visibilitychange',()=>{tick();visible=!document.hidden})}`
+- `L2037: _flush(){let tasks=this._pending.splice(0);for(const h of tasks){if(!h.pending)continue;h.pending=false; if(typeof h.cleanup==='function'){try{h.cleanup()}catch(e){console.error('Effect cleanup',e)}};try{const cleanup=h.effect();h.cleanup=typeof cleanup==='function'?cleanup:undefined;}catch(e){console.error('Effect',e)}}}`
+- `L2068: exports.TOWER_MIN_SPACING = 52;`
+- `L2070: exports.CAT_FURY_MIN_FRIENDSHIP = 90;`
+- `L2072: exports.CAT_FURY_COOLDOWN = 28.0;`
+- `L2073: exports.CAT_FURY_RADIUS = 450;`
+- `L2074: exports.CAT_FURY_RANGE_MULT = 1.25;`
+- `L2103: baseDamage: 18,`
+- `L2104: baseRange: 165,`
+- `L2106: turnSpeed: 7.5,`
+- `L2108: maxHp: 120,`
+- `L2119: baseDamage: 72,`
+- `L2120: baseRange: 195,`
+- `L2122: turnSpeed: 3.5,`
+- `L2124: maxHp: 160,`
+- `L2125: splashRadius: 58,`
+- `L2132: role: 'Arco Elétrico · 3 Alvos',`
+- `L2133: description: 'Gerador de alta tensão que dispara raios encadeados atingindo até 3 inimigos próximos e ignorando blindagem física.',`
+- `L2136: baseDamage: 42,`
+- `L2137: baseRange: 155,`
+- `L2139: turnSpeed: 10.0,`
+- `L2141: maxHp: 130,`
+- `L2150: description: 'Bico pressurizado de óleo bruto. Atinge múltiplos alvos à frente e aplica queimadura contínua por 3 segundos.',`
+- `L2153: baseDamage: 14,`
+- `L2154: baseRange: 118,`
 
 ### `hover_heroes_25d.html`
 **Control flow signals**
@@ -941,24 +1020,47 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 
 ### `pong.html`
 **Control flow signals**
-- `L43: let state='menu',last=performance.now(),elapsed=0,serveTimer=.7,mode='ai',difficulty=1,seriesIndex=0,chaos=false,sudden=false,goalPauseTimer=0,goalPending=null;`
-- `L91: function resetAttract(){attract.left.y=H/2-attract.left.h/2;attract.right.y=H/2-attract.right.h/2;attract.left.vy=attract.right.vy=0;attract.ball.x=W/2;attract.ball.y=H/2;attract.ball.vx=(Math.random()<.5?-1:1)*rnd(330,430);attract.ball.vy=rnd(-230,230)}`
-- `L108: const modal=document.querySelector('#modal'),body=document.querySelector('#modalBody');function openModal(h){body.innerHTML=h;modal.classList.add('open')}function closeModal(){modal.classList.remove('open')}modal.addEventListener('click',e=>{if(e.target===modal||e.target.closest('.close'))closeModal()});`
+- `L226: function sdkPause(on){sdkLock=on;on?lock('sdk'):unlock('sdk')}`
+- `L265: const onState=state=>{const value=typeof state==='string'?state:state?.state;if(value==='rewarded')granted=true;if(value==='closed'||value==='failed')finish(value==='closed'&&(!reward||granted))};`
+- `L387: setInterval(()=>{const state=bridge()?.state?.(),active=state==='playing'&&!locks.size&&!document.hidden;trigger.hidden=state==='playing';const aim=cfg.aimReward&&document.getElementById('release-aim');if(aim)aim.hidden=!(ready&&active&&!window.releaseExtendedAim);active?gameplayStart():gameplayStop()},100);`
+- `L410: document.addEventListener('click',event=>{const trigger=event.target.closest?.('button,a,[role="button"]');if(trigger)addWebsiteToNativeAbout(trigger)},true);`
+- `L461: const state=()=>window.QPL?.bridge?.state?.()||'menu';`
+- `L614: let state='menu',last=performance.now(),elapsed=0,serveTimer=.7,mode='ai',difficulty=1,seriesIndex=0,chaos=false,sudden=false,goalPauseTimer=0,goalPending=null;`
+- `L687: available: () => state === 'playing' && mode !== 'pvp' && p2.score >= 3 &&`
+- `L707: function endMatch(winner){state='gameover';saveRecords();window.__neonResultWinner=winner;renderNeonResult(winner)}`
+- `L766: function resetAttract(){attract.left.y=H/2-attract.left.h/2;attract.right.y=H/2-attract.right.h/2;attract.left.vy=attract.right.vy=0;attract.ball.x=W/2;attract.ball.y=H/2;attract.ball.vx=(Math.random()<.5?-1:1)*rnd(330,430);attract.ball.vy=rnd(-230,230)}`
+- `L773: function update(dt){if(state==='between'){`
+- `L791: state='playing';serve(pipelineBetweenScorer==='p1'?-1:1);`
+- `L852: if(state==='menu')neonLabel('#startBtn',neonCopy(11));`
 **Gameplay tuning signals**
-- `L41: const W=960,H=540,WIN=10,BASE=400,MAX=965,BASE_H=122;`
-- `L42: const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),rnd=(a,b)=>a+Math.random()*(b-a),pick=a=>a[(Math.random()*a.length)|0],lerp=(a,b,t)=>a+(b-a)*t;`
-- `L43: let state='menu',last=performance.now(),elapsed=0,serveTimer=.7,mode='ai',difficulty=1,seriesIndex=0,chaos=false,sudden=false,goalPauseTimer=0,goalPending=null;`
-- `L48: const prefs=(()=>{try{return JSON.parse(localStorage.getItem('ppg_platform_prefs_v1'))||{}}catch{return {}}})();let soundOn=prefs.sound!==false,pointerTarget=null;if(prefs.theme==='light')document.body.classList.add('light');`
-- `L50: const mkP=(side,x,color,center)=>({side,x,y:H/2-BASE_H/2,w:18,h:BASE_H,vy:0,score:0,setWins:0,shield:0,meter:0,color,center,fatigue:0,reaction:0,target:H/2,notice:0,distance:0});`
-- `L53: const combo={p1:0,p2:0},comboPeak={p1:0,p2:0},tech={p1:0,p2:0},hitStreak={p1:0,p2:0};`
-- `L54: const stats={p1:{hits:0,perfect:0,center:0,power:0,smart:0,goals:0,shield:0,supers:0,maxCombo:0,maxRally:0,maxSpeed:0},p2:{hits:0,perfect:0,center:0,power:0,smart:0,goals:0,shield:0,supers:0,maxCombo:0,maxRally:0,maxSpeed:0}};`
-- `L55: let rally=0,powerup=null,powerTimer=6,modifier=null,modifierTimer=14,slowmo=0,triple=0;`
-- `L58: const MODS=[{type:'gravity',name:'GRAVITY WAVE',color:'#ff8ad8',dur:9},{type:'magnet',name:'MAGNET CORE',color:'#5effe4',dur:9},{type:'bumpers',name:'NEON BUMPERS',color:'#ffd34d',dur:10},{type:'blackout',name:'BLACKOUT',color:'#a98cff',dur:8},{type:'narrow',name:'NARROW TUNNEL',color:'#ff765d',dur:9}];`
-- `L59: let ac=null,master=null,musicBus=null,sfxBus=null,noise=null,musicStep=0,musicClock=0,morph=.35,morphTarget=.35,morphClock=10;`
-- `L61: function osc(f,d=.07,type='square',v=.12,when=0,bus=sfxBus){if(!soundOn||!audioInit())return;const t=ac.currentTime+when,o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f,t);g.gain.setValueAtTime(Math.max(.0001,v),t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(bus||sfxBus);o.start(t);o.stop(t+d)}`
-- `L68: let runtimeFaults=0;function safeFx(fn,label='fx'){try{return fn()}catch(err){runtimeFaults++;console.warn('Neon Pong non-critical '+label+' error:',err);return null}}`
-- `L69: function mult(side){return Math.min(5,1+Math.floor(Math.max(0,combo[side]-1)/2)*.5)}function score(side,pts,why=''){const m=fx[side].glass>0?2:1;tech[side]+=Math.round(pts*m);if(why&&pts>=150)announce('${side==='p1'?'P1':'P2'} +${Math.round(pts*m)}',why,side==='p1'?'#63edff':'#ffd34d',.7)}`
-- `L81: function reflectBounds(b){const top=arenaTop()+b.r,bot=arenaBottom()-b.r;if(b.y<top&&b.vy<0){b.y=top;b.vy*=-1;osc(150+clamp((b.base-BASE)/(MAX-BASE),0,1)*280,.035,'triangle',.07)}if(b.y>bot&&b.vy>0){b.y=bot;b.vy*=-1;osc(150+clamp((b.base-BASE)/(MAX-BASE),0,1)*280,.035,'triangle',.07)}}`
+- `L25: if(base.getItem(prefix+'removed.'+key)==='1')return null;`
+- `L36: base.removeItem(prefix+key);base.setItem(prefix+'removed.'+key,'1');`
+- `L46: const challengeOffset={alien_threat:0,crystal_xplorer:3,domination_wars:6,neon_pong:9,reef_runner:12,snowball_avalanche:15};`
+- `L48: if(!Object.hasOwn(challengeOffset,id)||!Number.isInteger(index)||index<0||index>2)throw new Error('Unknown progress challenge');`
+- `L52: const goal=config.goals[index],values=config.challengeThresholds?.[index]||[goal,Math.ceil(goal*1.5),goal*2];`
+- `L54: if(metricIndex===undefined||values.length!==3||!values.every(Number.isFinite))throw new Error('Invalid progress criteria');`
+- `L56: const text=metricIndex===2?new Intl.NumberFormat(code,{style:'percent',maximumFractionDigits:2}).format(value/100):new Intl.NumberFormat(code).format(value);`
+- `L62: const progressMetricIndex={alien_threat:0,atomic_raid:0,kombo_blocks:0,skate_or_die:0,snowball_avalanche:0,space_raid_2093:0,crystal_xplorer:1,domination_wars:2,'hipódromo_estelar':3,idle_trader:4,neon_pong:5,reef_runner:6,salve_os_gatinhos:7,survive_ninja_mayhem:8};`
+- `L66: const code=locale(),number=index===2?new Intl.NumberFormat(code,{style:'percent',maximumFractionDigits:2}).format(value/100):new Intl.NumberFormat(code).format(value);`
+- `L100: const platformLocale=(target==='playgama'?playgama()?.platform?.language:null)||yandex?.environment?.i18n?.lang||window.GamePix?.lang?.();`
+- `L238: if(target==='gamedistribution_br'){if(!/^[a-f0-9]{32}$/i.test(cfg.gameId||''))return;window.GD_OPTIONS={gameId:cfg.gameId,onEvent:e=>{if(e.name==='SDK_READY')ready=true;if(e.name==='SDK_GAME_PAUSE')sdkPause(true);if(e.name==='SDK_GAME_START'||e.name==='SDK_ERROR')sdkPause(false)}}}`
+- `L266: const timer=setTimeout(()=>finish(false),90000);sdk.on(event,onState);`
+- `L283: function happyMoment(){if(!ready||!loaded)return;try{if(target==='poki')PokiSDK.happyTime?.(0.7);if(target==='crazygames')CrazyGames.SDK.game.happytime();if(target==='gamepix')GamePix.happyMoment()}catch{}}`
+- `L308: if(cfg.steam){const a=document.createElement('a');a.href=cfg.steam;a.target='_blank';a.rel='noopener noreferrer';a.textContent=copy()[2];d.append(a)}`
+- `L382: setInterval(()=>{button.hidden=!(ready&&!locks.size&&!document.hidden&&nativeReward.available());localizeReward(button,nativeReward)},200);`
+- `L387: setInterval(()=>{const state=bridge()?.state?.(),active=state==='playing'&&!locks.size&&!document.hidden;trigger.hidden=state==='playing';const aim=cfg.aimReward&&document.getElementById('release-aim');if(aim)aim.hidden=!(ready&&active&&!window.releaseExtendedAim);active?gameplayStart():gameplayStop()},100);`
+- `L405: const row=document.createElement('p');row.dataset.brandWebsiteRow='';row.style.cssText='display:block;margin:1em 0 0;padding-top:.65em;border-top:1px solid currentColor';`
+- `L422: const num=new Intl.NumberFormat(locale,{maximumFractionDigits:2});`
+- `L433: const row=document.createElement('div');row.className='ppg-record record';row.style.cssText='display:grid;grid-template-columns:2.5em minmax(0,1fr);gap:8px';section.append(row);`
+- `L435: const content=document.createElement('span');content.style.cssText='min-width:0;overflow-wrap:anywhere';row.append(content);`
+- `L456: const cfg={"id":"neon_pong","accent":"#ff55c8","primary":"#startBtn","goals":[1800,6500,16000],"metric":"skill","unit":"pontos técnicos","nativeProgress":false};`
+- `L458: const events=[],errors=[],frames=new Float64Array(600);let frameIndex=0,frameCount=0,lastFrame=0,firstInput=null,lastState='',lastSnapshot=null;`
+- `L463: function error(e){const message=String(e?.reason?.message||e?.error?.message||e?.message||e?.reason||e);if(errors.length<60)errors.push({message,ms:performance.now()-started});record('error',{message})}`
+- `L466: if(diagnostic){const raf=window.requestAnimationFrame.bind(window);window.requestAnimationFrame=callback=>raf(t=>{if(t!==lastFrame){if(lastFrame){frames[frameIndex++%600]=t-lastFrame;frameCount++}lastFrame=t}callback(t)})}`
+- `L467: function stats(){const a=Array.from(frames).slice(0,Math.min(frameCount,600)).sort((a,b)=>a-b),mean=a.reduce((n,x)=>n+x,0)/(a.length||1);return{samples:a.length,fps:mean?1000/mean:null,meanMs:mean,p95Ms:a[Math.floor((a.length-1)*.95)]??null,p99Ms:a[Math.floor((a.length-1)*.99)]??null}}`
+- `L500: const silentParam=()=>({value:0,setValueAtTime(){return this},linearRampToValueAtTime(){return this},exponentialRampToValueAtTime(){return this},setTargetAtTime(){return this},cancelScheduledValues(){return this},cancelAndHoldAtTime(){return this}});`
+- `L606: window.addEventListener('error',e=>{console.error('Neon Pong runtime error:',e.error||e.message);const ov=document.querySelector('#overlay');if(ov&&document.querySelector('#overlayTitle')){document.querySelector('#overlayTitle').textContent=neonEvent(36);document.querySelector('#overlayText').textContent=neonEvent(37);ov.classList.remove('hidden')}});`
+- `L610: const W=960,H=540,WIN=10,BASE=400,MAX=965,BASE_H=122;`
 
 ### `psycho_worms.html`
 **Control flow signals**
@@ -1006,45 +1108,47 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 
 ### `reef_runner.html`
 **Control flow signals**
-- `L107: modal.addEventListener('click',e=>{if(e.target===modal||e.target.closest('.close'))closeModal()});`
-- `L137: function unlockAudio(){if(PREVIEW)return;initAudio();if(AC.state==='suspended')AC.resume()}`
-- `L169: function startMusic(){`
-- `L192: addEventListener('pointerdown',unlockAudio,{once:true});`
-- `L193: addEventListener('keydown',unlockAudio,{once:true});`
-- `L307: function reset(){`
-- `L320: function start(){`
-- `L361: function restartNoImpulse(){`
-- `L372: addEventListener('keydown',e=>{`
-- `L380: canvas.addEventListener('pointerdown',e=>{e.preventDefault();impulse()});`
+- `L224: function sdkPause(on){sdkLock=on;on?lock('sdk'):unlock('sdk')}`
+- `L263: const onState=state=>{const value=typeof state==='string'?state:state?.state;if(value==='rewarded')granted=true;if(value==='closed'||value==='failed')finish(value==='closed'&&(!reward||granted))};`
+- `L385: setInterval(()=>{const state=bridge()?.state?.(),active=state==='playing'&&!locks.size&&!document.hidden;trigger.hidden=state==='playing';const aim=cfg.aimReward&&document.getElementById('release-aim');if(aim)aim.hidden=!(ready&&active&&!window.releaseExtendedAim);active?gameplayStart():gameplayStop()},100);`
+- `L408: document.addEventListener('click',event=>{const trigger=event.target.closest?.('button,a,[role="button"]');if(trigger)addWebsiteToNativeAbout(trigger)},true);`
+- `L459: const state=()=>window.QPL?.bridge?.state?.()||'menu';`
+- `L615: modal.addEventListener('click',e=>{if(e.target===modal||e.target.closest('.close'))closeModal()});`
+- `L654: function unlockAudio(){if(PREVIEW)return;initAudio();if(AC.state==='suspended')AC.resume()}`
+- `L686: function startMusic(){if(window.GAME_PIPELINE?.simulating)return;`
+- `L709: addEventListener('pointerdown',unlockAudio,{once:true});`
+- `L710: addEventListener('keydown',unlockAudio,{once:true});`
+- `L884: function reset(){`
+- `L897: function start(){reefLastEndKind=null;reefLastEndRecord=false;`
 **Gameplay tuning signals**
-- `L58: const STATS='ppg_minigames_stats_v1';`
-- `L80: const gap=s.lastDay?Math.round((new Date(day+'T12:00:00')-new Date(s.lastDay+'T12:00:00'))/86400000):99;`
-- `L81: s.currentStreak=gap===1?(s.currentStreak||0)+1:1;`
-- `L82: s.longestStreak=Math.max(s.longestStreak||0,s.currentStreak);`
-- `L90: const delta=Math.min(6,(now-statsClock)/1000);`
-- `L122: let AC=null,master=null,sfxBus=null,musicBus=null,musicTimer=null,beat=0;`
-- `L143: o.frequency.setValueAtTime(Math.max(20,f),t);`
-- `L144: o.frequency.exponentialRampToValueAtTime(Math.max(20,end),t+d);`
-- `L145: g.gain.setValueAtTime(Math.max(.0001,v),t);`
-- `L161: else if(k==='score'){tone(590,.08,'triangle',.075);tone(830,.10,'sine',.055,.055)}`
-- `L177: const tension=Math.min(1,score/32);`
-- `L188: master.gain.setTargetAtTime(prefs.sound?0.88:0,AC.currentTime,.025);`
-- `L197: s=Math.max(0,Math.floor(s||0));`
-- `L233: pond:{gravity:885,jump:-326,speed:102,gap:224,space:274,drift:86},`
-- `L234: marsh:{gravity:945,jump:-338,speed:115,gap:208,space:254,drift:96},`
-- `L235: storm:{gravity:1015,jump:-350,speed:128,gap:194,space:238,drift:106}`
-- `L240: let score=0,running=false,startAt=0,last=performance.now(),spawnDist=0,shake=0,flash=0,waterT=0;`
-- `L241: let demo=PREVIEW,runMode='marsh',runTime=0,gameOverTimer=0,lastGapCenter=330;`
-- `L253: quality:'high',qualityLevel:2,frameEMA:16.7,qualityCooldown:0,`
-- `L254: speeds:{abyss:.065,far:.15,mid:.34,play:1,near:1.27,front:1.62},`
-- `L267: s:minS+r()*(maxS-minS), seed:r()*1000, hue:r(), width:70+r()*105`
-- `L274: phase:r()*6.283,swim:4+r()*11,kind:r()<.10?'jelly':'fish',flip:r()<.28?-1:1,depth,hue:r()`
-- `L277: this.frontPlants=Array.from({length:12},(_,i)=>({x:(i+r()*.7)*(980/12),h:24+r()*58,w:5+r()*10,phase:r()*6.283,lean:(r()-.5)*14}));`
-- `L278: this.frontBubbles=Array.from({length:9},()=>({x:r()*760,y:120+r()*560,r:3+r()*7,phase:r()*6.283,spd:7+r()*15}));`
-- `L280: step(dt,worldSpeed){if(dt>0&&isFinite(worldSpeed))this.scroll+=worldSpeed*dt},`
-- `L284: this.qualityCooldown=Math.max(0,this.qualityCooldown-ms);`
-- `L285: if(this.qualityCooldown>0)return;`
-- `L287: if(this.frameEMA>29)this.qualityLevel=0;`
+- `L23: if(base.getItem(prefix+'removed.'+key)==='1')return null;`
+- `L34: base.removeItem(prefix+key);base.setItem(prefix+'removed.'+key,'1');`
+- `L44: const challengeOffset={alien_threat:0,crystal_xplorer:3,domination_wars:6,neon_pong:9,reef_runner:12,snowball_avalanche:15};`
+- `L46: if(!Object.hasOwn(challengeOffset,id)||!Number.isInteger(index)||index<0||index>2)throw new Error('Unknown progress challenge');`
+- `L50: const goal=config.goals[index],values=config.challengeThresholds?.[index]||[goal,Math.ceil(goal*1.5),goal*2];`
+- `L52: if(metricIndex===undefined||values.length!==3||!values.every(Number.isFinite))throw new Error('Invalid progress criteria');`
+- `L54: const text=metricIndex===2?new Intl.NumberFormat(code,{style:'percent',maximumFractionDigits:2}).format(value/100):new Intl.NumberFormat(code).format(value);`
+- `L60: const progressMetricIndex={alien_threat:0,atomic_raid:0,kombo_blocks:0,skate_or_die:0,snowball_avalanche:0,space_raid_2093:0,crystal_xplorer:1,domination_wars:2,'hipódromo_estelar':3,idle_trader:4,neon_pong:5,reef_runner:6,salve_os_gatinhos:7,survive_ninja_mayhem:8};`
+- `L64: const code=locale(),number=index===2?new Intl.NumberFormat(code,{style:'percent',maximumFractionDigits:2}).format(value/100):new Intl.NumberFormat(code).format(value);`
+- `L98: const platformLocale=(target==='playgama'?playgama()?.platform?.language:null)||yandex?.environment?.i18n?.lang||window.GamePix?.lang?.();`
+- `L236: if(target==='gamedistribution_br'){if(!/^[a-f0-9]{32}$/i.test(cfg.gameId||''))return;window.GD_OPTIONS={gameId:cfg.gameId,onEvent:e=>{if(e.name==='SDK_READY')ready=true;if(e.name==='SDK_GAME_PAUSE')sdkPause(true);if(e.name==='SDK_GAME_START'||e.name==='SDK_ERROR')sdkPause(false)}}}`
+- `L264: const timer=setTimeout(()=>finish(false),90000);sdk.on(event,onState);`
+- `L281: function happyMoment(){if(!ready||!loaded)return;try{if(target==='poki')PokiSDK.happyTime?.(0.7);if(target==='crazygames')CrazyGames.SDK.game.happytime();if(target==='gamepix')GamePix.happyMoment()}catch{}}`
+- `L306: if(cfg.steam){const a=document.createElement('a');a.href=cfg.steam;a.target='_blank';a.rel='noopener noreferrer';a.textContent=copy()[2];d.append(a)}`
+- `L380: setInterval(()=>{button.hidden=!(ready&&!locks.size&&!document.hidden&&nativeReward.available());localizeReward(button,nativeReward)},200);`
+- `L385: setInterval(()=>{const state=bridge()?.state?.(),active=state==='playing'&&!locks.size&&!document.hidden;trigger.hidden=state==='playing';const aim=cfg.aimReward&&document.getElementById('release-aim');if(aim)aim.hidden=!(ready&&active&&!window.releaseExtendedAim);active?gameplayStart():gameplayStop()},100);`
+- `L403: const row=document.createElement('p');row.dataset.brandWebsiteRow='';row.style.cssText='display:block;margin:1em 0 0;padding-top:.65em;border-top:1px solid currentColor';`
+- `L420: const num=new Intl.NumberFormat(locale,{maximumFractionDigits:2});`
+- `L431: const row=document.createElement('div');row.className='ppg-record record';row.style.cssText='display:grid;grid-template-columns:2.5em minmax(0,1fr);gap:8px';section.append(row);`
+- `L433: const content=document.createElement('span');content.style.cssText='min-width:0;overflow-wrap:anywhere';row.append(content);`
+- `L454: const cfg={"id":"reef_runner","accent":"#55e6da","primary":"#playBtn","goals":[1,5,12],"metric":"score","unit":"passagens","nativeProgress":false};`
+- `L456: const events=[],errors=[],frames=new Float64Array(600);let frameIndex=0,frameCount=0,lastFrame=0,firstInput=null,lastState='',lastSnapshot=null;`
+- `L461: function error(e){const message=String(e?.reason?.message||e?.error?.message||e?.message||e?.reason||e);if(errors.length<60)errors.push({message,ms:performance.now()-started});record('error',{message})}`
+- `L464: if(diagnostic){const raf=window.requestAnimationFrame.bind(window);window.requestAnimationFrame=callback=>raf(t=>{if(t!==lastFrame){if(lastFrame){frames[frameIndex++%600]=t-lastFrame;frameCount++}lastFrame=t}callback(t)})}`
+- `L465: function stats(){const a=Array.from(frames).slice(0,Math.min(frameCount,600)).sort((a,b)=>a-b),mean=a.reduce((n,x)=>n+x,0)/(a.length||1);return{samples:a.length,fps:mean?1000/mean:null,meanMs:mean,p95Ms:a[Math.floor((a.length-1)*.95)]??null,p99Ms:a[Math.floor((a.length-1)*.99)]??null}}`
+- `L485: const silentParam=()=>({value:0,setValueAtTime(){return this},linearRampToValueAtTime(){return this},exponentialRampToValueAtTime(){return this},setTargetAtTime(){return this},cancelScheduledValues(){return this},cancelAndHoldAtTime(){return this}});`
+- `L558: const STATS='ppg_minigames_stats_v1';`
+- `L571: let reefClockFormat=new Intl.NumberFormat(reefSettingsLocale,{minimumIntegerDigits:2,useGrouping:false});`
 
 ### `rift_run.html`
 **Control flow signals**
