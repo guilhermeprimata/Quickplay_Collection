@@ -1,0 +1,154 @@
+name: Publish Nebula Duel
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-nebula-duel.yml'
+      - 'Nebula_Duel.html'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-nebula-duel
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Vendor Three.js for standalone collection rule
+        shell: bash
+        run: |
+          set -euo pipefail
+          URL='https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js'
+          if grep -Fq "$URL" Nebula_Duel.html; then
+            curl -fL --retry 4 --retry-delay 2 "$URL" -o /tmp/three.min.js
+            python - <<'PY'
+          from pathlib import Path
+          p=Path('Nebula_Duel.html')
+          s=p.read_text(encoding='utf-8')
+          url='https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js'
+          tags=[f'<script src="{url}"></script>',f"<script src='{url}'></script>"]
+          js=Path('/tmp/three.min.js').read_text(encoding='utf-8')
+          for tag in tags:
+              if tag in s:
+                  s=s.replace(tag,'<script>\n/* Three.js r160 vendored for standalone Quickplay build */\n'+js+'\n</script>',1)
+                  break
+          else:
+              raise SystemExit('Three.js CDN script tag not found')
+          if url in s:
+              raise SystemExit('Three.js CDN URL still present after vendoring')
+          p.write_text(s,encoding='utf-8')
+          PY
+          else
+            echo 'Three.js already vendored.'
+          fi
+
+      - name: Keep Nebula Duel in retired Space Raid slot
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          p=Path('index.html'); s=p.read_text(encoding='utf-8')
+          card="{file:'Nebula_Duel.html',id:'nebula_duel',name:'NEBULA DUEL',emoji:'🌌',desc:'Duelo espacial pelo cofre central: invada a base rival, conquiste a chave, sobreviva ao combate e retorne ao objetivo.',new:true},"
+          if not Path('space_raid_2093.html').exists():
+              s=re.sub(r"\{file:'space_raid_2093\.html',id:'space_raid_2093',[^\n]*\},\n?",'',s,count=1)
+          if "id:'nebula_duel'" not in s:
+              marker="{file:'skate_or_die.html',id:'skate_or_die'"
+              pos=s.find(marker)
+              if pos < 0: raise SystemExit('GAMES insertion point missing')
+              s=s[:pos]+card+'\n'+s[pos:]
+          m=re.search(r"\{id:'A',title:'Tier A',games:\[([^\]]*)\]\},",s)
+          if not m: raise SystemExit('Tier A missing')
+          games=[x.strip().strip("'") for x in m.group(1).split(',') if x.strip()]
+          games=[g for g in games if g!='space_raid_2093']
+          seen=set(); games=[g for g in games if not (g in seen or seen.add(g))]
+          if 'nebula_duel' not in games: games.insert(min(10,len(games)),'nebula_duel')
+          repl="{id:'A',title:'Tier A',games:["+','.join(repr(x) for x in games)+']},'
+          s=s[:m.start()]+repl+s[m.end():]
+          if s.count("id:'nebula_duel'") != 1: raise SystemExit('Nebula card count invalid')
+          p.write_text(s,encoding='utf-8')
+          PY
+
+      - name: Validate hall and standalone dependency
+        shell: bash
+        run: |
+          set -euo pipefail
+          node - <<'NODE'
+          const fs=require('fs');
+          const menu=fs.readFileSync('index.html','utf8');
+          for(const b of (menu.match(/<script[^>]*>([\s\S]*?)<\/script>/g)||[])){
+            const open=b.match(/^<script[^>]*>/)?.[0]||'';
+            if(/type=["'](?:application\/json|importmap)["']/i.test(open)) continue;
+            new Function(b.replace(/^<script[^>]*>/,'').replace(/<\/script>$/,''));
+          }
+          const cards=[...menu.matchAll(/file:'([^']+)'/g)].map(m=>m[1]);
+          if(new Set(cards).size!==cards.length) throw new Error('Duplicate game files in hall');
+          for(const f of cards) if(!fs.existsSync(f)) throw new Error('Hall points to missing game: '+f);
+          if(!cards.includes('Nebula_Duel.html')) throw new Error('Nebula Duel missing from hall');
+          const nebula=fs.readFileSync('Nebula_Duel.html','utf8');
+          if(/<script[^>]+src=["']https?:\/\//i.test(nebula)) throw new Error('Nebula Duel has external script dependency');
+          console.log('Hall + standalone validation OK:',cards.length,'games');
+          NODE
+
+      - name: Build complete ZIP and artifact tree
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile, hashlib, re, shutil
+          root=Path('.'); out=root/'Quickplay_Collection_COMPLETE.zip'; stage=root/'artifact_complete'
+          if stage.exists(): shutil.rmtree(stage)
+          stage.mkdir()
+          include=[]
+          for f in root.iterdir():
+              if not f.is_file() or f.name in {out.name,'Quickplay_Collection_COMPLETE.zip.sha256'}: continue
+              if f.suffix.lower() in {'.html','.md','.txt'} or f.name=='.nojekyll': include.append(f)
+          include.sort(key=lambda f:f.name.lower())
+          for f in include: shutil.copy2(f,stage/f.name)
+          with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+              for f in include:
+                  info=zipfile.ZipInfo(f.name,date_time=(2026,8,27,12,0,0)); info.compress_type=zipfile.ZIP_DEFLATED; info.external_attr=0o644<<16
+                  z.writestr(info,f.read_bytes(),compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
+          with zipfile.ZipFile(out) as z:
+              names=set(z.namelist()); menu=z.read('index.html').decode('utf-8'); cards=re.findall(r"file:'([^']+)'",menu)
+              missing=[f for f in cards if f not in names]
+              if missing: raise SystemExit('Hall games missing from ZIP: '+','.join(missing))
+              if 'Nebula_Duel.html' not in names: raise SystemExit('Nebula Duel missing from ZIP')
+          digest=hashlib.sha256(out.read_bytes()).hexdigest()
+          Path('Quickplay_Collection_COMPLETE.zip.sha256').write_text(digest+'  Quickplay_Collection_COMPLETE.zip\n',encoding='ascii')
+          print('ZIP SHA256',digest,'files',len(include))
+          PY
+
+      - name: Upload complete collection artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Quickplay_Collection_COMPLETE
+          path: artifact_complete/
+          include-hidden-files: true
+          compression-level: 9
+          retention-days: 30
+
+      - name: Commit refreshed standalone game, hall and package
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add Nebula_Duel.html index.html Quickplay_Collection_COMPLETE.zip Quickplay_Collection_COMPLETE.zip.sha256
+          if git diff --cached --quiet; then
+            echo 'Collection files already current.'
+            exit 0
+          fi
+          git commit -m 'Refresh standalone Nebula Duel package'
+          git push origin HEAD:main

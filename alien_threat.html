@@ -1,4 +1,6 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>ALIEN THREAT: Mothership Abduction Protocol</title><style>
+<!DOCTYPE html>
+<!-- saved from url=(0073)https://guilhermeprimata.github.io/Quickplay_Collection/alien_threat.html -->
+<html lang="pt-BR" style="--ufo-accent: #7cff48; --ufo-accent2: #31e6ff;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>ALIEN THREAT: UFO Arcade Remaster</title><style>
 :root{--ink:#111;--panel:#ececec;--blue:#004a9e}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#20242b;font-family:"Courier New",monospace;touch-action:none}#wrap{position:fixed;inset:0;display:grid;place-items:center}#gamebox{position:relative;width:min(100vw,133.333vh);height:min(100vh,75vw);background:#fff;border:2px solid #111;overflow:hidden;image-rendering:pixelated}canvas{display:block;width:100%;height:100%;image-rendering:auto}.screen{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#c0c0c0;color:#111}.hidden{display:none!important}.window{width:min(440px,88%);border:2px solid #111;background:#eee;box-shadow:6px 6px #555;padding:6px}.title{background:#000080;color:#fff;padding:5px 8px;font-weight:bold}.body{padding:16px;text-align:center}.menu{display:grid;gap:8px;margin:14px auto;width:min(280px,90%)}button,select{font:inherit;padding:7px;border:2px outset #eee;background:#ddd;color:#111}button:active{border-style:inset}.row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.field{display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:left;align-items:center}.hud{position:absolute;top:5px;left:6px;right:6px;display:flex;justify-content:space-between;color:#111;font-size:12px;font-weight:bold;pointer-events:none;text-shadow:1px 1px #fff}.msg{position:absolute;top:23%;left:50%;transform:translateX(-50%);background:#fff;border:1px solid #111;padding:4px 7px;opacity:0;pointer-events:none;white-space:nowrap}.touch{position:absolute;inset:0;pointer-events:none}.pad{position:absolute;left:4%;bottom:5%;width:82px;height:82px;border:2px solid #3338;border-radius:50%;background:#fff7;pointer-events:auto}.nub{position:absolute;left:27px;top:27px;width:26px;height:26px;border-radius:50%;background:#3338}.act{position:absolute;right:6%;bottom:8%;width:66px;height:66px;border-radius:50%;pointer-events:auto;background:#fff9}.trick{right:20%;bottom:18%;width:50px;height:50px}.pause{position:absolute;right:7px;bottom:7px}.scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#0000 0 3px,#00000009 3px 4px)}@media(pointer:fine){.touch{display:none}}#rotate{display:none;position:fixed;inset:0;background:#111;color:#fff;z-index:9;place-items:center;text-align:center}@media(orientation:portrait) and (max-width:900px){#rotate{display:grid}}
 
 body.ui-dark{background:#0b1218}
@@ -104,16 +106,17 @@ body.ui-dark .zoomMiniTrack,body.ui-dark .audioTrack{border-color:#c0c0c0;backgr
 @media(max-width:760px){#cinematicFx.epic #cinematicBars:before,#cinematicFx.epic #cinematicBars:after{height:25px}#kaijuTitle b{font-size:20px}#kaijuTitle span{font-size:7px}}
 </style>
 <style id="commercialV3Style">
-#incidentCinema{position:absolute;inset:0;z-index:70;pointer-events:none;overflow:hidden;font-family:system-ui,sans-serif}#incidentCinema.intro{background:#000;pointer-events:auto}#cinemaScene{display:none;position:absolute;inset:0}#incidentCinema.intro #cinemaScene{display:block}#cinemaCanvas{width:100%;height:100%;image-rendering:auto}#cinemaCaption{position:absolute;left:6%;right:6%;bottom:11%;padding:7px;color:#dfffbb;text-align:center;font:800 11px/1.2 monospace;letter-spacing:.2em;text-shadow:0 2px 8px #000;background:#00160888;border-top:1px solid #6fff48}#skipCinema{display:none;position:absolute;right:14px;top:14px;z-index:3;pointer-events:auto;background:#102516!important;color:#dfffbd!important;border:1px solid #70ff55!important;padding:8px 12px!important}#alertCard{position:absolute;left:50%;top:44%;width:min(490px,88%);transform:translate(-50%,-50%) scale(.82);opacity:0;padding:11px 18px;text-align:center;color:#eaffcf;background:#07140eea;border:2px solid #7cff42;box-shadow:0 0 36px #62ff3844;transition:.18s;clip-path:polygon(3% 0,97% 0,100% 20%,100% 80%,97% 100%,3% 100%,0 80%,0 20%)}#alertCard.show{opacity:1;transform:translate(-50%,-50%) scale(1)}#alertCard small{display:block;color:#ffde58;font:700 8px monospace;letter-spacing:.24em}#alertCard b{display:block;margin:6px 0;font:900 25px/1 system-ui;letter-spacing:.12em;text-shadow:0 0 12px #73ff3e}#alertCard span{font:800 9px monospace;letter-spacing:.18em}#ionFx{position:absolute;inset:-5%;opacity:0;background:repeating-radial-gradient(circle at 50% 50%,transparent 0 18px,#63ff3510 20px 22px,transparent 25px 42px),linear-gradient(105deg,transparent 35%,#8cff2310 48%,transparent 62%);mix-blend-mode:screen;filter:contrast(1.35) saturate(1.3);pointer-events:none}@media(max-width:760px){#alertCard b{font-size:17px}#alertCard span{font-size:7px}#cinemaCaption{font-size:8px;bottom:8%}#skipCinema{top:7px;right:7px;padding:6px 9px!important}}
+#incidentCinema{position:absolute;inset:0;z-index:70;pointer-events:none;overflow:hidden;font-family:system-ui,sans-serif}#alertCard{position:absolute;left:50%;top:44%;width:min(490px,88%);transform:translate(-50%,-50%) scale(.82);opacity:0;padding:11px 18px;text-align:center;color:#eaffcf;background:#07140eea;border:2px solid #7cff42;box-shadow:0 0 36px #62ff3844;transition:.18s;clip-path:polygon(3% 0,97% 0,100% 20%,100% 80%,97% 100%,3% 100%,0 80%,0 20%)}#alertCard.show{opacity:1;transform:translate(-50%,-50%) scale(1)}#alertCard small{display:block;color:#ffde58;font:700 8px monospace;letter-spacing:.24em}#alertCard b{display:block;margin:6px 0;font:900 25px/1 system-ui;letter-spacing:.12em;text-shadow:0 0 12px #73ff3e}#alertCard span{font:800 9px monospace;letter-spacing:.18em}#ionFx{position:absolute;inset:-5%;opacity:0;background:repeating-radial-gradient(circle at 50% 50%,transparent 0 18px,#63ff3510 20px 22px,transparent 25px 42px),linear-gradient(105deg,transparent 35%,#8cff2310 48%,transparent 62%);mix-blend-mode:screen;filter:contrast(1.35) saturate(1.3);pointer-events:none}@media(max-width:760px){#alertCard b{font-size:17px}#alertCard span{font-size:7px}}
 </style>
-</head><body><div id="wrap"><div id="gamebox"><canvas id="c" width="640" height="480"></canvas><div id="hud" class="hud hidden"><div class="hudCard primary"><small id="hudModeBadge">INCIDENT</small><b id="hudScore">0</b><span id="hudCombo">COMBO x1.0</span></div><div class="hudCard"><small id="hudSpeedLabel">VELOCIDADE</small><b id="hudSpeed">0</b><span id="hudBiome">ALPINE</span></div><div class="hudCard"><small id="hudSizeLabel">TAMANHO</small><b id="hudSize">9.0</b><span id="hudMass">81 MASS</span></div><div class="hudCard"><small id="hudDistLabel">DISTÂNCIA</small><b id="hudDistance">0m</b><span id="hudBuried">0 CONSUMIDOS</span></div><div class="hudCard warn"><small id="hudMissLabel">PASSOU</small><b id="hudMiss">0</b><span id="hudX">X 0</span></div><div class="hudCard zoomCard"><small id="hudZoomLabel">ZOOM OUT</small><b id="hudZoom">0%</b><span class="zoomMiniTrack"><i id="hudZoomFill"></i></span></div></div><div id="modeHud" class="modehud hidden"><div class="mhrow"><span id="modeLabel">INCIDENT</span><div id="lifeTrack" class="lifetrack"><div id="lifeFill" class="lifefill"></div></div><span id="modeValue">100%</span></div><div id="biomassAssistRow" class="assistRow"><span id="biomassAssistLabel">☢ BIOMASSA TÓXICA</span><div class="assistTrack"><div id="biomassAssistFill" class="assistFill"></div></div><span id="biomassAssistValue">100%</span></div><div id="audioHudRow" class="audioHudRow"><span id="audioHudLabel">♫ ACID BGM</span><div class="audioTrack"><div id="audioTensionFill" class="audioTensionFill"></div></div><span id="audioHudValue">READY</span></div></div><div id="zenHud" class="zenhud hidden"></div><div id="structureComboFlash" class="structureComboFlash"></div><div id="scoreBurstLayer" class="scoreBurstLayer"></div><div id="msg" class="msg"></div>
-<div id="menu" class="screen"><div class="window"><div class="title">ALIEN THREAT</div><div class="body"><div class="heroOrb" aria-hidden="true"></div><b>MOTHERSHIP ABDUCTION PROTOCOL</b><p id="tag"></p><span class="badge">PROCEDURAL CITY</span><span class="badge">◎ TELEPORT BEAM</span><span class="badge">⌁ MOTHERSHIP UPLINK</span><div class="modepick"><button id="play"><b></b><small></small></button><button id="timeAttack"><b></b><small></small></button><button id="relax"><b></b><small></small></button></div><div class="menu"><button id="opts"></button><button id="scores"></button><button id="aboutBtn"></button><button id="collectionBtn"></button></div><div class="row"><button id="snd">♪</button><button id="themeBtn">◐</button><button id="crt">Efeito Monitor Antigo</button></div><div class="menu-note" id="menuNote"></div></div></div></div>
-<div id="options" class="screen hidden"><div class="window"><div class="title" id="optTitle"></div><div class="body"><div class="optionIntro" id="optionIntro">Ajuste idioma e dificuldade. A dificuldade altera densidade, aceleração e pressão do LIFE.</div><div class="field"><label id="labLang"></label><select id="lang"></select><label id="labDif"></label><select id="dif"><option value="easy">Easy</option><option value="normal">Normal</option><option value="hard">Hard</option></select></div><div id="difInfo" class="optionHint"></div><div class="controlsHint"><b id="controlsTitle">CONTROLES</b><small id="help"></small></div><div class="optionToggleRow"><button id="goreBtn" type="button"></button><small id="goreHint"></small></div><div class="menu"><button class="back"></button></div></div></div></div>
-<div id="scoreScreen" class="screen hidden"><div class="window"><div class="title" id="scoreTitle"></div><div class="body"><div id="scoreList"></div><button class="back"></button></div></div></div>
-<div id="aboutScreen" class="screen hidden"><div class="window"><div class="title" id="aboutTitle"></div><div class="body"><div id="aboutText"></div><button class="back"></button></div></div></div>
-<div id="pauseScreen" class="screen hidden"><div class="window"><div class="title">PAUSED</div><div class="body"><div class="menu"><button id="resume"></button><button id="restart"></button><button id="quit"></button><button id="pauseCollection"></button></div></div></div></div>
-<div id="overScreen" class="screen hidden"><div class="window"><div class="title" id="overTitle">RUN OVER</div><div class="body"><p id="overReason"></p><div id="overStats" class="overstats"></div><div class="menu"><button id="overRestart"></button><button id="overMenu"></button><button id="overCollection"></button></div></div></div></div>
-<button id="pauseBtn" class="pause hidden">II</button><div id="touch" class="touch hidden"><div id="pad" class="pad"><div id="nub" class="nub"></div></div><button id="jump" class="act">BOOST</button><button id="trick" class="act trick">BRAKE</button></div><div id="worldHint"></div><div id="scan" class="scan"></div><div id="cinematicFx"><div id="cinematicBars"></div><div id="kaijuTitle"><b>UPLINK SATURATED</b><span>MOTHERSHIP TRANSFER EVENT</span></div><div id="toxicVignette"></div></div><div id="gameFade" class="gamefade"></div></div></div><div id="rotate">Rotate device to landscape</div>
+</head><body><div id="wrap"><div id="gamebox" class="old-tv"><canvas id="c" width="640" height="480"></canvas><div id="hud" class="hud hidden"><div class="hudCard primary"><small id="hudModeBadge">INCIDENT</small><b id="hudScore">0</b><span id="hudCombo">COMBO x1.0</span></div><div class="hudCard"><small id="hudSpeedLabel">VELOCIDADE</small><b id="hudSpeed">0</b><span id="hudBiome">ALPINE</span></div><div class="hudCard"><small id="hudSizeLabel">TAMANHO</small><b id="hudSize">9.0</b><span id="hudMass">81 MASS</span></div><div class="hudCard"><small id="hudDistLabel">DISTÂNCIA</small><b id="hudDistance">0m</b><span id="hudBuried">0 CONSUMIDOS</span></div><div class="hudCard warn"><small id="hudMissLabel">PASSOU</small><b id="hudMiss">0</b><span id="hudX">X 0</span></div><div class="hudCard zoomCard"><small id="hudZoomLabel">ZOOM OUT</small><b id="hudZoom">0%</b><span class="zoomMiniTrack"><i id="hudZoomFill"></i></span></div></div><div id="modeHud" class="modehud hidden"><div class="mhrow"><span id="modeLabel">INCIDENT</span><div id="lifeTrack" class="lifetrack"><div id="lifeFill" class="lifefill"></div></div><span id="modeValue">100%</span></div><div id="biomassAssistRow" class="assistRow"><span id="biomassAssistLabel">☢ BIOMASSA TÓXICA</span><div class="assistTrack"><div id="biomassAssistFill" class="assistFill"></div></div><span id="biomassAssistValue">100%</span></div><div id="audioHudRow" class="audioHudRow"><span id="audioHudLabel">♫ SINAL ALIEN</span><div class="audioTrack"><div id="audioTensionFill" class="audioTensionFill"></div></div><span id="audioHudValue">READY</span></div></div><div id="zenHud" class="zenhud hidden"></div><div id="structureComboFlash" class="structureComboFlash"></div><div id="scoreBurstLayer" class="scoreBurstLayer"></div><div id="msg" class="msg"></div>
+<div id="menu" class="screen"><canvas id="menuCityCanvas" width="640" height="480"></canvas><div class="window"><div class="title">ALIEN THREAT</div><div class="body"><div class="heroOrb" aria-hidden="true"></div><b>INCIDENTE DE ABDUÇÃO UFO</b><p id="tag">Cidade noturna procedural. Raio teleportador. Péssimas notícias para o urbanismo.</p><span class="badge">CIDADE PROCEDURAL</span><span class="badge">◎ RAIO TELEPORT</span><span class="badge">⌁ UPLINK NAVE-MÃE</span><div id="ufoHangar"><div id="ufoHallPanel"><div class="hangarLabel"><span id="ufoHallLabel">HALL DE UFOs</span><small>COSMETIC LOADOUT</small></div><div id="ufoHall"><button class="ufoChoice selected" data-skin="classic"><span class="ufoSwatch" style="--s1:#aeb9c0;--s2:#7cff48"></span>CLASSIC DISC</button><button class="ufoChoice" data-skin="black"><span class="ufoSwatch" style="--s1:#252a34;--s2:#ff7a3d"></span>BLACK MANTA</button><button class="ufoChoice" data-skin="neon"><span class="ufoSwatch" style="--s1:#5c3a75;--s2:#ff5ee8"></span>NEON PHANTOM</button><button class="ufoChoice" data-skin="scout"><span class="ufoSwatch" style="--s1:#637059;--s2:#b6d46a"></span>FIELD SCOUT</button><button class="ufoChoice" data-skin="arctic"><span class="ufoSwatch" style="--s1:#c9e5ea;--s2:#c9ffff"></span>ARCTIC GHOST</button></div></div>
+   <div id="ufoPreviewPanel"><div class="hangarLabel"><span id="ufoPreviewLabel">PREVIEW DA NAVE</span><small>LIVE FEED</small></div><canvas id="ufoPreviewCanvas" width="240" height="82"></canvas><div id="ufoPreviewName">CLASSIC DISC</div><div id="ufoPreviewDesc">Prata clássico, luz verde e zero interesse em discrição diplomática.</div></div></div><div class="modepick"><button id="play"><b>INCIDENTE</b><small>Sobreviva às defesas da cidade e mantenha o fluxo de abduções.</small></button><button id="timeAttack"><b>JANELA DE 60 SEGUNDOS</b><small>Sessenta segundos para abduzir o máximo possível.</small></button><button id="relax"><b>EXPLORAÇÃO LIVRE</b><small>Sem fim automático: voe, explore e abduza à vontade.</small></button></div><div class="menu"><button id="opts">Opções</button><button id="scores">Placares</button><button id="aboutBtn">ⓘ Sobre</button><button id="collectionBtn">↩ Voltar ao Menu de Mini Games</button></div><div class="row"><button id="snd">♪</button><button id="themeBtn">☾ UI escura</button><button id="crt">Efeito Monitor Antigo: ON</button></div><div class="menu-note" id="menuNote">∞ Pilote um disco voador clássico sobre uma cidade noturna procedural.</div></div></div></div>
+<div id="options" class="screen hidden"><div class="window"><div class="title" id="optTitle">Opções</div><div class="body"><div class="optionIntro" id="optionIntro">Ajuste idioma e dificuldade. A dificuldade altera velocidade, densidade de tráfego e intensidade da resposta humana.</div><div class="field"><label id="labLang">Idioma</label><select id="lang"><option value="en-US">English</option><option value="pt-BR">Português</option><option value="es-ES">Español</option><option value="fr-FR">Français</option><option value="de-DE">Deutsch</option><option value="it-IT">Italiano</option><option value="ja-JP">日本語</option><option value="ko-KR">한국어</option><option value="zh-CN">简体中文</option><option value="tr-TR">Türkçe</option><option value="ru-RU">Русский</option></select><label id="labDif">Dificuldade</label><select id="dif"><option value="easy">Fácil</option><option value="normal">Normal</option><option value="hard">Difícil</option></select></div><div id="difInfo" class="optionHint">Equilíbrio arcade: fuga civil, energia e escalada militar aumentam de forma progressiva.</div><div class="controlsHint"><b id="controlsTitle">CONTROLES</b><small id="help">WASD/setas/Numpad ou mouse: voo 360°. X: boost de até 5s usando energia do raio. Segure ESPAÇO: raio teleport. Esc: pausa.</small></div><div class="optionToggleRow" style="display: none;"><button id="goreBtn" type="button">+18 PIXELS DE SANGUE: OFF</button><small id="goreHint">Opcional: acrescenta pixels vermelhos, rastros líquidos estilizados e mais resíduos na destruição de seres vivos; também representa sangue estimado de ocupantes em prédios.</small></div><div class="menu"><button class="back">Voltar</button></div></div></div></div>
+<div id="scoreScreen" class="screen hidden"><div class="window"><div class="title" id="scoreTitle">Placares</div><div class="body"><div id="scoreList"></div><button class="back">Voltar</button></div></div></div>
+<div id="aboutScreen" class="screen hidden"><div class="window"><div class="title" id="aboutTitle">Sobre — ALIEN THREAT</div><div class="body"><div id="aboutText"><p><b>Projeto Primata Games em 2026.</b></p><p><b>ALIEN THREAT:</b> Pilote um disco voador sobre uma cidade procedural viva, agora com serviços urbanos, fazendas, aeroporto, parque de diversões, instalação secreta, transportes, profissionais, animais e objetos de rua.</p><p><b>RAIO TELEPORT:</b> Segure <b>Espaço</b> para transferir alvos para a nave-mãe. Construções deixam destroços; humanos deixam esqueletos com pequenas variações visuais.</p><p><b>BOOST:</b> Segure <b>X</b> para propulsão de emergência. Cada acionamento contínuo dura no máximo <b>5 segundos</b> e consome a mesma energia usada pelo raio teleportador. Solte X para armar um novo acionamento.</p><p><b>TIP:</b> Use o boost para cruzar áreas vazias ou escapar do fogo defensivo, mas preserve energia suficiente para abduzir quarteirões densos.</p></div><button class="back">Voltar</button></div></div></div>
+<div id="pauseScreen" class="screen hidden"><div class="window"><div class="title">PAUSADO</div><div class="body"><div class="menu"><button id="resume">Continuar</button><button id="restart">Reiniciar</button><button id="quit">Menu principal</button><button id="pauseCollection">↩ Voltar ao Menu de Mini Games</button></div></div></div></div>
+<div id="overScreen" class="screen hidden"><div class="window"><div class="title" id="overTitle">RUN OVER</div><div class="body"><p id="overReason"></p><div id="overStats" class="overstats"></div><div class="menu"><button id="overRestart">Reiniciar</button><button id="overMenu">Menu principal</button><button id="overCollection">↩ Voltar ao Menu de Mini Games</button></div></div></div></div>
+<button id="pauseBtn" class="pause hidden">II</button><div id="touch" class="touch hidden"><div id="pad" class="pad"><div id="nub" class="nub"></div></div><button id="jump" class="act">RAIO</button><button id="trick" class="act trick">TURBO</button></div><div id="worldHint"></div><div id="scan" class="scan"></div><div id="cinematicFx"><div id="cinematicBars"></div><div id="kaijuTitle"><b>UPLINK SATURATED</b><span>MOTHERSHIP TRANSFER EVENT</span></div><div id="toxicVignette"></div></div><div id="gameFade" class="gamefade"></div><div id="incidentCinema"><div id="alertCard"><small>EMERGENCY BROADCAST SYSTEM</small><b></b><span></span></div><div id="ionFx"></div></div></div></div><div id="rotate">Rotate device to landscape</div>
 <script>'use strict';
 const W=640,H=480,TAU=Math.PI*2,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],cv=$('#c'),g=cv.getContext('2d');g.imageSmoothingEnabled=false;
 const IS_MOBILE=matchMedia('(pointer: coarse)').matches,MIN_ZOOM=IS_MOBILE?.32:.34,MAX_ZOOM=1,MAX_RADIUS=600,DEBUG_CAMERA=false,MAX_SPAWN_PER_UPDATE=IS_MOBILE?4:7,MAX_ENTITIES=IS_MOBILE?125:170,MAX_PARTICLES=IS_MOBILE?280:450,MAX_MARKS=IS_MOBILE?220:350,MAX_TRAIL=500;
@@ -223,7 +226,7 @@ function damageLargeStructure(e,power){if(e.maxHp<=1)return false;if(canOverrun(
 
 function clamp(v,a,b){return Math.max(a,Math.min(b,v))}function lerp(a,b,t){return a+(b-a)*clamp(t,0,1)}
 function radiusFromMass(mass){let raw=Math.sqrt(Math.max(0,mass));if(raw<=80)return raw;if(raw<=160)return 80+(raw-80)*.7;return Math.min(MAX_RADIUS,136+(raw-160)*.45)}
-function calculateTargetZoom(r){let z;if(r<=40)z=1;else if(r<=75)z=lerp(1,.9,(r-40)/35);else if(r<=130)z=lerp(.9,.79,(r-75)/55);else if(r<=180)z=lerp(.79,.70,(r-130)/50);else if(r<=300)z=lerp(.70,.58,(r-180)/120);else if(r<=450)z=lerp(.58,.46,(r-300)/150);else z=lerp(.46,IS_MOBILE?.35:.37,(r-450)/150);return clamp(z,MIN_ZOOM,MAX_ZOOM)}
+function calculateTargetZoom(r){let z;if(r<=40)z=1;else if(r<=75)z=lerp(1,.9,(r-40)/35);else if(r<=130)z=lerp(.9,.79,(r-75)/55);else if(r<=180)z=lerp(.79,.70,(r-130)/50);else if(r<=300)z=lerp(.70,.58,(r-180)/120);else if(r<=450)z=lerp(.58,.46,(r-300)/150);else z=lerp(.46,IS_MOBILE?.35:.37,(r-450)/150);return clamp(z*.5,MIN_ZOOM*.88,MAX_ZOOM*.5)}
 function getFinalZoom(){return camera.finalZoom}function getCameraBounds(){let z=getFinalZoom(),hw=W/(2*z),hh=H/(2*z);return{left:camera.x-hw,right:camera.x+hw,top:camera.y-hh,bottom:camera.y+hh,width:hw*2,height:hh*2}}
 function screenToWorld(x,y){let z=getFinalZoom();return{x:camera.x+(x-W/2)/z,y:camera.y+(y-H/2)/z}}function worldToScreen(x,y){let z=getFinalZoom();return{x:W/2+(x-camera.x)*z,y:H/2+(y-camera.y)*z}}
 function worldPixelSize(){return 1/getFinalZoom()}function isVisible(e,margin=80){let b=camera.bounds||getCameraBounds(),ex=margin+(e.size||0);return e.x>=b.left-ex&&e.x<=b.right+ex&&e.y>=b.top-ex&&e.y<=b.bottom+ex}
@@ -335,7 +338,7 @@ function scoreBurst(points,e,chain=''){if(mode==='zen'||!e)return;let layer=$('#
 
 let lastRecordSave=0;
 function saveLocalRecord(){if(PREVIEW)return;let sc=JSON.parse(localStorage.ppclassicScores||'{}');sc.modes=sc.modes||{};if(mode!=='zen'){let m=sc.modes[mode]||{};m.score=Math.max(m.score||0,score||0);m.distance=Math.max(m.distance||0,worldState.absoluteDistance||0);m.buried=Math.max(m.buried||0,buried||0);m.missed=Math.max(m.missed||0,miss||0);sc.modes[mode]=m}sc.free=Math.max(sc.free||0,score||0);sc.bestSize=Math.max(sc.bestSize||0,p.r||0);sc.bestDistance=Math.max(sc.bestDistance||0,worldState.absoluteDistance||0);sc.bestCombo=Math.max(sc.bestCombo||0,deluxe.bestCombo||0);sc.buried=Math.max(sc.buried||0,buried||0);sc.lastSession=sessionSnapshot();if(mode==='zen'){sc.zenLast=sc.lastSession;sc.zenBestTime=Math.max(sc.zenBestTime||0,time||0)}localStorage.ppclassicScores=JSON.stringify(sc);lastRecordSave=time||0}
-function baseReset(m='survival'){saveLocalRecord();flushShared();mode=m;state='play';time=dist=score=style=gates=miss=cam=shake=buried=0;life=100;terrainNotice=0;deathCrash=null;santa=null;ufo=null;beast=null;cinematic={epic:false,t:0,triggered:false,flash:0,rumble:0};ambientMotes.length=0;amoebaMotion={phase:0,push:0,dirX:1,dirY:0,flow:0,membrane:0};military.length=0;militaryShots.length=0;militaryDirector={level:0,nextSpawn:18,attacks:0};$('#cinematicFx').classList.remove('epic');nextSanta=rnd(150,260);nextUfo=rnd(90,140);sessionStats=freshSessionStats();zenHudLast=-1;clearTimeout(endFadeTimer);$('#gameFade').classList.remove('active');world=[];fx=[];trail=[];marks=[];absorptionFx=[];biomassAssist={stage:0,active:true,waiting:false,exhausted:false,blocked:false,totalMass:0,peakMass:81};p={x:320,y:220,vx:0,vy:0,speed:0,speedPeak:0,r:9,targetR:9,mass:81,roll:0,boost:100,growthPulse:0,trailTick:0,heading:0,rollDir:1,bloodiness:0};p.speed=0;p.speedPeak=0;camera.x=p.x;camera.y=p.y;camera.zoom=camera.targetZoom=camera.impactZoom=camera.growthZoom=camera.finalZoom=1;camera.lookAheadX=0;camera.lookAheadY=0;camera.bounds=getCameraBounds();worldState.absoluteDistance=0;worldState.localDistance=0;worldState.originOffsetX=worldState.originOffsetY=0;contaminationStore.clear();contaminationStep=0;worldState.generatedChunks.clear();worldState.activeChunks.clear();worldState.generationQueue.length=0;worldState.currentChunkX=worldState.currentChunkY=0;deluxe.combo=deluxe.comboTimer=deluxe.bestCombo=0;deluxe.variety.clear();structureCombo={count:0,lastAt:-99,expires:0,mult:1,best:0,lastTier:0};crowdAudioTimer=0;windAudioTimer=0;crawlAudioTimer=0;growthAudioRadius=9;musicRecoveryCooldown=0;lastMusicBeat=0;pointerSteerUntil=0;touchSteering=false;gpSteerX=gpSteerY=0;input.x=0;input.y=0;deluxe.lastBiome='alpine';deluxe.weather='clear';deluxe.weatherStrength=0;updateChunkManager();$$('.screen').forEach(x=>x.classList.add('hidden'));$('#hud').classList.remove('hidden');$('#modeHud').classList.remove('hidden');$('#touch').classList.remove('hidden');$('#pauseBtn').classList.remove('hidden');touchSharedStart();updateModeHud();let wh=$('#worldHint');wh.textContent=cfg.lang==='pt-BR'?'∞ AMEAÇA EM MOVIMENTO · CIDADE INFINITA':'∞ MOVING THREAT · INFINITE CITY';wh.classList.add('show');setTimeout(()=>wh.classList.remove('show'),2800);beginRunAudio(true)}
+function baseReset(m='survival'){saveLocalRecord();flushShared();mode=m;state='play';time=dist=score=style=gates=miss=cam=shake=buried=0;life=100;terrainNotice=0;deathCrash=null;santa=null;ufo=null;beast=null;cinematic={epic:false,t:0,triggered:false,flash:0,rumble:0};ambientMotes.length=0;amoebaMotion={phase:0,push:0,dirX:1,dirY:0,flow:0,membrane:0};military.length=0;militaryShots.length=0;militaryDirector={level:0,nextSpawn:18,attacks:0};$('#cinematicFx').classList.remove('epic');nextSanta=rnd(150,260);nextUfo=rnd(90,140);sessionStats=freshSessionStats();zenHudLast=-1;clearTimeout(endFadeTimer);$('#gameFade').classList.remove('active');world=[];fx=[];trail=[];marks=[];absorptionFx=[];biomassAssist={stage:0,active:true,waiting:false,exhausted:false,blocked:false,totalMass:0,peakMass:81};p={x:320,y:220,vx:0,vy:0,speed:0,speedPeak:0,r:9,targetR:9,mass:81,roll:0,boost:100,growthPulse:0,trailTick:0,heading:0,rollDir:1,bloodiness:0};p.speed=0;p.speedPeak=0;camera.x=p.x;camera.y=p.y;camera.zoom=camera.targetZoom=camera.finalZoom=calculateTargetZoom(p.r);camera.impactZoom=camera.growthZoom=1;camera.lookAheadX=0;camera.lookAheadY=0;camera.bounds=getCameraBounds();worldState.absoluteDistance=0;worldState.localDistance=0;worldState.originOffsetX=worldState.originOffsetY=0;contaminationStore.clear();contaminationStep=0;worldState.generatedChunks.clear();worldState.activeChunks.clear();worldState.generationQueue.length=0;worldState.currentChunkX=worldState.currentChunkY=0;deluxe.combo=deluxe.comboTimer=deluxe.bestCombo=0;deluxe.variety.clear();structureCombo={count:0,lastAt:-99,expires:0,mult:1,best:0,lastTier:0};crowdAudioTimer=0;windAudioTimer=0;crawlAudioTimer=0;growthAudioRadius=9;musicRecoveryCooldown=0;lastMusicBeat=0;pointerSteerUntil=0;touchSteering=false;gpSteerX=gpSteerY=0;input.x=0;input.y=0;deluxe.lastBiome='alpine';deluxe.weather='clear';deluxe.weatherStrength=0;updateChunkManager();$$('.screen').forEach(x=>x.classList.add('hidden'));$('#hud').classList.remove('hidden');$('#modeHud').classList.remove('hidden');$('#touch').classList.remove('hidden');$('#pauseBtn').classList.remove('hidden');touchSharedStart();updateModeHud();let wh=$('#worldHint');wh.textContent=cfg.lang==='pt-BR'?'∞ AMEAÇA EM MOVIMENTO · CIDADE INFINITA':'∞ MOVING THREAT · INFINITE CITY';wh.classList.add('show');setTimeout(()=>wh.classList.remove('show'),2800);beginRunAudio(true)}
 function rnd(a,b){return a+Math.random()*(b-a)}
 const OBJECT_STATS={tree:[18,70],bush:[7,15],rock:[11,30],bump:[5,5],ramp:[9,20],npc:[8,35],kids:[7,45],biomassman:[10,45],chalet:[25,260],police:[35,520],hospital:[42,720],fire:[39,620],school:[38,600],shop:[29,330],hotel:[46,900],parking:[34,450],car:[12,75],biomassmobile:[10,55],wolf:[9,65],bear:[22,240],penguin:[6,28],child:[5,25],villager:[7,42],medic:[7,55],officer:[8,60],firefighter:[8,65],vendor:[7,48],tourist:[7,40],dog:[6,35],bakery:[30,380],cafe:[28,350],church:[40,700],library:[36,560],market:[38,610],townhall:[44,820],garage:[32,440],gift:[6,20],santa:[38,520],resort:[72,1800],lodge:[68,1500],warehouse:[88,2400],apartment:[105,3400],mall:[120,4400],factory:[132,5200],arena:[150,6800],cityBlock:[180,9000],van:[15,110],pickup:[17,130],ambulance:[18,180],policeCar:[16,160],fireTruck:[24,260],truck:[26,300],maintenance:[18,145],bench:[5,12],hydrant:[5,18],crate:[5,14],tent:[10,32],campfire:[6,22],logBench:[7,18],ferrisWheel:[72,1900],carousel:[48,850],funBooth:[18,120],cliffWall:[38,0],river:[1,0],lake:[1,0],playground:[34,420],plazaStatue:[15,260],fairStall:[15,135],iceRink:[60,980],skiCenter:[78,1750],curlingClub:[62,1350],shoppingCenter:[112,3900],schoolBus:[27,330],biomassPlow:[27,340],monsterTruck:[31,520],dogSledHunter:[24,310],billboard:[26,170],railTrack:[40,90],train:[54,620],waterTower:[42,520],powerPlant:[102,3300],sheepPasture:[58,420],buffaloPasture:[64,520],eskimoVillage:[52,860],militaryBase:[116,3600],skatePark:[56,520]};
 function spawnX(size=10){let b=camera.bounds||getCameraBounds(),m=Math.max(30,size*.75);return rnd(b.left+m,b.right-m)}
@@ -393,7 +396,11 @@ function blocked(e){if(e.bumpCooldown>0)return;if(mode==='zen'){e.bumpCooldown=.
 function crash(){p.speed*=.78;shake=3}
 function padInput(){let gp=[...navigator.getGamepads?.()||[]].find(Boolean);if(!gp){gpSteerX=gpSteerY=0;return}let ax=Math.abs(gp.axes[0]||0)>.15?gp.axes[0]:0,ay=Math.abs(gp.axes[1]||0)>.15?gp.axes[1]:0;gpSteerX=ax;gpSteerY=ay;let j=!!gp.buttons[0]?.pressed,pa=!!gp.buttons[9]?.pressed;if(j&&!input.gpj)input.jump=true;if(pa&&!input.gpp)pause();input.gpj=j;input.gpp=pa;input.trick=!!gp.buttons[1]?.pressed}
 addEventListener('keydown',e=>{input.keys[e.code]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault();if(e.code==='Escape')pause();if(e.code==='F2'&&state==='play')reset(mode);if(e.code==='KeyH')$('#hud').classList.toggle('hidden')});addEventListener('keyup',e=>input.keys[e.code]=false);
-cv.addEventListener('mousemove',e=>{if(state!=='play')return;let r=cv.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*W,sy=(e.clientY-r.top)/r.height*H,m=screenToWorld(sx,sy);input.x=clamp((m.x-p.x)/92,-1,1);input.y=clamp((m.y-p.y)/115,-1,1);pointerSteerUntil=performance.now()+320});cv.oncontextmenu=e=>e.preventDefault();
+cv.addEventListener('mousemove',e=>{if(state!=='play')return;let r=cv.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*W,sy=(e.clientY-r.top)/r.height*H,m=screenToWorld(sx,sy);input.x=clamp((m.x-p.x)/92,-1,1);input.y=clamp((m.y-p.y)/115,-1,1);pointerSteerUntil=performance.now()+320});
+cv.addEventListener('mousedown',e=>{if(state!=='play')return;if(e.button===0){input.keys.Space=true;unlockAudioFromGesture();e.preventDefault()}else if(e.button===2){input.keys.KeyX=true;unlockAudioFromGesture();e.preventDefault()}});
+addEventListener('mouseup',e=>{if(e.button===0)input.keys.Space=false;else if(e.button===2)input.keys.KeyX=false});
+cv.addEventListener('mouseleave',()=>{input.keys.Space=false;input.keys.KeyX=false});
+cv.oncontextmenu=e=>e.preventDefault();
 function updateFx(dt){updateAbsorptionFx(dt);for(let q of fx){q.life-=dt;q.x+=q.vx*dt;q.y+=q.vy*dt;let grav=q.type==='deathSnow'?205:q.type==='deathRock'?275:q.type==='deathDust'?90:q.type==='debris'?65:q.type==='spark'?35:q.type==='bioFragment'?28:q.type==='radioBubble'?-24:-8;q.vy+=grav*dt;q.vx*=q.type==='deathSnow'?.98:q.type==='deathRock'?.986:.992;q.size+=q.type==='smoke'||q.type==='deathDust'?dt*4.2:0;if((q.type==='deathSnow'||q.type==='deathRock')&&deathCrash&&q.y>deathCrash.surfaceY-q.size*.42){q.y=deathCrash.surfaceY-q.size*.42;if(Math.abs(q.vy)>22){q.vy*=-q.type==='deathRock'?.29:.2;q.vx*=.7}else q.vy=0}}fx=fx.filter(q=>q.life>0)}
 function deathImpactBurst(finalHit=false){if(!deathCrash)return;let d=deathCrash,energy=Math.min(1.75,.55+d.startSpeed/460+p.r/330),count=finalHit?Math.min(IS_MOBILE?42:70,Math.round(12+p.r*.28+d.startSpeed*.035)):Math.min(IS_MOBILE?20:32,Math.round(7+p.r*.12));for(let i=0;i<count;i++){let side=(i/(Math.max(1,count-1)))*2-1,spread=(.25+Math.abs(side)*.75),biomass=!finalHit||i%7!==0;fx.push({type:biomass?'deathSnow':'deathRock',x:p.x+side*p.r*rnd(.12,.72),y:d.surfaceY-rnd(0,Math.max(2,p.r*.08)),vx:side*rnd(35,finalHit?175:105)*energy+rnd(-12,12),vy:-rnd(finalHit?42:25,finalHit?150:88)*energy*spread,size:rnd(1.4,Math.max(2.5,p.r*(finalHit?.065:.035))),life:rnd(.55,finalHit?1.55:.95),c:biomass?(i%3?'#dce8d8':'#8fb699'):(i%2?'#526168':'#7d898d')})}for(let i=0;i<(finalHit?Math.min(24,7+p.r/7):Math.min(10,3+p.r/14));i++)fx.push({type:'deathDust',x:p.x+rnd(-p.r*.55,p.r*.55),y:d.surfaceY-rnd(0,3),vx:rnd(-28,28),vy:-rnd(18,finalHit?70:42),size:rnd(2,Math.max(4,p.r*.065)),life:rnd(.38,finalHit?.95:.62),c:'#fff'});shake=Math.max(shake,finalHit?Math.min(24,9+p.r*.05+d.startSpeed*.018):Math.min(13,5+p.r*.025+d.startSpeed*.009));tone(finalHit?48:74,finalHit?.22:.11,finalHit?'sawtooth':'triangle',finalHit?.055:.035)}
 function spawnDeathShards(){if(!deathCrash||deathCrash.shattered)return;let d=deathCrash;d.shattered=true;let count=Math.min(IS_MOBILE?95:165,Math.round(32+p.r*.68+d.startSpeed*.09)),energy=Math.min(1.9,.72+d.startSpeed/410+p.r/285);for(let i=0;i<count;i++){let a=(i/count)*TAU+rnd(-.18,.18),rad=rnd(0,p.r*.8),biomass=i%10!==0;fx.push({type:biomass?'deathSnow':'deathRock',x:p.x+Math.cos(a)*rad*.66,y:d.surfaceY-Math.abs(Math.sin(a))*rad*.18-rnd(0,p.r*.1),vx:Math.cos(a)*rnd(48,205)*energy+d.startVX*.08,vy:-rnd(75,245)*energy-Math.abs(Math.sin(a))*60,size:rnd(Math.max(1.5,p.r*.022),Math.max(3.2,p.r*.105)),life:rnd(1.25,2.45),c:biomass?(i%5?'#f3fdff':'#b8dbe2'):(i%2?'#56656b':'#899397')})}deathImpactBurst(true);for(let i=0;i<Math.min(38,12+p.r/4.5);i++)fx.push({type:'deathDust',x:p.x+rnd(-p.r*.72,p.r*.72),y:d.surfaceY-rnd(0,p.r*.18),vx:rnd(-45,45),vy:rnd(-82,-18),size:rnd(3,Math.max(6,p.r*.085)),life:rnd(.7,1.35),c:'#fff'});marks.push({kind:'impact',x:p.x,y:d.surfaceY+1,size:Math.max(20,p.r*.78),life:2.8,c:'#8dafb8'});for(let k=0;k<6;k++){let a=(-.86+k*.34)+rnd(-.05,.05),len=Math.max(18,p.r*(.48+rnd(0,.42)));marks.push({kind:'crack',x:p.x,y:d.surfaceY+1,size:len,angle:a,c:'#536a72',life:3})}shake=Math.min(30,12+p.r*.06+d.startSpeed*.026);tone(42,.3,'square',.03)}
@@ -453,9 +460,9 @@ if(!santa&&time>=nextSanta){if(Math.random()>.22){nextSanta=time+rnd(50,95)}else
 p.speed=Math.max(p.speed,p.speedPeak||0);p.speedPeak=p.speed;deluxe.comboTimer-=dt;if(deluxe.comboTimer<=0&&deluxe.combo>0){deluxe.combo=Math.max(0,deluxe.combo-dt*4);if(deluxe.combo<.5){deluxe.combo=0;deluxe.variety.clear()}}if(structureCombo.count>0&&time>structureCombo.expires){structureCombo.count=0;structureCombo.mult=1;structureCombo.lastTier=0}updateEnvironmentalAudio(dt);updateWeather(dt);if(fx.length>MAX_PARTICLES)fx.splice(0,fx.length-MAX_PARTICLES);if(marks.length>MAX_MARKS)marks.splice(0,marks.length-MAX_MARKS);if(trail.length>MAX_TRAIL)trail.splice(0,trail.length-MAX_TRAIL);updateFx(dt);if(mode!=='zen')score+=Math.floor(p.speed*dt*.025);if(mode==='timeattack'&&time>=timeLimit){finish('time');return}updateModeHud();updateGameHud();shake=Math.max(0,shake-12*dt)}
 function px(x,y,w,h,c){g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))}
 function shadow(x,y,w){g.fillStyle='#8bb7c555';g.beginPath();g.ellipse(x,y,w,2,0,0,TAU);g.fill()}
-function drawWindow(x,y,w=6,h=6,lit=false){px(x,y,w,h,lit?'#ffd76a':'#8ac9d9');px(x,y,w,1,'#eaffff');px(x,y,1,h,'#5e8590')}function drawRoof(x,y,w,h,c){g.fillStyle=c;g.beginPath();g.moveTo(x-w/2-3,y);g.lineTo(x,y-h);g.lineTo(x+w/2+3,y);g.fill();px(x-w/2,y-2,w,3,'#f5ffff')}function drawDoor(x,y,w=7,h=11,c='#51392d'){px(x-w/2,y-h,w,h,c);px(x+w/2-2,y-h/2,1,1,'#dbc47a')}function drawSign(x,y,text,c='#263d4a'){g.fillStyle='#eef7f8';g.fillRect(x-10,y-6,20,7);g.fillStyle=c;g.font='bold 4px monospace';g.textAlign='center';g.fillText(text,x,y-1)}function drawVehicleDeluxe(e,x,y){let specialColor=e.type==='schoolBus'?'#e8b72b':e.type==='truck'?'#e7782f':e.type==='monsterTruck'?'#542a75':null,c=specialColor||['#d83b54','#347db3','#e0a72d','#6c5798','#4f8b62','#b46b3f'][e.palette%6],long=['van','ambulance','policeCar','schoolBus'].includes(e.type),truck=['fireTruck','truck','maintenance','truck','monsterTruck'].includes(e.type),w=e.type==='schoolBus'?32:e.type==='monsterTruck'?30:truck?28:long?24:22,h=e.type==='monsterTruck'?13:truck?11:8;px(x-w/2,y-h,w,h,c);px(x-w*.28,y-h-5,w*.5,6,c);drawWindow(x-w*.2,y-h-4,5,4,false);drawWindow(x+1,y-h-4,5,4,false);px(x-w*.35,y-1,5,3,'#20262a');px(x+w*.18,y-1,5,3,'#20262a');if(e.type==='ambulance')px(x-2,y-h+1,4,4,'#fff');if(e.type==='policeCar')px(x-3,y-h-7,6,2,'#e33');if(e.type==='fireTruck')px(x-w/2+3,y-h-4,w-6,2,'#eee');if(e.type==='schoolBus'){px(x-w/2+3,y-h+2,w-6,2,'#222');for(let i=0;i<4;i++)px(x-w*.28+i*6,y-h-4,4,3,'#5d8290')}if(e.type==='truck'){g.fillStyle='#909ba0';g.beginPath();g.moveTo(x-w/2-9,y-1);g.lineTo(x-w/2+2,y-9);g.lineTo(x-w/2+2,y+1);g.closePath();g.fill()}if(e.type==='monsterTruck'){px(x-w*.38,y+1,8,6,'#181b1e');px(x+w*.12,y+1,8,6,'#181b1e');px(x-w*.28,y-h-4,w*.55,3,'#ece54a')}if(e.engine)px(x-awaySign(e)*w/2,y-3,2,2,'#b9dde5')}function awaySign(e){return Math.sign(e.x-p.x)||1}
+function drawWindow(x,y,w=6,h=6,lit=false){px(x,y,w,h,lit?'#ffd76a':'#8ac9d9');px(x,y,w,1,'#eaffff');px(x,y,1,h,'#5e8590')}function drawRoof(x,y,w,h,c){g.fillStyle=c;g.beginPath();g.moveTo(x-w/2-3,y);g.lineTo(x,y-h);g.lineTo(x+w/2+3,y);g.fill();px(x-w/2,y-2,w,3,'#f5ffff')}function drawDoor(x,y,w=7,h=11,c='#51392d'){px(x-w/2,y-h,w,h,c);px(x+w/2-2,y-h/2,1,1,'#dbc47a')}function drawSign(x,y,text,c='#263d4a'){g.fillStyle='#eef7f8';g.fillRect(x-10,y-6,20,7);g.fillStyle=c;g.font='bold 4px monospace';g.textAlign='center';g.fillText(text,x,y-1)}function drawVehicleDeluxe(e,x,y){let specialColor=e.type==='schoolBus'?'#e8b72b':e.type==='truck'?'#e7782f':e.type==='monsterTruck'?'#542a75':null,c=specialColor||['#f04467','#268ee8','#f2bd2f','#8c58d6','#38aa6d','#e57837'][e.palette%6],long=['van','ambulance','policeCar','schoolBus'].includes(e.type),truck=['fireTruck','truck','maintenance','truck','monsterTruck'].includes(e.type),w=e.type==='schoolBus'?32:e.type==='monsterTruck'?30:truck?28:long?24:22,h=e.type==='monsterTruck'?13:truck?11:8;px(x-w/2,y-h,w,h,c);px(x-w*.28,y-h-5,w*.5,6,c);drawWindow(x-w*.2,y-h-4,5,4,false);drawWindow(x+1,y-h-4,5,4,false);px(x-w*.35,y-1,5,3,'#20262a');px(x+w*.18,y-1,5,3,'#20262a');if(e.type==='ambulance')px(x-2,y-h+1,4,4,'#fff');if(e.type==='policeCar')px(x-3,y-h-7,6,2,'#e33');if(e.type==='fireTruck')px(x-w/2+3,y-h-4,w-6,2,'#eee');if(e.type==='schoolBus'){px(x-w/2+3,y-h+2,w-6,2,'#222');for(let i=0;i<4;i++)px(x-w*.28+i*6,y-h-4,4,3,'#5d8290')}if(e.type==='truck'){g.fillStyle='#909ba0';g.beginPath();g.moveTo(x-w/2-9,y-1);g.lineTo(x-w/2+2,y-9);g.lineTo(x-w/2+2,y+1);g.closePath();g.fill()}if(e.type==='monsterTruck'){px(x-w*.38,y+1,8,6,'#181b1e');px(x+w*.12,y+1,8,6,'#181b1e');px(x-w*.28,y-h-4,w*.55,3,'#ece54a')}if(e.engine)px(x-awaySign(e)*w/2,y-3,2,2,'#b9dde5')}function awaySign(e){return Math.sign(e.x-p.x)||1}
 function drawProceduralBuilding(e,x,y){let a=e.arch,w=e.w,h=e.h,baseY=y,top=y-h;g.save();g.fillStyle='#7895a055';g.beginPath();g.ellipse(x,baseY+2,w*.46,Math.max(2,w*.06),0,0,TAU);g.fill();g.fillStyle=a.wall;g.fillRect(x-w/2,top,w,h);if(a.pattern==='timber'){g.strokeStyle=a.trim;g.lineWidth=Math.max(1,w*.025);for(let xx=x-w*.4;xx<=x+w*.4;xx+=Math.max(9,w/4)){g.beginPath();g.moveTo(xx,top+3);g.lineTo(xx,baseY);g.stroke()}g.beginPath();g.moveTo(x-w/2,top+h*.45);g.lineTo(x+w/2,top+h*.45);g.stroke()}else if(a.pattern==='brick'){g.strokeStyle='#5a4a4438';g.lineWidth=1;for(let yy=top+7;yy<baseY;yy+=7){g.beginPath();g.moveTo(x-w/2,yy);g.lineTo(x+w/2,yy);g.stroke();for(let xx=x-w/2+((yy/7|0)%2?6:0);xx<x+w/2;xx+=12){g.beginPath();g.moveTo(xx,yy-7);g.lineTo(xx,yy);g.stroke()}}}else if(a.pattern==='stone'){for(let i=0;i<16;i++){let xx=x-w*.45+((i*37+a.seed*13)%Math.max(8,w*.9)),yy=top+5+((i*23+a.seed*7)%Math.max(7,h-9));g.fillStyle=i%2?'#ffffff24':'#46545b22';g.beginPath();g.ellipse(xx,yy,2+(i%3),1.5+(i%2),0,0,TAU);g.fill()}}else if(a.pattern==='stripe'){g.fillStyle=a.accent+'35';for(let xx=x-w/2;xx<x+w/2;xx+=12)g.fillRect(xx,top,5,h)}let rows=Math.max(1,a.floors),cols=Math.max(2,a.windowCols),wx=w/(cols+1),wy=h/(rows+1);for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){let xx=x-w/2+wx*(c+1),yy=top+wy*(r+1);g.fillStyle=((r*cols+c+a.seed|0)%5===0||a.lit>.72)?'#ffd978':'#8fd5e5';g.fillRect(xx-3,yy-3,6,6);g.fillStyle='#eaffff88';g.fillRect(xx-2,yy-2,4,1)}g.fillStyle=a.trim;g.fillRect(x-4,baseY-12,8,12);if(a.roof==='gable'){g.fillStyle=a.accent;g.beginPath();g.moveTo(x-w*.58,top);g.lineTo(x,top-Math.min(28,h*.36));g.lineTo(x+w*.58,top);g.closePath();g.fill()}else if(a.roof==='hip'){g.fillStyle=a.accent;g.beginPath();g.moveTo(x-w*.56,top);g.lineTo(x-w*.25,top-18);g.lineTo(x+w*.25,top-18);g.lineTo(x+w*.56,top);g.closePath();g.fill()}else if(a.roof==='mansard'){g.fillStyle=a.accent;g.beginPath();g.moveTo(x-w*.55,top);g.lineTo(x-w*.35,top-19);g.lineTo(x+w*.35,top-19);g.lineTo(x+w*.55,top);g.closePath();g.fill();g.fillStyle=a.trim;g.fillRect(x-w*.36,top-21,w*.72,3)}else if(a.roof==='tower'){g.fillStyle=a.accent;g.beginPath();g.moveTo(x-w*.55,top);g.lineTo(x-w*.2,top-13);g.lineTo(x+w*.2,top-13);g.lineTo(x+w*.55,top);g.closePath();g.fill();g.fillStyle=a.trim;g.fillRect(x-5,top-26,10,14);g.beginPath();g.moveTo(x-8,top-26);g.lineTo(x,top-38);g.lineTo(x+8,top-26);g.closePath();g.fill()}else if(a.roof==='shed'){g.fillStyle=a.accent;g.beginPath();g.moveTo(x-w*.55,top-3);g.lineTo(x+w*.55,top-14);g.lineTo(x+w*.55,top);g.lineTo(x-w*.55,top);g.closePath();g.fill()}else{g.fillStyle=a.accent;g.fillRect(x-w*.53,top-5,w*1.06,6)}g.fillStyle='#fff';g.globalAlpha=.72*a.biomass;g.fillRect(x-w*.43,top-3,w*.86,2);g.globalAlpha=1;let label={hospital:'✚',police:'POLICE',fire:'FIRE',school:'SCHOOL',shop:'SHOP',hotel:'HOTEL',bakery:'BAKERY',cafe:'CAFE',library:'LIBRARY',market:'MARKET',church:'✦',townhall:'HALL',garage:'GARAGE',factory:'FACTORY',mall:'MALL',resort:'RESORT'}[e.type];if(label){g.font='bold '+Math.max(5,Math.min(9,w*.1))+'px system-ui';g.textAlign='center';g.fillStyle='#20343b';g.fillText(label,x,top+10)}g.fillStyle='#4b5d6428';g.fillRect(x+w*.32,top+4,w*.12,h-7);g.fillStyle='#f4ffffaa';g.fillRect(x-w*.48,top-2,w*.96,Math.max(1,w*.025));if(a.roof!=='flat'&&a.roof!=='shed'&&((a.seed|0)%3===0)){g.fillStyle='#555f64';g.fillRect(x+w*.2,top-18,Math.max(3,w*.07),18);g.fillStyle='#f4ffff';g.fillRect(x+w*.18,top-19,Math.max(5,w*.11),2)}if(a.floors>=2&&w>42){g.strokeStyle=a.trim+'88';g.lineWidth=2;g.beginPath();g.moveTo(x-w*.38,baseY-h*.43);g.lineTo(x+w*.38,baseY-h*.43);g.stroke()}g.restore()}
-function drawHumanDeluxe(e,x,y,child=false,offset=0){let panic=e.panic||0,bob=Math.sin(time*(5+panic*7)+e.phase+offset)*1.4,sc=child?.72:1,role=e.type==='npc'?'villager':e.type,coat={villager:'#557ca2',medic:'#f1f5f2',officer:'#28577d',firefighter:'#d84a3f',vendor:'#65914d',tourist:'#a46aa0',child:'#e54f76'}[role]||'#557ca2',hat={villager:'#344a61',medic:'#eaf4f2',officer:'#183550',firefighter:'#f0b62f',vendor:'#9a6a3d',tourist:'#e9a13d',child:'#34577c'}[role]||'#344a61';g.save();g.translate(x,y+bob);g.scale(sc,sc);let stride=Math.sin(time*(7+panic*8)+e.phase+offset)*3;g.fillStyle='#6f91a066';g.beginPath();g.ellipse(0,2,6,1.8,0,0,TAU);g.fill();g.strokeStyle='#243642';g.lineWidth=1.5;g.beginPath();g.moveTo(-2,-2);g.lineTo(-3+stride,1);g.moveTo(2,-2);g.lineTo(3-stride,1);g.stroke();g.fillStyle='#1b2932';g.fillRect(-5+stride,-1,4,2);g.fillRect(1-stride,-1,4,2);g.fillStyle=coat;g.beginPath();g.roundRect(-4.5,-12.5,9,11.5,3);g.fill();g.fillStyle='#ffffff35';g.fillRect(-3.5,-11.5,1.3,8);g.strokeStyle=coat;g.lineWidth=2.4;g.beginPath();g.moveTo(-3,-10);g.lineTo(-7-stride*.25,-5);g.moveTo(3,-10);g.lineTo(7+stride*.25,-6);g.stroke();g.fillStyle='#eab78d';g.beginPath();g.arc(0,-16.4,4.1,0,TAU);g.fill();g.fillStyle=hat;g.beginPath();g.arc(0,-18.4,4.35,Math.PI,TAU);g.fill();g.fillRect(-4.7,-18.8,9.4,2);g.fillStyle='#18252d';g.fillRect(-2.2,-16.7,1,1);g.fillRect(1.2,-16.7,1,1);g.fillStyle=panic>.55?'#7b1d27':'#7c453c';g.fillRect(-1.5,-14.5,3,panic>.55?1.4:.7);let scarf=['#d74b5c','#e1b435','#3e8d79','#754da3'][(e.palette||0)%4];g.fillStyle=scarf;g.fillRect(-4.4,-12.4,8.8,1.7);g.fillRect(2.3,-11.2,1.6,4);if(role==='medic'){g.fillStyle='#d8324d';g.fillRect(-1.3,-9,2.6,5);g.fillRect(-3,-7.5,6,2)}if(role==='officer'){g.fillStyle='#e6c15a';g.beginPath();g.arc(2,-9,1.3,0,TAU);g.fill();g.fillStyle='#182f50';g.fillRect(-4.3,-18.8,8.6,1)}if(role==='firefighter'){g.fillStyle='#f5df55';g.fillRect(-4.5,-13,9,1.5);g.fillRect(-3.8,-7,7.6,1)}if(role==='vendor'){g.fillStyle='#b77942';g.fillRect(4,-9,5,5)}if(role==='tourist'){g.fillStyle='#344956';g.fillRect(-7,-12,4,6);g.strokeStyle='#344956';g.beginPath();g.moveTo(-5,-12);g.lineTo(-2,-9);g.stroke();g.fillStyle='#202b32';g.fillRect(3,-18,3,2)}g.restore()}
+function drawHumanDeluxe(e,x,y,child=false,offset=0){let panic=e.panic||0,bob=Math.sin(time*(5+panic*7)+e.phase+offset)*1.4,sc=child?.72:1,role=e.type==='npc'?'villager':e.type,coat={villager:'#3e8bc7',medic:'#f7fbff',officer:'#2265a0',firefighter:'#ef4338',vendor:'#54a83e',tourist:'#bd5fc4',child:'#ff4f7b'}[role]||'#557ca2',hat={villager:'#344a61',medic:'#eaf4f2',officer:'#183550',firefighter:'#f0b62f',vendor:'#9a6a3d',tourist:'#e9a13d',child:'#34577c'}[role]||'#344a61';g.save();g.translate(x,y+bob);g.scale(sc,sc);let stride=Math.sin(time*(7+panic*8)+e.phase+offset)*3;g.fillStyle='#6f91a066';g.beginPath();g.ellipse(0,2,6,1.8,0,0,TAU);g.fill();g.strokeStyle='#243642';g.lineWidth=1.5;g.beginPath();g.moveTo(-2,-2);g.lineTo(-3+stride,1);g.moveTo(2,-2);g.lineTo(3-stride,1);g.stroke();g.fillStyle='#1b2932';g.fillRect(-5+stride,-1,4,2);g.fillRect(1-stride,-1,4,2);g.fillStyle=coat;g.beginPath();g.roundRect(-4.5,-12.5,9,11.5,3);g.fill();g.fillStyle='#ffffff35';g.fillRect(-3.5,-11.5,1.3,8);g.strokeStyle=coat;g.lineWidth=2.4;g.beginPath();g.moveTo(-3,-10);g.lineTo(-7-stride*.25,-5);g.moveTo(3,-10);g.lineTo(7+stride*.25,-6);g.stroke();g.fillStyle='#eab78d';g.beginPath();g.arc(0,-16.4,4.1,0,TAU);g.fill();g.fillStyle=hat;g.beginPath();g.arc(0,-18.4,4.35,Math.PI,TAU);g.fill();g.fillRect(-4.7,-18.8,9.4,2);g.fillStyle='#18252d';g.fillRect(-2.2,-16.7,1,1);g.fillRect(1.2,-16.7,1,1);g.fillStyle=panic>.55?'#7b1d27':'#7c453c';g.fillRect(-1.5,-14.5,3,panic>.55?1.4:.7);let scarf=['#d74b5c','#e1b435','#3e8d79','#754da3'][(e.palette||0)%4];g.fillStyle=scarf;g.fillRect(-4.4,-12.4,8.8,1.7);g.fillRect(2.3,-11.2,1.6,4);if(role==='medic'){g.fillStyle='#d8324d';g.fillRect(-1.3,-9,2.6,5);g.fillRect(-3,-7.5,6,2)}if(role==='officer'){g.fillStyle='#e6c15a';g.beginPath();g.arc(2,-9,1.3,0,TAU);g.fill();g.fillStyle='#182f50';g.fillRect(-4.3,-18.8,8.6,1)}if(role==='firefighter'){g.fillStyle='#f5df55';g.fillRect(-4.5,-13,9,1.5);g.fillRect(-3.8,-7,7.6,1)}if(role==='vendor'){g.fillStyle='#b77942';g.fillRect(4,-9,5,5)}if(role==='tourist'){g.fillStyle='#344956';g.fillRect(-7,-12,4,6);g.strokeStyle='#344956';g.beginPath();g.moveTo(-5,-12);g.lineTo(-2,-9);g.stroke();g.fillStyle='#202b32';g.fillRect(3,-18,3,2)}g.restore()}
 function drawTerrainFeature(e,x,y){if(e.type==='lake'){g.save();let grad=g.createRadialGradient(x-e.w*.12,y-e.h*.12,4,x,y,Math.max(e.w,e.h)*.55);grad.addColorStop(0,'#d9fbff');grad.addColorStop(.4,'#75c9dd');grad.addColorStop(1,'#297ea4');g.fillStyle=grad;g.beginPath();g.ellipse(x,y,e.w*.5,e.h*.5,Math.sin(e.variant)*.18,0,TAU);g.fill();g.strokeStyle='#e9ffff';g.lineWidth=3;g.stroke();g.globalAlpha=.45;for(let i=0;i<6;i++){g.strokeStyle='#fff';g.beginPath();g.arc(x+(i-2.5)*e.w*.12,y+Math.sin(i*2.1)*e.h*.18,8+i*2,0,Math.PI);g.stroke()}g.restore();return}if(e.type==='river'){let pts=e.points||[];if(pts.length<2)return;g.save();g.lineCap='round';g.lineJoin='round';g.strokeStyle='#d9faff';g.lineWidth=e.w+7;g.beginPath();pts.forEach((pt,i)=>i?g.lineTo(x+pt[0],y+pt[1]):g.moveTo(x+pt[0],y+pt[1]));g.stroke();g.strokeStyle=['#3b9fc0','#368cb1','#51aac8','#2f84ad'][e.variant%4];g.lineWidth=e.w;g.stroke();g.strokeStyle='#bdeefa99';g.lineWidth=2;g.stroke();g.restore();return}if(e.type==='cliffWall'){g.save();let grad=g.createLinearGradient(x,y-e.h/2,x,y+e.h/2);grad.addColorStop(0,'#aab8ba');grad.addColorStop(.55,'#68777c');grad.addColorStop(1,'#3e4b50');g.fillStyle=grad;g.beginPath();g.roundRect(x-e.w/2,y-e.h/2,e.w,e.h,7);g.fill();for(let i=0;i<Math.max(4,e.w/25);i++){let xx=x-e.w*.45+(i*31+e.variant*11)%Math.max(10,e.w*.9),yy=y-e.h*.28+((i*17)%Math.max(8,e.h*.56));g.fillStyle=i%2?'#dbe4e4':'#47555a';g.beginPath();g.ellipse(xx,yy,5+(i%4)*2,3+(i%3),-.3,0,TAU);g.fill()}g.fillStyle='#f7ffffcc';g.fillRect(x-e.w*.46,y-e.h*.5,e.w*.92,3);g.restore();return}}
 function drawSpecialObject(e,x,y){if(e.type==='tent'){let c=['#e45f58','#e6b64d','#4d9f83','#6b75b8','#b65b92','#d98245'][e.variant%6];g.fillStyle='#26343a33';g.beginPath();g.ellipse(x,y+2,15,3,0,0,TAU);g.fill();g.fillStyle=c;g.beginPath();g.moveTo(x-13,y);g.lineTo(x,y-18);g.lineTo(x+13,y);g.closePath();g.fill();g.strokeStyle='#f5edcf';g.beginPath();g.moveTo(x,y-18);g.lineTo(x,y);g.stroke();g.fillStyle='#333';g.beginPath();g.moveTo(x-2,y);g.lineTo(x,y-11);g.lineTo(x+2,y);g.closePath();g.fill();return true}if(e.type==='campfire'){let flick=Math.sin(time*12+e.phase)*2;g.strokeStyle='#6c4a31';g.lineWidth=3;g.beginPath();g.moveTo(x-7,y);g.lineTo(x+7,y);g.moveTo(x-6,y+2);g.lineTo(x+6,y-2);g.stroke();g.fillStyle='#ffb12e';g.beginPath();g.moveTo(x-6,y);g.quadraticCurveTo(x-3,y-15-flick,x,y-8);g.quadraticCurveTo(x+5,y-17+flick,x+6,y);g.closePath();g.fill();g.fillStyle='#ff5a35';g.beginPath();g.moveTo(x-3,y);g.quadraticCurveTo(x,y-9,x+3,y);g.closePath();g.fill();return true}if(e.type==='logBench'){g.strokeStyle='#5e412b';g.lineWidth=4;g.beginPath();g.moveTo(x-9,y-3);g.lineTo(x+9,y+2);g.stroke();return true}if(e.type==='ferrisWheel'){let r=42,rot=time*.18+e.phase;g.strokeStyle='#405866';g.lineWidth=3;g.beginPath();g.arc(x,y-42,r,0,TAU);g.stroke();for(let i=0;i<10;i++){let a=i/10*TAU+rot,cx=x+Math.cos(a)*r,cy=y-42+Math.sin(a)*r;g.strokeStyle='#7b8f98';g.lineWidth=1;g.beginPath();g.moveTo(x,y-42);g.lineTo(cx,cy);g.stroke();g.fillStyle=['#e75c66','#f1be45','#4fa4c7','#6db679'][i%4];g.beginPath();g.roundRect(cx-5,cy-3,10,7,2);g.fill()}g.strokeStyle='#5a6570';g.lineWidth=5;g.beginPath();g.moveTo(x,y-42);g.lineTo(x-25,y);g.moveTo(x,y-42);g.lineTo(x+25,y);g.stroke();return true}if(e.type==='carousel'){let rot=time*.55+e.phase;g.fillStyle='#d9576b';g.beginPath();g.moveTo(x-31,y-25);g.lineTo(x,y-47);g.lineTo(x+31,y-25);g.closePath();g.fill();g.fillStyle='#f1c957';for(let i=0;i<6;i++){let xx=x-25+i*10;g.fillRect(xx,y-25,5,4)}g.fillStyle='#d9e7e7';g.fillRect(x-29,y-23,58,4);for(let i=0;i<5;i++){let a=i/5*TAU+rot,xx=x+Math.cos(a)*23;g.strokeStyle='#cbb26e';g.lineWidth=1;g.beginPath();g.moveTo(xx,y-23);g.lineTo(xx,y-3);g.stroke();g.fillStyle='#7d5c98';g.beginPath();g.ellipse(xx,y-8,6,3,0,0,TAU);g.fill()}return true}if(e.type==='funBooth'){let c=['#e85b63','#f1bd4d','#4aa2b8','#6ca861'][e.variant%4];g.fillStyle=c;g.fillRect(x-10,y-15,20,15);g.fillStyle='#fff1d1';for(let i=-10;i<10;i+=5)g.fillRect(x+i,y-20,3,5);g.fillStyle='#3a4c55';g.fillRect(x-7,y-10,14,7);return true}if(e.type==='playground'){g.fillStyle='#2d6f32';g.fillRect(x-30,y-2,60,3);g.strokeStyle='#d84c5b';g.lineWidth=3;g.beginPath();g.moveTo(x-22,y);g.lineTo(x-15,y-25);g.lineTo(x-8,y);g.moveTo(x-15,y-25);g.lineTo(x+2,y-25);g.lineTo(x+10,y);g.stroke();g.strokeStyle='#5b6db3';g.lineWidth=2;g.beginPath();g.moveTo(x-7,y-23);g.lineTo(x-7,y-7);g.moveTo(x-1,y-23);g.lineTo(x-1,y-7);g.stroke();g.fillStyle='#e2a62e';g.fillRect(x+12,y-18,18,4);g.fillRect(x+25,y-18,3,18);return true}
 if(e.type==='plazaStatue'){let scale=.5,v=e.variant%7;g.save();g.translate(x,y);g.scale(scale,scale);g.fillStyle='#b8c5c8';g.fillRect(-13,-7,26,7);g.fillStyle='#7c898d';if(v===0){g.fillRect(-6,-17,12,10);g.beginPath();g.arc(0,-23,5,0,TAU);g.fill();g.fillRect(-2,-22,4,13)}else if(v===1){g.beginPath();g.ellipse(0,-17,8,12,0,0,TAU);g.fill();g.fillRect(-2,-25,4,18);g.fillRect(-7,-18,14,3)}else if(v===2){g.fillRect(-8,-18,16,12);g.fillRect(-2,-27,4,18);g.beginPath();g.arc(0,-29,4.5,0,TAU);g.fill()}else if(v===3){g.fillRect(-5,-18,10,14);g.beginPath();g.moveTo(-10,-9);g.lineTo(0,-26);g.lineTo(10,-9);g.closePath();g.fill()}else if(v===4){g.fillRect(-4,-22,8,16);g.fillRect(-10,-15,20,3);g.beginPath();g.arc(0,-25,4.5,0,TAU);g.fill()}else if(v===5){g.beginPath();g.arc(0,-18,8,0,TAU);g.fill();g.fillRect(-2,-25,4,18);g.fillRect(-9,-15,18,2)}else{g.fillRect(-7,-20,14,13);g.fillRect(-2,-28,4,16);g.beginPath();g.arc(0,-30,5,0,TAU);g.fill()}g.strokeStyle='#eefcff';g.lineWidth=2;g.beginPath();g.moveTo(-18,-8);g.lineTo(18,-8);g.stroke();g.restore();return true}
@@ -640,13 +647,13 @@ const ALERT_STAGES=[
 ];
 function installCommercialOverlay(){
  if(document.getElementById('incidentCinema'))return;
- let d=document.createElement('div');d.id='incidentCinema';d.innerHTML=`<button id="skipCinema">PULAR</button><div id="cinemaScene"><canvas id="cinemaCanvas" width="640" height="480"></canvas><div id="cinemaCaption"></div></div><div id="alertCard"><small>EMERGENCY BROADCAST SYSTEM</small><b></b><span></span></div><div id="ionFx"></div>`;document.getElementById('gamebox').appendChild(d);
- document.getElementById('skipCinema').onclick=skipIncidentIntro;
+ let d=document.createElement('div');d.id='incidentCinema';d.innerHTML=`<div id="alertCard"><small>EMERGENCY BROADCAST SYSTEM</small><b></b><span></span></div><div id="ionFx"></div>`;document.getElementById('gamebox').appendChild(d);
+ 
 }
-function startIncidentIntro(modeName){installCommercialOverlay();commercialV3.seen.clear();commercialV3.intro={t:0,mode:modeName};commercialV3.skipArmed=true;state='intro';let d=document.getElementById('incidentCinema');d.classList.add('intro');document.getElementById('skipCinema').style.display='block';music('off');}
-function skipIncidentIntro(){if(!commercialV3.intro)return;commercialV3.intro.t=99;finishIncidentIntro()}
-function finishIncidentIntro(){let x=commercialV3.intro;if(!x)return;commercialV3.intro=null;commercialV3.skipArmed=false;document.getElementById('incidentCinema').classList.remove('intro');document.getElementById('skipCinema').style.display='none';baseReset(x.mode);}
-function reset(m='survival'){startIncidentIntro(m)}
+function startIncidentIntro(modeName){installCommercialOverlay();commercialV3.seen.clear();commercialV3.intro=null;commercialV3.skipArmed=false;baseReset(modeName)}
+function skipIncidentIntro(){return}
+function finishIncidentIntro(){let x=commercialV3.intro;if(!x)return;commercialV3.intro=null;commercialV3.skipArmed=false;baseReset(x.mode);}
+function reset(m='survival'){commercialV3.intro=null;commercialV3.skipArmed=false;baseReset(m)}
 function updateIncidentIntro(dt){let c=commercialV3.intro;if(!c)return;c.t+=dt;if(c.t>=10.8)finishIncidentIntro()}
 function drawIncidentIntro(){let c=commercialV3.intro;if(!c)return;let cc=document.getElementById('cinemaCanvas'),x=cc.getContext('2d'),t=c.t;x.clearRect(0,0,640,480);let cap=document.getElementById('cinemaCaption');
  let sky=x.createLinearGradient(0,0,0,480);sky.addColorStop(0,'#02060a');sky.addColorStop(1,'#092015');x.fillStyle=sky;x.fillRect(0,0,640,480);
@@ -850,9 +857,8 @@ function drawTeleportFootprint(){
   g.strokeStyle=`rgba(157,255,246,${.68*strength})`;g.lineWidth=Math.max(worldPixelSize()*1.5,1.5);for(let k=0;k<3;k++){let rr=r*(.48+k*.2)+Math.sin(time*7+k)*4;g.beginPath();g.ellipse(p.x,p.y,rr,rr*.72,0,0,TAU);g.stroke()}g.restore();
 }
 function drawUfoCraft(){
-  let R=UFO_RADIUS,bob=Math.sin(time*3.2)*1.5,tilt=clamp(p.vx/220,-.18,.18);g.save();g.translate(p.x,p.y+bob);g.rotate(tilt);
-  // Ground shadow emphasizes that the craft is flying above the city rather than colliding with it.
-  g.save();g.globalAlpha=.24;g.fillStyle='#000';g.beginPath();g.ellipse(5,12,R*1.18,R*.46,0,0,TAU);g.fill();g.restore();
+  let R=UFO_RADIUS*1.10,bob=Math.sin(time*3.2)*1.5,tilt=clamp(p.vx/220,-.18,.18);g.save();g.translate(p.x,p.y+bob);g.rotate(tilt);
+  // Ground-projected shadow is rendered below world entities by v10.
   // Underside + luminous teleport emitters.
   g.fillStyle='#141b20';g.beginPath();g.ellipse(0,5,R*1.05,R*.43,0,0,TAU);g.fill();
   for(let i=0;i<7;i++){let a=(i/7-0.5)*Math.PI*.92,x=Math.sin(a)*R*.78,y=7+Math.cos(a)*R*.13;g.fillStyle=teleportBeam.active?'#a8fff4':'#63d7d6';g.beginPath();g.arc(x,y,Math.max(1.4,R*.07),0,TAU);g.fill()}
@@ -1612,8 +1618,8 @@ console.info('ALIEN THREAT UFO ARCADE REMASTER active: pixel-night city, Hall of
 /* Daylight city patch — restores terrestrial grass/asphalt and removes star-like white specks. */
 nightFacadePalette=function(e){
  let s=(e.arch?.seed||e.variant||0)|0,arr=[
-  ['#c7b89a','#eadbbd','#8e795e'],['#a9b8c2','#d6e0e5','#71858f'],['#c69d86','#e3bba2','#8b6658'],
-  ['#b6c9b0','#d9e6d2','#70846a'],['#c6c3b8','#ece9dd','#838177'],['#b8a9c4','#d9cce2','#796b84']
+  ['#d9aa76','#f3cf9c','#a56c45'],['#8fb8d0','#c9e4ef','#527b92'],['#dc8f73','#f2b69a','#a35445'],
+  ['#8fbd82','#c6e2b9','#56764e'],['#c5b87e','#efe2a6','#867646'],['#b797cc','#dec3ec','#76568b']
  ];return arr[Math.abs(s)%arr.length]
 };
 
@@ -1623,7 +1629,7 @@ drawAlienCityGround=function(){
  px(b.left,b.top,b.width,b.height,'#5f9148');
  for(let cy=minCy;cy<=maxCy;cy++)for(let cx=minCx;cx<=maxCx;cx++){
   let ch=worldState.generatedChunks.get(chunkKey(cx,cy))||makeChunk(cx,cy),x=chunkCenterLocalX(cx),y=chunkCenterLocalY(cy),roadX=ch.avenueX?88:54,roadY=ch.avenueY?78:48,seed=ch.seed||0;
-  let lotColor={residential:'#6f9f55',commercial:'#799b58',industrial:'#778a55',downtown:'#789558',village:'#6ca252',rural:'#67a04d',farm:'#78a84e',field:'#69a34c',coast:'#a8a06a',ocean:'#4388a4'}[ch.district]||'#6f9d53';
+  let lotColor={residential:'#69a84b',commercial:'#83a94e',industrial:'#7d9450',downtown:'#7da34c',village:'#62ad46',rural:'#5da745',farm:'#7db445',field:'#61aa43',coast:'#b7a45a',ocean:'#318eb5'}[ch.district]||'#6f9d53';
   px(x-CHUNK_WIDTH*.5,y-CHUNK_HEIGHT*.5,CHUNK_WIDTH,CHUNK_HEIGHT,lotColor);
   // Broad low-contrast grass patches: texture, not star-like single pixels.
   if(ch.district!=='ocean'){
@@ -2184,7 +2190,7 @@ function ensureIncidentOverlaySafe(){
   if(!wrap){
     wrap=document.createElement('div');
     wrap.id='incidentCinema';
-    wrap.innerHTML='<button id="skipCinema">PULAR</button><div id="cinemaScene"><canvas id="cinemaCanvas" width="640" height="480"></canvas><div id="cinemaCaption"></div></div><div id="alertCard"><small>EMERGENCY BROADCAST SYSTEM</small><b></b><span></span></div><div id="ionFx"></div>';
+    wrap.innerHTML='<div id="alertCard"><small>EMERGENCY BROADCAST SYSTEM</small><b></b><span></span></div><div id="ionFx"></div>';
     gamebox.appendChild(wrap);
   }else if(!document.getElementById('ionFx')){
     const ion=document.createElement('div'); ion.id='ionFx'; wrap.appendChild(ion);
@@ -2218,7 +2224,7 @@ leaveAbductionResidue=function(e){
 };
 const __drawAbductionResiduesBones=drawAbductionResidues;
 function drawSkeletonResidue(r){
-  let s=(r.child?1.45:1.95)*Math.max(worldPixelSize(),1); g.save(); g.globalAlpha=Math.min(1,r.life/3); g.translate(r.x,r.y); g.rotate(r.tilt||0);
+  let s=(r.child?0.725:0.975)*Math.max(worldPixelSize(),1); g.save(); g.globalAlpha=Math.min(1,r.life/3); g.translate(r.x,r.y); g.rotate(r.tilt||0);
   let bone=['#e9e4d2','#d8d1bf','#cfc7b4','#efe9db'][r.skull%4]; g.strokeStyle=bone; g.fillStyle=bone; g.lineWidth=Math.max(.8,s*.65);
   // skull
   g.beginPath(); g.ellipse(0,-5*s,2.4*s,2.1*s,0,0,TAU); g.fill();
@@ -2436,7 +2442,7 @@ const __baseUpdateMega=baseUpdate;
 baseUpdate=function(dt){ ensureIncidentOverlaySafe(); let r=__baseUpdateMega(dt); if(state==='play'){ updateBirdFlocks(dt); updateServiceVehicles(dt); militaryEscalation(dt); } return r; };
 
 /* ===== copy updates ===== */
-for(const k of Object.keys(LANG||{})){ if(!LANG[k]) continue; LANG[k].help=(k==='pt-BR'?'Setas/WASD/Numpad ou mouse: voo 360°. X: boost até 5s usando energia do raio. Espaço: raio teleportador. A/Z: zoom.':'WASD/arrows/Numpad or mouse: 360° flight. X: boost up to 5s using beam energy. Space: teleport beam. A/Z: zoom.'); }
+for(const k of Object.keys(LANG||{})){ if(!LANG[k]) continue; LANG[k].help=(k==='pt-BR'?'Setas/WASD/Numpad ou mouse: voo 360°. Mouse esquerdo: raio teleportador. Mouse direito: boost. Espaço: raio. X: boost. A/Z: zoom.':'WASD/arrows/Numpad or mouse: 360° flight. Left mouse: teleport beam. Right mouse: boost. Space: beam. X: boost. A/Z: zoom.'); }
 })();
 </script>
 
@@ -2679,7 +2685,7 @@ bury=function(e){if(e){responseAlertV5.x=e.x;responseAlertV5.y=e.y;responseAlert
 function ensureOverlayV5(){
  let host=document.getElementById('gamebox'); if(!host)return;
  let root=document.getElementById('incidentCinema');
- if(!root){root=document.createElement('div');root.id='incidentCinema';root.innerHTML='<button id="skipCinema">PULAR</button><div id="cinemaScene"><canvas id="cinemaCanvas" width="640" height="480"></canvas><div id="cinemaCaption"></div></div><div id="alertCard"><small>EMERGENCY BROADCAST SYSTEM</small><b></b><span></span></div><div id="ionFx"></div>';host.appendChild(root)}
+ if(!root){root=document.createElement('div');root.id='incidentCinema';root.innerHTML='<div id="alertCard"><small>EMERGENCY BROADCAST SYSTEM</small><b></b><span></span></div><div id="ionFx"></div>';host.appendChild(root)}
  if(!document.getElementById('ionFx')){let n=document.createElement('div');n.id='ionFx';root.appendChild(n)}
 }
 ensureOverlayV5();
@@ -2820,14 +2826,15 @@ drawEntityMicroDetails=function(e){__drawEntityMicroV5(e);if(!e||e.hit||e.gone||
 </style>
 
 
+<!-- v8 tuning: +20% UFO cruise speed across difficulty presets; +10% gameplay UFO visual scale; skeleton residues 50% smaller. -->
 <script id="alienThreatFinalMasteringV6">
 'use strict';
 (function(){
 /* FINAL MASTERING PASS V6 — balance, gameplay, visuals and audio. */
 const FINAL_BALANCE={
- easy:{base:68,density:.80,accel:.38,lifeLoss:.80,damage:.84},
- normal:{base:80,density:.98,accel:.47,lifeLoss:1,damage:1},
- hard:{base:92,density:1.15,accel:.58,lifeLoss:1.14,damage:1.13}
+ easy:{base:81.6,density:.80,accel:.38,lifeLoss:.80,damage:.84},
+ normal:{base:96,density:.98,accel:.47,lifeLoss:1,damage:1},
+ hard:{base:110.4,density:1.15,accel:.58,lifeLoss:1.14,damage:1.13}
 };
 for(const k of Object.keys(FINAL_BALANCE)){if(DIFF[k])Object.assign(DIFF[k],FINAL_BALANCE[k])}
 
@@ -2975,6 +2982,831 @@ showGameOver=function(reason='life'){let r=__showGameOverV6(reason),txt=document
 
 /* Reapply final copy now, and whenever menus are refreshed. */
 try{ui()}catch{}
+})();
+</script>
+
+
+
+<style id="alienThreatFinalPolishStyle">
+/* =========================================================
+   ALIEN THREAT — FINAL PRESENTATION PASS
+   Splash + alien command-deck menus + audio/visual micro-polish
+   ========================================================= */
+:root{
+  --at-green:#8bff4a;--at-cyan:#44f2ff;--at-amber:#ffd35c;--at-red:#ff536d;
+  --at-ink:#02060d;--at-panel:#071523;--at-panel2:#0b2030;--at-line:#1d5c70;
+}
+#gamebox{background:#02060b!important;border-color:#2b7c88!important;box-shadow:0 0 0 2px #021016,0 0 38px #28f1ff22,0 28px 80px #000e!important}
+#scan{opacity:.25!important;mix-blend-mode:screen!important}
+
+/* --- Brief cinematic boot splash --- */
+#alienSplash{position:absolute;inset:0;z-index:999;overflow:hidden;background:#01040a;color:#eaffff;font-family:"Courier New",ui-monospace,monospace;display:grid;place-items:center;isolation:isolate;cursor:default}
+#alienSplash.closing{animation:atSplashOut .42s ease forwards;pointer-events:none}
+#alienSplashCanvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+#alienSplash::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 3px,#0008 3px 4px),radial-gradient(circle at 50% 50%,transparent 35%,#000b 100%);mix-blend-mode:multiply}
+.atSplashHud{position:relative;z-index:2;width:min(520px,86%);text-align:center;filter:drop-shadow(0 4px 14px #000)}
+.atSplashEyebrow{font:800 8px/1.2 "Courier New",monospace;letter-spacing:.36em;color:var(--at-cyan);opacity:.9}
+.atSplashTitle{margin:8px 0 5px;font:900 clamp(28px,6vw,48px)/.9 system-ui,sans-serif;letter-spacing:.12em;color:#eaffd8;text-shadow:0 0 8px var(--at-green),0 0 28px #55ff3b66,3px 3px #001007;animation:atTitleSignal 1.3s steps(2,end) infinite}
+.atSplashSub{font:900 10px/1.25 "Courier New",monospace;letter-spacing:.22em;color:var(--at-green)}
+.atSplashBar{height:7px;margin:17px auto 8px;width:min(370px,84%);padding:1px;border:1px solid #2f8190;background:#020a10;box-shadow:0 0 14px #35f5ff24 inset}
+.atSplashFill{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--at-cyan),var(--at-green),#e8ff83);box-shadow:0 0 8px var(--at-green)}
+.atSplashStatus{min-height:14px;font:800 8px/1.2 "Courier New",monospace;letter-spacing:.16em;color:#9dc7d2}
+.atSplashHint{margin-top:10px;font:700 7px/1.2 "Courier New",monospace;letter-spacing:.08em;color:#557783;opacity:.85}
+@keyframes atSplashOut{to{opacity:0;transform:scale(1.025);filter:blur(2px)}}
+@keyframes atTitleSignal{0%,92%,100%{transform:none}94%{transform:translateX(1px)}96%{transform:translateX(-1px)}}
+
+/* --- Main menu becomes an alien operations deck --- */
+#menu{background:#02060d!important;perspective:900px}
+#menuCityCanvas{opacity:.95!important;filter:saturate(1.12) contrast(1.04)}
+#menu::after{background:linear-gradient(180deg,#00111a10,#02061134 43%,#010309e8 100%),radial-gradient(circle at 50% 42%,transparent 0 38%,#0007 82%)!important}
+#menu .window{width:min(606px,96%)!important;max-height:95%!important;overflow:auto!important;border:1px solid #27758b!important;background:linear-gradient(180deg,#071829ee,#06111df2 60%,#040b13f5)!important;box-shadow:0 0 0 1px #02070c,0 0 0 3px #1adce51f,0 18px 70px #000d,18px 18px 0 #0007!important;clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px)!important}
+#menu .window::before{content:"";position:absolute;inset:4px;pointer-events:none;border:1px solid #57efff12;clip-path:inherit;background:linear-gradient(90deg,#44f2ff0b,transparent 18%,transparent 82%,#8bff4a0b)}
+#menu .title{position:relative!important;padding:13px 12px 4px!important;background:transparent!important;border:0!important;color:#dffff8!important;font:900 clamp(22px,4.5vw,34px)/1 system-ui,sans-serif!important;letter-spacing:.18em!important;text-align:center!important;text-shadow:0 0 8px #64ff58,0 0 25px #46ff3550,3px 3px #00110b!important;animation:atMenuTitleGlow 3.4s ease-in-out infinite!important}
+#menu .title::after{content:"// EXTRATERRESTRIAL ACQUISITIONS DEPARTMENT";display:block;margin-top:6px;color:#5a97a8;font:800 6px/1 "Courier New",monospace;letter-spacing:.28em;text-shadow:none}
+#menu .body{position:relative!important;padding:7px 12px 11px!important}
+#menu .body>b:first-of-type{display:block!important;margin:0;color:#8bff4a!important;font:900 9px/1.1 "Courier New",monospace!important;letter-spacing:.18em!important;text-align:center!important;text-transform:uppercase!important}
+#menu #tag{margin:5px auto 6px!important;max-width:520px!important;color:#a6c8d2!important;font:700 9px/1.3 "Courier New",monospace!important;text-align:center!important}
+#menu .badge{margin:1px 2px!important;padding:3px 6px!important;border:1px solid #24596a!important;background:#071824cc!important;color:#8fd8e6!important;font:800 6px/1 "Courier New",monospace!important;letter-spacing:.06em!important;box-shadow:inset 0 0 10px #31e6ff08!important}
+@keyframes atMenuTitleGlow{0%,100%{filter:brightness(.95)}50%{filter:brightness(1.15)}}
+
+#menuTelemetry{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:4px;margin:6px auto 5px;width:min(540px,100%)}
+.menuTelemCell{position:relative;overflow:hidden;padding:5px 7px;border:1px solid #18495d;background:#04101b;color:#7ba7b5;text-align:left;font:800 6px/1.15 "Courier New",monospace;letter-spacing:.08em}
+.menuTelemCell::after{content:"";position:absolute;left:-35%;top:0;width:28%;height:100%;background:linear-gradient(90deg,transparent,#44f2ff12,transparent);animation:atTelemSweep 4.8s linear infinite}
+.menuTelemCell b{display:block;margin-top:2px;color:#dffdfd;font-size:8px;letter-spacing:.04em}
+.menuTelemCell.warn b{color:var(--at-amber)}.menuTelemCell.live b{color:var(--at-green)}
+@keyframes atTelemSweep{to{left:125%}}
+
+#ufoHangar{grid-template-columns:1.12fr .88fr!important;gap:6px!important;margin:6px auto!important;width:min(548px,100%)!important}
+#ufoHallPanel,#ufoPreviewPanel{min-height:92px!important;padding:6px!important;border:1px solid #1f5a6d!important;background:linear-gradient(180deg,#061522,#030b13)!important;box-shadow:inset 0 0 0 1px #0b2c3a,0 6px 16px #0008!important;clip-path:polygon(7px 0,100% 0,100% calc(100% - 7px),calc(100% - 7px) 100%,0 100%,0 7px)!important}
+#ufoHallPanel::after,#ufoPreviewPanel::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 7px,#3cf7ff05 7px 8px)}
+.hangarLabel{margin:0 0 5px!important;color:var(--at-green)!important;font-size:7px!important;letter-spacing:.16em!important}.hangarLabel small{color:#4c7a8a!important}
+#ufoHall{grid-template-columns:repeat(5,1fr)!important;gap:3px!important}
+.ufoChoice{position:relative!important;min-height:48px!important;padding:4px 2px 3px!important;border:1px solid #173e4e!important;background:#06121e!important;color:#8db7c4!important;font:800 5.8px/1.05 "Courier New",monospace!important;letter-spacing:.02em!important;white-space:normal!important;transition:transform .12s ease,filter .12s ease,border-color .12s ease!important}
+.ufoChoice:hover{transform:translateY(-2px)!important;border-color:#42c9d7!important;filter:brightness(1.17)!important}.ufoChoice.selected{border-color:var(--ufo-accent)!important;color:#fff!important;background:linear-gradient(180deg,#0b2526,#07151c)!important;box-shadow:inset 0 0 0 1px #7cff4820,0 0 10px color-mix(in srgb,var(--ufo-accent) 30%,transparent)!important}
+.ufoSwatch{width:24px!important;height:8px!important;margin:1px auto 4px!important;clip-path:polygon(18% 0,82% 0,100% 50%,82% 100%,18% 100%,0 50%)!important}
+#ufoPreviewCanvas{height:52px!important;border-color:#16495a!important;background:radial-gradient(circle at 50% 55%,#113748 0,#04101b 58%,#02070c 100%)!important;box-shadow:inset 0 0 18px #20eaff0c!important}
+#ufoPreviewName{margin:4px 0 1px!important;color:#dfffff!important;font-size:8px!important}#ufoPreviewDesc{min-height:16px!important;color:#7096a5!important;font-size:6px!important;line-height:1.2!important}
+
+#menu .modepick{grid-template-columns:repeat(3,1fr)!important;gap:5px!important;width:min(548px,100%)!important;margin:6px auto!important}
+#menu .modepick button{--mode-accent:var(--at-green);position:relative!important;overflow:hidden!important;min-height:62px!important;padding:8px 7px 7px 42px!important;border:1px solid color-mix(in srgb,var(--mode-accent) 48%,#1b4b5c)!important;background:linear-gradient(135deg,#081725,#07111d 72%,color-mix(in srgb,var(--mode-accent) 8%,#07111d))!important;color:#eaffff!important;text-align:left!important;box-shadow:inset 0 0 0 1px #0f2b39,0 5px 14px #0007!important;clip-path:polygon(7px 0,100% 0,100% calc(100% - 7px),calc(100% - 7px) 100%,0 100%,0 7px)!important;transition:transform .14s ease,filter .14s ease!important}
+#menu .modepick button:nth-child(2){--mode-accent:var(--at-amber)}#menu .modepick button:nth-child(3){--mode-accent:var(--at-cyan)}
+#menu .modepick button::before{content:attr(data-glyph);position:absolute;left:8px;top:50%;transform:translateY(-50%);width:27px;text-align:center;color:var(--mode-accent);font:900 22px/1 system-ui,sans-serif;text-shadow:0 0 10px color-mix(in srgb,var(--mode-accent) 60%,transparent);opacity:.92}
+#menu .modepick button::after{content:""!important;display:block!important;position:absolute!important;left:-38%!important;top:0!important;width:26%!important;height:100%!important;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--mode-accent) 17%,transparent),transparent)!important;transform:none!important;transition:left .24s ease!important}
+#menu .modepick button:hover{transform:translateY(-3px)!important;filter:brightness(1.16)!important}#menu .modepick button:hover::after{left:120%!important}
+#menu .modepick button b{display:block!important;color:#fff!important;font:900 9px/1.05 "Courier New",monospace!important;letter-spacing:.07em!important;text-shadow:0 0 8px color-mix(in srgb,var(--mode-accent) 36%,transparent)!important}
+#menu .modepick button small{display:block!important;margin-top:4px!important;padding:0!important;color:#789daa!important;font:700 6px/1.25 "Courier New",monospace!important}
+
+#menu .menu{grid-template-columns:repeat(4,1fr)!important;gap:4px!important;width:min(548px,100%)!important;margin:5px auto!important}
+#menu .menu button,#menu .row button{position:relative!important;overflow:hidden!important;padding:6px 5px!important;border:1px solid #1b5366!important;background:linear-gradient(180deg,#0a1a28,#06111b)!important;color:#9dc8d2!important;font:800 7px/1.05 "Courier New",monospace!important;letter-spacing:.03em!important;box-shadow:inset 0 0 0 1px #0b2a38!important;clip-path:polygon(5px 0,100% 0,100% calc(100% - 5px),calc(100% - 5px) 100%,0 100%,0 5px)!important}
+#menu .menu button:hover,#menu .row button:hover{border-color:#42d6df!important;color:#eaffff!important;background:linear-gradient(180deg,#0c2938,#071722)!important}
+#menu .row{gap:4px!important;margin-top:3px!important}#menu .row button{min-width:0!important;font-size:6px!important;padding:5px 7px!important}
+#menu .menu-note{margin:5px 0 0!important;color:#5f8795!important;font:700 6px/1.2 "Courier New",monospace!important;letter-spacing:.05em!important}
+
+/* Secondary screens: same universe, less spreadsheet. */
+.screen:not(#menu) .window{border:1px solid #256277!important;background:linear-gradient(180deg,#081b2cef,#05101bef)!important;box-shadow:0 0 0 2px #02070d,10px 12px 0 #0008,0 0 30px #31e6ff12!important;clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px)!important}
+.screen:not(#menu) .title{background:linear-gradient(90deg,#071421,#0b3040,#0b231d)!important;border-bottom:1px solid #39cdd9!important;color:#eaffff!important;letter-spacing:.12em!important}
+.screen:not(#menu) button,.screen:not(#menu) select{border:1px solid #286175!important;background:linear-gradient(180deg,#0d2635,#071620)!important;color:#dffbff!important;box-shadow:inset 0 0 0 1px #0b3442!important;clip-path:polygon(5px 0,100% 0,100% calc(100% - 5px),calc(100% - 5px) 100%,0 100%,0 5px)!important}
+.screen:not(#menu) button:hover{border-color:#61e2e4!important;background:linear-gradient(180deg,#103443,#09202b)!important}
+.optionIntro,.optionHint,.controlsHint,.field,.statsSection,.arcadeStatsSection{border-color:#235568!important;background:#071724cc!important;color:#a8cbd4!important}
+
+/* Gameplay micro-polish: crisp telemetry, softer overlays, more tactile controls. */
+.hudCard{border-color:#255f72!important;background:linear-gradient(180deg,#071725e8,#04101be8)!important;box-shadow:inset 0 0 0 1px #0f3442,0 4px 11px #0007!important}
+.hudCard.primary{background:linear-gradient(180deg,#0b2e2aee,#071923ee)!important;border-color:#56d95e!important;box-shadow:inset 0 0 0 1px #56ff4b1d,0 4px 14px #0008,0 0 10px #5aff3b16!important}
+.hudCard small{color:#6f9ead!important}.hudCard b{color:#eaffff!important}.hudCard span{color:#7aa4b0!important}
+.modehud{border-color:#28687a!important;background:linear-gradient(180deg,#081c2bdc,#05131fdc)!important;box-shadow:0 7px 22px #0008,inset 0 0 0 1px #154050!important}
+.msg{border-color:#66e9de!important;background:#071b21f0!important;color:#eaffff!important;box-shadow:0 0 18px #45fff02a,3px 3px #000b!important;text-shadow:0 0 6px #65fff355!important}
+#worldHint{border-color:#43d8db!important;background:#04131de9!important;color:#c7faff!important;box-shadow:0 0 15px #2eeaff20!important}
+.pause{border:1px solid #377689!important;background:#071722d9!important;color:#c9faff!important;box-shadow:0 0 10px #2eeeff20!important}
+.touch .pad{border:1px solid #4adbe2aa!important;background:radial-gradient(circle,#0a2836aa,#04131dcc)!important;box-shadow:0 0 20px #23e9ff20!important}.touch .nub{background:#7cff48cc!important;box-shadow:0 0 12px #7cff48!important}
+.touch .act{border:1px solid #4dd8d4!important;background:linear-gradient(180deg,#b9fff2,#6fe7db)!important;color:#04231f!important;box-shadow:0 6px 18px #0007,0 0 15px #55fff144!important}.touch .trick{background:linear-gradient(180deg,#eef6fa,#9db6c0)!important;border-color:#638997!important;color:#0b1b22!important}
+#gameFade{background:radial-gradient(circle at 50% 50%,#06151e,#000)!important}
+
+@media(max-width:760px){
+ #menu .window{width:98%!important}.atSplashTitle{font-size:28px}.atSplashSub{font-size:8px}
+ #menuTelemetry{grid-template-columns:1fr 1fr 1fr}.menuTelemCell{padding:4px;font-size:5px}.menuTelemCell b{font-size:7px}
+ #ufoHangar{grid-template-columns:1fr 1fr!important;gap:4px!important}#ufoHall{grid-template-columns:repeat(5,1fr)!important}.ufoChoice{font-size:5px!important;padding:3px 1px!important}
+ #menu .modepick{grid-template-columns:repeat(3,1fr)!important}.modepick button{min-height:56px!important;padding-left:34px!important}.modepick button::before{left:5px!important;width:24px!important;font-size:18px!important}.modepick button b{font-size:7px!important}.modepick button small{font-size:5px!important}
+ #menu .menu{grid-template-columns:repeat(2,1fr)!important}.hangarLabel{font-size:6px!important}#ufoPreviewDesc{display:none}
+}
+</style>
+<script id="alienThreatFinalPolishScript">
+(function(){
+'use strict';
+const root=document.getElementById('gamebox');
+if(!root||document.getElementById('alienSplash'))return;
+
+/* ---------- command-deck furniture ---------- */
+const body=document.querySelector('#menu .body');
+if(body&&!document.getElementById('menuTelemetry')){
+  const tele=document.createElement('div');tele.id='menuTelemetry';
+  tele.innerHTML='<div class="menuTelemCell live"><span>MOTHERSHIP LINK</span><b id="mtLink">LOCKED · 99.7%</b></div><div class="menuTelemCell warn"><span>EARTH DEFENSE NET</span><b id="mtDefense">ACTIVE</b></div><div class="menuTelemCell"><span>LEGAL STATUS</span><b id="mtLegal">EXTREMELY QUESTIONABLE</b></div>';
+  const hang=document.getElementById('ufoHangar');if(hang)body.insertBefore(tele,hang);else body.prepend(tele);
+}
+const modeGlyphs={play:'◉',timeAttack:'⌛',relax:'∞'};Object.entries(modeGlyphs).forEach(([id,glyph])=>{let b=document.getElementById(id);if(b)b.dataset.glyph=glyph});
+let telemetryTick=0;setInterval(()=>{if(!document.getElementById('menu')||document.getElementById('menu').classList.contains('hidden'))return;telemetryTick++;let l=document.getElementById('mtLink'),d=document.getElementById('mtDefense'),q=document.getElementById('mtLegal');if(l)l.textContent='LOCKED · '+(99.2+((telemetryTick*7)%7)/10).toFixed(1)+'%';if(d)d.textContent=['ACTIVE','VERY ACTIVE','ANNOYINGLY ACTIVE'][telemetryTick%3];if(q)q.textContent=['EXTREMELY QUESTIONABLE','NO PERMIT FOUND','DIPLOMACY: OFFLINE'][telemetryTick%3]},1700);
+
+/* tiny parallax sheen, deliberately restrained */
+const menu=document.getElementById('menu');if(menu){menu.addEventListener('pointermove',e=>{let r=menu.getBoundingClientRect(),nx=(e.clientX-r.left)/Math.max(1,r.width)-.5,ny=(e.clientY-r.top)/Math.max(1,r.height)-.5;let w=menu.querySelector('.window');if(w)w.style.transform=`rotateX(${(-ny*.45).toFixed(2)}deg) rotateY(${(nx*.55).toFixed(2)}deg)`},{passive:true});menu.addEventListener('pointerleave',()=>{let w=menu.querySelector('.window');if(w)w.style.transform=''},{passive:true})}
+
+/* ---------- splash ---------- */
+const splash=document.createElement('div');splash.id='alienSplash';
+splash.innerHTML='<canvas id="alienSplashCanvas" width="640" height="480"></canvas><div class="atSplashHud"><div class="atSplashEyebrow">PROJECT PRIMATA // DEEP SPACE DIVISION</div><div class="atSplashTitle">ALIEN THREAT</div><div class="atSplashSub">MOTHERSHIP ABDUCTION PROTOCOL</div><div class="atSplashBar"><span class="atSplashFill"></span></div><div class="atSplashStatus">SCANNING PLANETARY NETWORK…</div><div class="atSplashHint">EARTH LOCAL DEFENSES HAVE FILED A COMPLAINT</div></div>';
+root.appendChild(splash);
+const sc=document.getElementById('alienSplashCanvas'),sx=sc.getContext('2d'),fill=splash.querySelector('.atSplashFill'),status=splash.querySelector('.atSplashStatus'),hint=splash.querySelector('.atSplashHint');sx.imageSmoothingEnabled=false;
+if(typeof cfg!=='undefined'&&cfg.lang==='pt-BR'){splash.querySelector('.atSplashSub').textContent='PROTOCOLO DE ABDUÇÃO DA NAVE-MÃE';hint.textContent='AS DEFESAS DA TERRA REGISTRARAM UMA RECLAMAÇÃO FORMAL'}
+const splashStart=performance.now(),splashDuration=2850;let splashDone=false,splashRaf=0;
+function splashText(p){let pt=(typeof cfg!=='undefined'&&cfg.lang==='pt-BR');if(p<.30)return pt?'ESCANEANDO REDE PLANETÁRIA…':'SCANNING PLANETARY NETWORK…';if(p<.62)return pt?'ENLACE COM NAVE-MÃE: ESTÁVEL':'MOTHERSHIP UPLINK: STABLE';if(p<.86)return pt?'ALVO CONFIRMADO: TERRA':'TARGET CONFIRMED: EARTH';return pt?'AUTORIZAÇÃO DIPLOMÁTICA: IGNORADA':'DIPLOMATIC CLEARANCE: IGNORED'}
+function drawSplash(now){if(splashDone)return;let t=(now-splashStart)/1000,p=Math.min(1,(now-splashStart)/splashDuration);sx.clearRect(0,0,640,480);let sky=sx.createLinearGradient(0,0,0,480);sky.addColorStop(0,'#01030a');sky.addColorStop(.56,'#041427');sky.addColorStop(1,'#03110e');sx.fillStyle=sky;sx.fillRect(0,0,640,480);
+  for(let i=0;i<95;i++){let xx=(i*89+Math.sin(i*2.7)*31)%640,yy=(i*i*17)%320,a=.18+(i%7)*.07;sx.fillStyle=`rgba(190,245,255,${a})`;sx.fillRect(xx,yy,(i%13===0?2:1),1)}
+  // horizon / city signal
+  sx.fillStyle='#02070c';sx.fillRect(0,365,640,115);for(let i=0;i<29;i++){let bw=18+(i%5)*5,bh=24+(i*37)%96,bx=i*24-8;sx.fillStyle=i%3?'#06131d':'#071b24';sx.fillRect(bx,365-bh,bw,bh);if(i%4===0){sx.fillStyle='#ffd66b';for(let y=355-bh;y<355;y+=13)sx.fillRect(bx+5,y,2,3)}}
+  // radar rings
+  sx.save();sx.translate(320,250);sx.strokeStyle='rgba(68,242,255,.16)';sx.lineWidth=1;for(let r=55;r<250;r+=48){sx.beginPath();sx.arc(0,0,r,0,Math.PI*2);sx.stroke()}sx.rotate(t*.75);let rg=sx.createLinearGradient(0,0,230,0);rg.addColorStop(0,'rgba(139,255,74,.42)');rg.addColorStop(1,'rgba(139,255,74,0)');sx.strokeStyle=rg;sx.beginPath();sx.moveTo(0,0);sx.lineTo(235,0);sx.stroke();sx.restore();
+  // saucer approach and beam
+  let u=Math.min(1,p/.78),ux=-65+u*395,uy=102+Math.sin(t*3)*4;if(p>.56){let bp=Math.min(1,(p-.56)/.3);sx.save();sx.globalCompositeOperation='screen';let beam=sx.createLinearGradient(ux,uy+14,ux,390);beam.addColorStop(0,`rgba(180,255,125,${.42*bp})`);beam.addColorStop(1,'rgba(120,255,90,0)');sx.fillStyle=beam;sx.beginPath();sx.moveTo(ux-7,uy+12);sx.lineTo(ux+7,uy+12);sx.lineTo(ux+52*bp,390);sx.lineTo(ux-52*bp,390);sx.closePath();sx.fill();sx.restore()}
+  sx.save();sx.translate(ux,uy);sx.fillStyle='#98aab2';sx.fillRect(-30,-5,60,9);sx.fillStyle='#26353d';sx.fillRect(-34,2,68,5);sx.fillStyle='#59e9ef';sx.fillRect(-12,-15,24,10);sx.fillStyle='#dfffff';sx.fillRect(-8,-13,8,2);for(let i=0;i<7;i++){sx.fillStyle=i%2?'#8bff4a':'#44f2ff';sx.fillRect(-25+i*8,7,4,2)}sx.restore();
+  fill.style.width=(p*100).toFixed(1)+'%';status.textContent=splashText(p);splashRaf=requestAnimationFrame(drawSplash)}
+requestAnimationFrame(drawSplash);
+function finishSplash(){if(splashDone)return;splashDone=true;cancelAnimationFrame(splashRaf);splash.classList.add('closing');setTimeout(()=>splash.remove(),430)}
+setTimeout(finishSplash,splashDuration+80);
+splash.addEventListener('pointerdown',()=>{try{if(typeof resumeAudio==='function')resumeAudio().then(ok=>{if(ok&&typeof tone==='function'){tone(91,.22,'sine',.018,'sfx');tone(182,.12,'triangle',.012,'sfx',.08)}})}catch{}if(performance.now()-splashStart>900)finishSplash()},{passive:true});
+
+/* ---------- audio polish ---------- */
+let menuAudioUnlocked=false,menuPulseTimer=0;
+function softMenuPulse(){try{if(!menuAudioUnlocked||typeof cfg==='undefined'||!cfg.sound||typeof state==='undefined'||state!=='menu'||!ac||ac.state!=='running')return;tone(49,.72,'sine',.0065,'bgm');tone(73.5,.42,'triangle',.0038,'bgm',.15);filteredNoise(.16,'bandpass',620,.0028,'bgm',.06)}catch{}}
+function armMenuAudio(){if(menuAudioUnlocked)return;try{resumeAudio().then(ok=>{if(!ok)return;menuAudioUnlocked=true;softMenuPulse();menuPulseTimer=setInterval(softMenuPulse,3900)})}catch{}}
+document.addEventListener('pointerdown',armMenuAudio,{once:true,passive:true});document.addEventListener('keydown',armMenuAudio,{once:true,passive:true});
+['play','timeAttack','relax'].forEach((id,idx)=>{let b=document.getElementById(id);if(!b)return;b.addEventListener('pointerenter',()=>{try{if(menuAudioUnlocked&&cfg.sound&&ac?.state==='running'){tone(360+idx*90,.035,'square',.006,'sfx');tone(540+idx*110,.025,'triangle',.004,'sfx',.028)}}catch{}},{passive:true})});
+try{if(typeof uiClick==='function'){const oldUiClick=uiClick;uiClick=function(strong=false){oldUiClick(strong);if(strong&&cfg.sound&&ac?.state==='running'){tone(1040,.045,'triangle',.007,'sfx',.025);tone(1560,.03,'sine',.0045,'sfx',.07)}}}}catch{}
+
+/* ---------- final microcopy accents ---------- */
+function applyFinalCopy(){let note=document.getElementById('menuNote');if(note&&typeof cfg!=='undefined'){note.textContent=cfg.lang==='pt-BR'?'∞ CIDADE PROCEDURAL ONLINE · ESTACIONAMENTO GRATUITO NÃO INCLUÍDO':'∞ PROCEDURAL CITY ONLINE · FREE PARKING NOT INCLUDED'}let title=document.querySelector('#pauseScreen .title');if(title&&cfg?.lang==='pt-BR')title.textContent='SINAL SUSPENSO';}
+try{applyFinalCopy()}catch{}
+const oldUi=(typeof ui==='function')?ui:null;if(oldUi){ui=function(){let r=oldUi();try{applyFinalCopy()}catch{}return r}}
+
+console.info('ALIEN THREAT final polish: splash, command-deck menu, audio menu ambience and visual micro-polish active.');
+})();
+</script>
+
+
+<style id="alienThreatWideControlStreamStyle">
+/* v7 — control mode selector + wider-field streaming polish */
+#controlMode{min-width:0}
+#controlModeStatus{margin-top:7px;padding:7px 9px;border:1px solid #2d6f78;background:#071821;color:#a9f6ef;font:700 9px/1.35 "Courier New",monospace;text-align:left}
+#controlModeStatus b{color:#8bff4a;letter-spacing:.06em}
+body.ui-dark #controlModeStatus{background:#06121b;color:#bcebf1;border-color:#4a8790}
+</style>
+<script id="alienThreatWideControlStreamPatchV7">
+(function(){
+'use strict';
+
+/* =========================================================
+   1) INPUT MODES — keyboard is default, mouse is opt-in.
+   The legacy input map is left intact for compatibility, but
+   each simulation tick receives only the selected source.
+   ========================================================= */
+if(typeof cfg==='undefined'||typeof input==='undefined'||typeof cv==='undefined')return;
+if(cfg.controlMode!=='mouse'&&cfg.controlMode!=='keyboard')cfg.controlMode='keyboard';
+
+const keyboardPhysical=Object.create(null);
+const controlledKeys=['ArrowRight','KeyD','Numpad6','ArrowLeft','KeyA','Numpad4','ArrowDown','KeyS','Numpad2','ArrowUp','KeyW','Numpad8','Space','KeyX'];
+for(const code of controlledKeys)keyboardPhysical[code]=!!input.keys?.[code];
+window.addEventListener('keydown',e=>{if(codeRelevant(e.code))keyboardPhysical[e.code]=true;if(state==='play'&&cfg.controlMode==='keyboard'&&e.code==='KeyA'){e.preventDefault();e.stopImmediatePropagation()}},{capture:true});
+window.addEventListener('keyup',e=>{if(codeRelevant(e.code))keyboardPhysical[e.code]=false},{capture:true});
+function codeRelevant(code){return controlledKeys.includes(code)}
+
+const mouseFlight={clientX:innerWidth/2,clientY:innerHeight/2,seen:false,beam:false,boost:false,x:0,y:0};
+function updateMouseVector(){
+  if(!mouseFlight.seen||!cv||!cv.isConnected)return;
+  const r=cv.getBoundingClientRect(); if(!r.width||!r.height)return;
+  const sx=(mouseFlight.clientX-r.left)/r.width*W,sy=(mouseFlight.clientY-r.top)/r.height*H;
+  const m=screenToWorld(sx,sy);
+  mouseFlight.x=clamp((m.x-p.x)/92,-1,1);
+  mouseFlight.y=clamp((m.y-p.y)/115,-1,1);
+}
+window.addEventListener('pointermove',e=>{
+  mouseFlight.clientX=e.clientX;mouseFlight.clientY=e.clientY;mouseFlight.seen=true;
+  if(cfg.controlMode==='mouse'&&state==='play')updateMouseVector();
+},{passive:true,capture:true});
+
+function isUiTarget(t){return !!(t&&t.closest&&t.closest('button,select,input,label,.screen:not(.hidden) .window'))}
+window.addEventListener('pointerdown',e=>{
+  if(cfg.controlMode!=='mouse'||state!=='play'||isUiTarget(e.target))return;
+  if(e.button===0){mouseFlight.beam=true;unlockAudioFromGesture?.();e.preventDefault()}
+  else if(e.button===2){mouseFlight.boost=true;unlockAudioFromGesture?.();e.preventDefault()}
+},{capture:true});
+window.addEventListener('pointerup',e=>{if(e.button===0)mouseFlight.beam=false;else if(e.button===2)mouseFlight.boost=false},{capture:true});
+window.addEventListener('blur',()=>{mouseFlight.beam=false;mouseFlight.boost=false});
+window.addEventListener('contextmenu',e=>{if(cfg.controlMode==='mouse'&&state==='play'&&!isUiTarget(e.target))e.preventDefault()},{capture:true});
+
+function installControlSelector(){
+  if(document.getElementById('controlMode'))return;
+  const field=document.querySelector('#options .field');if(!field)return;
+  const label=document.createElement('label');label.id='labControl';label.htmlFor='controlMode';
+  const sel=document.createElement('select');sel.id='controlMode';
+  sel.innerHTML='<option value="keyboard">TECLADO</option><option value="mouse">MOUSE</option>';
+  field.append(label,sel);
+  const hint=document.createElement('div');hint.id='controlModeStatus';hint.setAttribute('aria-live','polite');
+  const controls=document.querySelector('#options .controlsHint');if(controls)controls.insertAdjacentElement('afterend',hint);else field.insertAdjacentElement('afterend',hint);
+  sel.addEventListener('change',()=>{cfg.controlMode=sel.value==='mouse'?'mouse':'keyboard';mouseFlight.beam=mouseFlight.boost=false;pointerSteerUntil=0;saveControlCfg();syncControlCopy();try{uiClick(true)}catch{}});
+}
+function saveControlCfg(){try{localStorage.ppclassicCfg=JSON.stringify(cfg)}catch{}}
+function syncControlCopy(){
+  installControlSelector();
+  const sel=document.getElementById('controlMode'),lab=document.getElementById('labControl'),help=document.getElementById('help'),status=document.getElementById('controlModeStatus');
+  if(sel)sel.value=cfg.controlMode;
+  const pt=cfg.lang==='pt-BR';
+  if(lab)lab.textContent=pt?'Controle':'Control';
+  if(sel){const ko=sel.querySelector('option[value="keyboard"]'),mo=sel.querySelector('option[value="mouse"]');if(ko)ko.textContent=pt?'TECLADO':'KEYBOARD';if(mo)mo.textContent=pt?'MOUSE':'MOUSE'}
+  if(help)help.textContent=cfg.controlMode==='mouse'
+    ?(pt?'Mouse: voo 360° mesmo com o cursor fora da área do jogo. Esquerdo: raio teleportador. Direito: boost. A/Z: zoom. Esc: pausa.':'Mouse: 360° flight even with the pointer outside the game area. Left: teleport beam. Right: boost. A/Z: zoom. Esc: pause.')
+    :(pt?'WASD/setas/Numpad: voo 360°. Espaço: raio teleportador. X: boost. A/Z: zoom. Esc: pausa.':'WASD/arrows/Numpad: 360° flight. Space: teleport beam. X: boost. A/Z: zoom. Esc: pause.');
+  if(status)status.innerHTML=cfg.controlMode==='mouse'
+    ?(pt?'<b>MODO MOUSE</b> · direção contínua em toda a janela do navegador; teclado de voo fica isolado.':'<b>MOUSE MODE</b> · continuous steering across the browser window; flight keyboard is isolated.')
+    :(pt?'<b>MODO TECLADO · PADRÃO</b> · movimentos e ações do mouse não interferem na pilotagem.':'<b>KEYBOARD MODE · DEFAULT</b> · mouse movement and actions do not interfere with flight.');
+}
+installControlSelector();syncControlCopy();saveControlCfg();
+
+if(typeof ui==='function'){
+  const __uiControlV7=ui;
+  ui=function(){const r=__uiControlV7();syncControlCopy();return r};
+}
+if(typeof applyUfoCopy==='function'){
+  const __applyUfoCopyControlV7=applyUfoCopy;
+  applyUfoCopy=function(){const r=__applyUfoCopyControlV7();syncControlCopy();return r};
+}
+
+/* Deliver only the selected desktop input source to the existing simulation. */
+const __baseUpdateControlV7=baseUpdate;
+baseUpdate=function(dt){
+  if(state!=='play')return __baseUpdateControlV7(dt);
+  const savedKeys={};for(const code of controlledKeys)savedKeys[code]=input.keys[code];
+  const savedPointer=pointerSteerUntil,savedX=input.x,savedY=input.y,savedGpX=gpSteerX,savedGpY=gpSteerY,savedTouch=touchSteering;
+  try{
+    if(cfg.controlMode==='mouse'&&!IS_MOBILE){
+      updateMouseVector();
+      for(const code of controlledKeys)input.keys[code]=false;
+      input.keys.Space=!!mouseFlight.beam;input.keys.KeyX=!!mouseFlight.boost;
+      input.x=mouseFlight.x;input.y=mouseFlight.y;pointerSteerUntil=performance.now()+1000;
+      gpSteerX=gpSteerY=0;touchSteering=false;
+    }else{
+      for(const code of controlledKeys)input.keys[code]=!!keyboardPhysical[code];
+      pointerSteerUntil=0;
+      if(!IS_MOBILE){input.x=0;input.y=0}
+    }
+    return __baseUpdateControlV7(dt);
+  }finally{
+    for(const code of controlledKeys)input.keys[code]=savedKeys[code];
+    pointerSteerUntil=savedPointer;input.x=savedX;input.y=savedY;gpSteerX=savedGpX;gpSteerY=savedGpY;touchSteering=savedTouch;
+  }
+};
+
+/* =========================================================
+   2) DEFAULT CAMERA — 30% farther out than the current build.
+   Current build already applies a 0.50 scale; multiplying by
+   0.70 produces a 0.35 default scale (30% less zoom).
+   ========================================================= */
+const __calculateTargetZoomV7=calculateTargetZoom;
+calculateTargetZoom=function(r){
+  const current=__calculateTargetZoomV7(r);
+  return clamp(current*.70,MIN_ZOOM*.88,MAX_ZOOM*.70);
+};
+
+/* =========================================================
+   3) WIDE-FIELD CHUNK STREAMING
+   - visible chunks are active for AI/gameplay;
+   - a modest outer ring is prefetched only;
+   - current/visible chunks receive priority;
+   - generation is time-budgeted instead of running twice per
+     120 Hz logic step;
+   - cleanup is batched into one world filter pass.
+   ========================================================= */
+const streamV7={lastGeneration:0,lastCleanup:0,generated:0,evicted:0};
+updateChunkManager=function(){
+  const b=camera.bounds||getCameraBounds();
+  const activeMX=CHUNK_WIDTH*(IS_MOBILE?.10:.14),activeMY=CHUNK_HEIGHT*(IS_MOBILE?.10:.14);
+  const prefetchMX=CHUNK_WIDTH*(IS_MOBILE?.54:.72),prefetchMY=CHUNK_HEIGHT*(IS_MOBILE?.54:.72);
+  const aMinX=Math.floor((b.left-activeMX)/CHUNK_WIDTH),aMaxX=Math.floor((b.right+activeMX)/CHUNK_WIDTH),aMinY=Math.floor((b.top-activeMY)/CHUNK_HEIGHT),aMaxY=Math.floor((b.bottom+activeMY)/CHUNK_HEIGHT);
+  const pMinX=Math.floor((b.left-prefetchMX)/CHUNK_WIDTH),pMaxX=Math.floor((b.right+prefetchMX)/CHUNK_WIDTH),pMinY=Math.floor((b.top-prefetchMY)/CHUNK_HEIGHT),pMaxY=Math.floor((b.bottom+prefetchMY)/CHUNK_HEIGHT);
+  const active=new Set(),needed=new Set();
+  for(let cy=aMinY;cy<=aMaxY;cy++)for(let cx=aMinX;cx<=aMaxX;cx++)active.add(chunkKey(cx,cy));
+  for(let cy=pMinY;cy<=pMaxY;cy++)for(let cx=pMinX;cx<=pMaxX;cx++){
+    const key=chunkKey(cx,cy);needed.add(key);
+    if(!worldState.generatedChunks.has(key))worldState.generatedChunks.set(key,makeChunk(cx,cy));
+  }
+  worldState.currentChunkX=Math.floor(p.x/CHUNK_WIDTH);worldState.currentChunkY=Math.floor(p.y/CHUNK_HEIGHT);
+  const currentKey=chunkKey(worldState.currentChunkX,worldState.currentChunkY);
+  const predX=p.x+p.vx*.9,predY=p.y+p.vy*.9;
+  const queue=[];
+  for(const key of needed){const c=worldState.generatedChunks.get(key);if(c&&!c.loaded)queue.push(c)}
+  queue.sort((a,bq)=>{
+    const ak=a.key===currentKey?-1e12:(active.has(a.key)?-1e9:0),bk=bq.key===currentKey?-1e12:(active.has(bq.key)?-1e9:0);
+    const ad=(chunkCenterLocalX(a.x)-predX)**2+(chunkCenterLocalY(a.y)-predY)**2;
+    const bd=(chunkCenterLocalX(bq.x)-predX)**2+(chunkCenterLocalY(bq.y)-predY)**2;
+    return (ak+ad)-(bk+bd);
+  });
+  worldState.generationQueue=queue;
+  const now=performance.now(),current=worldState.generatedChunks.get(currentKey);
+  if(current&&!current.loaded){generateChunk(current);streamV7.generated++;streamV7.lastGeneration=now;worldState.generationQueue=worldState.generationQueue.filter(c=>c!==current)}
+  else if(worldState.generationQueue.length&&now-streamV7.lastGeneration>=(IS_MOBILE?28:16)){
+    const c=worldState.generationQueue.shift();if(c&&!c.loaded){generateChunk(c);streamV7.generated++;streamV7.lastGeneration=now}
+  }
+  worldState.activeChunks=active;
+  if(now-streamV7.lastCleanup>360){
+    streamV7.lastCleanup=now;
+    const retainX=IS_MOBILE?4:5,retainY=IS_MOBILE?4:5,remove=new Set();
+    for(const [key,c] of worldState.generatedChunks){
+      if(needed.has(key))continue;
+      if(Math.abs(c.x-worldState.currentChunkX)>retainX||Math.abs(c.y-worldState.currentChunkY)>retainY){remove.add(key);worldState.generatedChunks.delete(key)}
+    }
+    if(remove.size){world=world.filter(e=>!e.chunkKey||!remove.has(e.chunkKey));streamV7.evicted+=remove.size}
+  }
+  const cur=worldState.generatedChunks.get(currentKey);if(cur)worldState.currentBiome=cur.biome;
+};
+
+/* =========================================================
+   4) ORTHOGRAPHIC LOD
+   At the wider default camera, tiny props no longer pay for
+   sub-pixel detail/polish layers that cannot be perceived.
+   Base silhouettes and gameplay entities still render.
+   ========================================================= */
+function projectedEntitySizeV7(e){return Math.max(1,e?.size||0,e?.w||0,e?.h||0)*camera.finalZoom}
+if(typeof detail==='function'){
+  const __detailV7=detail;detail=function(e){if(projectedEntitySizeV7(e)<3.15)return;return __detailV7(e)};
+}
+if(typeof polish==='function'){
+  const __polishV7=polish;polish=function(e){if(projectedEntitySizeV7(e)<4.2)return;return __polishV7(e)};
+}
+if(typeof deluxePolish==='function'){
+  const __deluxePolishV7=deluxePolish;deluxePolish=function(e){if(projectedEntitySizeV7(e)<5.4)return;return __deluxePolishV7(e)};
+}
+if(typeof drawEntityMicroDetails==='function'){
+  const __microV7=drawEntityMicroDetails;drawEntityMicroDetails=function(e){if(projectedEntitySizeV7(e)<6.8)return;return __microV7(e)};
+}
+
+/* Re-seed camera/stream immediately if this patch loads while menu is open. */
+try{camera.targetZoom=calculateTargetZoom(p.r);if(state!=='play'){camera.zoom=camera.targetZoom;camera.finalZoom=camera.targetZoom;camera.bounds=getCameraBounds()}}catch{}
+console.info('ALIEN THREAT v7: keyboard/mouse modes, 30% wider default camera, prioritized chunk streaming and orthographic LOD active.');
+})();
+</script>
+
+
+<style id="alienThreatDayNightCycleStyle">
+/* v9 — dynamic day/night cycle. The simulation stays readable while the city lighting changes. */
+#gamebox[data-dayphase="night"]{box-shadow:0 22px 70px #000d,0 0 0 2px #5dff5930!important}
+#gamebox[data-dayphase="dusk"],#gamebox[data-dayphase="dawn"]{box-shadow:0 22px 70px #000c,0 0 0 2px #ffd35c24!important}
+</style>
+<script id="alienThreatDayNightCyclePatchV9">
+(function(){
+'use strict';
+if(typeof render!=='function'||typeof g==='undefined'||typeof time==='undefined')return;
+
+/* =========================================================
+   DAY / NIGHT CYCLE
+   One compressed Earth day lasts two gameplay minutes.
+   A run begins at 10:00, so the 60-second mode naturally
+   travels from late morning through sunset into early night.
+   ========================================================= */
+const DAY_NIGHT_CYCLE_SECONDS=120;
+const DAY_NIGHT_START_HOUR=10;
+const NIGHT_MAX_ALPHA=.52;
+const gamebox=document.getElementById('gamebox');
+const LIGHT_BUILDINGS=new Set([
+  'apartment','cityBlock','mall','megaMall','shoppingCenter','shop','market','cafe','bakery','library','hotel','hospital','police','fire','school','townhall','factory','warehouse','garage','arena','stadium','cinemaTheater','roadMotel','parkingGarage','highriseCore','residentialCondo','airportTerminal','observatory','militaryBase','secretFacility'
+]);
+const LIGHT_VEHICLES=new Set(['car','van','pickup','ambulance','policeCar','fireTruck','truck','maintenance','schoolBus','cityBus','taxi','motorcycle','deliveryVan','boxTruck','tankerTruck','limousine','sportsCar','motorhome','foodTruck','armoredTransport']);
+
+function dnSmooth(a,b,x){let t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t)}
+function dnCircularDistance(a,b){let d=Math.abs(a-b)%24;return Math.min(d,24-d)}
+function dnHour(){let h=(DAY_NIGHT_START_HOUR+(time/DAY_NIGHT_CYCLE_SECONDS)*24)%24;return h<0?h+24:h}
+function dnNight(h){
+  if(h>=21||h<5)return 1;
+  if(h>=18&&h<21)return dnSmooth(18,21,h);
+  if(h>=5&&h<8)return 1-dnSmooth(5,8,h);
+  return 0;
+}
+function dnDusk(h){let d=dnCircularDistance(h,18.65);return Math.max(0,1-d/2.05)}
+function dnDawn(h){let d=dnCircularDistance(h,5.9);return Math.max(0,1-d/1.75)}
+function dnPhase(h,night,dusk,dawn){if(night>.82)return'night';if(dusk>.30)return'dusk';if(dawn>.30)return'dawn';return'day'}
+function dnHash(e,salt=0){let n=Math.sin((e.x||0)*.0137+(e.y||0)*.0191+(e.phase||0)*2.17+salt*7.11)*43758.5453123;return n-Math.floor(n)}
+function dnGlow(x,y,r,inner,outer){
+  let gr=g.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,inner);gr.addColorStop(1,outer);g.fillStyle=gr;g.fillRect(x-r,y-r,r*2,r*2)
+}
+function drawNightCityLights(night){
+  if(night<.08)return;
+  g.save();g.globalCompositeOperation='screen';
+  let lights=0,activeScanned=0,maxLights=IS_MOBILE?34:56,maxScan=IS_MOBILE?170:290;
+  for(let i=0;i<world.length&&activeScanned<maxScan&&lights<maxLights;i++){
+    let e=world[i];if(!e||e.hit||e.gone||e.decorative)continue;
+    if(e.chunkKey&&worldState.activeChunks&&!worldState.activeChunks.has(e.chunkKey))continue;
+    activeScanned++;if(!isVisible(e,45))continue;
+    let s=worldToScreen(e.x,e.y),z=camera.finalZoom;
+    if(LIGHT_BUILDINGS.has(e.type)){
+      if(dnHash(e,1)<.23)continue;
+      let count=1+(dnHash(e,2)>.52?1:0)+(dnHash(e,3)>.78?1:0),spread=Math.max(3,Math.min(16,(e.w||e.size||20)*z*.22));
+      for(let k=0;k<count&&lights<maxLights;k++){
+        let ox=(dnHash(e,10+k)-.5)*spread*2,oy=(dnHash(e,20+k)-.5)*Math.max(4,spread*.8),warm=dnHash(e,30+k)>.16;
+        dnGlow(s.x+ox,s.y+oy,5+night*5,warm?`rgba(255,216,112,${.19*night})`:`rgba(164,226,255,${.13*night})`,'rgba(255,225,145,0)');
+        g.fillStyle=warm?`rgba(255,229,145,${.76*night})`:`rgba(189,238,255,${.56*night})`;g.fillRect(Math.round(s.x+ox)-1,Math.round(s.y+oy)-1,2,2);lights++;
+      }
+    }else if(LIGHT_VEHICLES.has(e.type)){
+      if(dnHash(e,4)<.43)continue;
+      let r=3.5+night*3;dnGlow(s.x,s.y-1,r,`rgba(255,242,184,${.16*night})`,'rgba(255,230,160,0)');
+      g.fillStyle=`rgba(255,240,190,${.66*night})`;g.fillRect(Math.round(s.x)-2,Math.round(s.y)-1,1,1);g.fillRect(Math.round(s.x)+2,Math.round(s.y)-1,1,1);lights++;
+    }else if(e.type==='trafficLight'||e.type==='spotlightTower'||e.type==='gasStation'){
+      dnGlow(s.x,s.y-4,8+night*5,`rgba(255,224,125,${.22*night})`,'rgba(255,220,120,0)');lights++;
+    }
+  }
+  g.restore();
+}
+function drawNightReadability(night){
+  if(night<.05)return;
+  g.save();g.globalCompositeOperation='screen';
+  let s=worldToScreen(p.x,p.y),rr=Math.min(150,42+p.r*.35);
+  dnGlow(s.x,s.y,rr,`rgba(113,255,69,${.11*night})`,'rgba(50,255,70,0)');
+  let cap=IS_MOBILE?34:56,n=0;for(let q of militaryShots){if(!q||n>=cap)break;let v=worldToScreen(q.x,q.y);if(v.x<-15||v.x>W+15||v.y<-15||v.y>H+15)continue;let c=q.civilian?'255,203,102':q.type==='tank'?'255,105,72':'255,166,74';dnGlow(v.x,v.y,4.5,`rgba(${c},${.35*night})`,`rgba(${c},0)`);n++}
+  g.restore();
+}
+function drawDayNightCycle(){
+  if(state!=='play'&&state!=='pause'&&state!=='crash')return;
+  let h=dnHour(),night=dnNight(h),dusk=dnDusk(h),dawn=dnDawn(h),phase=dnPhase(h,night,dusk,dawn);
+  if(gamebox){gamebox.dataset.dayphase=phase;gamebox.dataset.gamehour=h.toFixed(2)}
+  document.documentElement.style.setProperty('--alien-day-hour',h.toFixed(2));
+
+  g.save();
+  // Warm horizon feel during transition; deliberately subtle in top-down view.
+  if(dusk>.01){g.fillStyle=`rgba(255,126,63,${.105*dusk*(1-night*.35)})`;g.fillRect(0,0,W,H)}
+  if(dawn>.01){g.fillStyle=`rgba(255,190,105,${.075*dawn*(1-night*.28)})`;g.fillRect(0,0,W,H)}
+  if(night>.01){
+    g.fillStyle=`rgba(3,10,25,${NIGHT_MAX_ALPHA*night})`;g.fillRect(0,0,W,H);
+    // cool moonlight keeps silhouettes readable instead of crushing blacks.
+    g.globalCompositeOperation='screen';g.fillStyle=`rgba(70,111,157,${.055*night})`;g.fillRect(0,0,W,H);
+  }else{
+    // tiny daylight lift prevents the noon state from looking identical to a flat unlit canvas.
+    let noon=Math.max(0,1-dnCircularDistance(h,12)/5);if(noon>0){g.fillStyle=`rgba(255,247,218,${.018*noon})`;g.fillRect(0,0,W,H)}
+  }
+  g.restore();
+  drawNightCityLights(night);drawNightReadability(night);
+}
+
+const __renderDayNightV9=render;
+render=function(){let r=__renderDayNightV9();drawDayNightCycle();return r};
+
+/* Reset only the displayed phase marker; gameplay time remains the canonical clock. */
+const __baseResetDayNightV9=baseReset;
+baseReset=function(m='survival'){let r=__baseResetDayNightV9(m);if(gamebox){gamebox.dataset.dayphase='day';gamebox.dataset.gamehour=String(DAY_NIGHT_START_HOUR)}return r};
+
+window.alienDayNight={
+  cycleSeconds:DAY_NIGHT_CYCLE_SECONDS,startHour:DAY_NIGHT_START_HOUR,
+  get hour(){return dnHour()},get phase(){let h=dnHour(),n=dnNight(h);return dnPhase(h,n,dnDusk(h),dnDawn(h))}
+};
+console.info('ALIEN THREAT v9: smooth 120s day/night cycle, twilight grading, city lights and night readability active.');
+})();
+</script>
+
+
+
+<!-- v10 — ground-projected UFO shadow: sun-aware, day/night-aware, rendered beneath city entities. -->
+<script id="alienThreatDynamicUfoShadowPatchV10">
+(function(){
+'use strict';
+if(typeof drawTerrainDetails!=='function'||typeof g==='undefined'||typeof p==='undefined')return;
+
+const __drawTerrainDetailsShadowV10=drawTerrainDetails;
+
+function shadowHourV10(){
+  if(window.alienDayNight&&Number.isFinite(window.alienDayNight.hour))return window.alienDayNight.hour;
+  return 12;
+}
+function smoothV10(a,b,x){let t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t)}
+function daylightV10(h){
+  if(h<5.25||h>19.25)return 0;
+  if(h<7.0)return smoothV10(5.25,7.0,h);
+  if(h>17.5)return 1-smoothV10(17.5,19.25,h);
+  return 1;
+}
+function sunElevationV10(h){
+  // 0 at 06:00/18:00, 1 around solar noon.
+  return Math.max(0,Math.sin(((h-6)/12)*Math.PI));
+}
+function drawUfoGroundShadowV10(){
+  if(state!=='play'&&state!=='pause'&&state!=='crash')return;
+  if(state==='crash'&&deathCrash?.shattered)return;
+
+  const h=shadowHourV10(),day=daylightV10(h),elev=sunElevationV10(h);
+  const R=(typeof UFO_RADIUS==='number'?UFO_RADIUS:22)*1.10;
+  const sunAngle=((h-6)/12)*Math.PI;
+  const sunX=Math.cos(sunAngle),sunY=.72+Math.sin(sunAngle)*.18;
+  const lowSun=1-elev;
+
+  // Keep the projection believable for a hovering craft: compact at noon,
+  // moderately displaced near the horizon instead of stretching across a block.
+  const offset=6+lowSun*48;
+  const sx=p.x-sunX*offset;
+  const sy=p.y+sunY*offset*.58;
+  g.save();g.globalCompositeOperation='source-over';
+
+  if(day>.01){
+    const rx=R*(1.04+lowSun*.72),ry=R*(.25+lowSun*.085);
+    const alpha=(.105+.105*elev)*day;
+    // Broad penumbra.
+    let grad=g.createRadialGradient(0,0,rx*.05,0,0,rx);
+    grad.addColorStop(0,`rgba(8,12,14,${alpha*.88})`);
+    grad.addColorStop(.42,`rgba(5,8,10,${alpha*.72})`);
+    grad.addColorStop(.78,`rgba(0,0,0,${alpha*.28})`);
+    grad.addColorStop(1,'rgba(0,0,0,0)');
+    g.save();g.translate(sx,sy);g.rotate(-sunAngle*.11);g.scale(1,ry/rx);g.fillStyle=grad;g.beginPath();g.arc(0,0,rx,0,TAU);g.fill();g.restore();
+
+    // Small umbra gives the shadow a saucer-like core without becoming a black sticker.
+    const urx=rx*.58,ury=ry*.62;
+    g.save();g.translate(sx-sunX*R*.06,sy);g.rotate(-sunAngle*.11);g.scale(1,ury/urx);
+    let ug=g.createRadialGradient(0,0,0,0,0,urx);ug.addColorStop(0,`rgba(0,0,0,${alpha*.36})`);ug.addColorStop(1,'rgba(0,0,0,0)');
+    g.fillStyle=ug;g.beginPath();g.arc(0,0,urx,0,TAU);g.fill();g.restore();
+  }
+
+  // Very restrained ambient/contact occlusion remains at night as a height cue.
+  const ca=.026+.042*day,crx=R*.60,cry=R*.135;
+  g.save();g.translate(p.x+2,p.y+11);g.scale(1,cry/crx);
+  let cg=g.createRadialGradient(0,0,0,0,0,crx);cg.addColorStop(0,`rgba(0,0,0,${ca})`);cg.addColorStop(.62,`rgba(0,0,0,${ca*.42})`);cg.addColorStop(1,'rgba(0,0,0,0)');
+  g.fillStyle=cg;g.beginPath();g.arc(0,0,crx,0,TAU);g.fill();g.restore();
+  g.restore();
+}
+
+drawTerrainDetails=function(){
+  const r=__drawTerrainDetailsShadowV10.apply(this,arguments);
+  drawUfoGroundShadowV10();
+  return r;
+};
+
+window.alienUfoShadow={
+  get hour(){return shadowHourV10()},
+  draw:drawUfoGroundShadowV10
+};
+console.info('ALIEN THREAT v10: ground-projected UFO shadow active; sun direction/length follows the day-night cycle.');
+})();
+</script>
+
+<style id="alienThreatVividRoadSafeStyleV11">
+/* More chroma without blowing highlights; also counteracts the old-monitor desaturation. */
+#gamebox #c,#gamebox.old-tv #c{filter:saturate(1.19) contrast(1.055) brightness(1.025)!important}
+</style>
+<script id="alienThreatShadowRoadReticleVividPatchV11">
+(function(){
+'use strict';
+if(typeof g==='undefined'||typeof p==='undefined')return;
+
+/* ---------------------------------------------------------
+   DISCREET TELEPORT RETICLE
+   The craft already draws the readable beam cone. Replace the
+   old broad footprint/bands with a quiet landing-zone indicator.
+   --------------------------------------------------------- */
+if(typeof drawTeleportFootprint==='function'&&typeof teleportBeam!=='undefined'){
+  drawTeleportFootprint=function(){
+    if(!teleportBeam.active&&teleportBeam.pulse<=0)return;
+    const strength=teleportBeam.active?1:Math.min(.65,teleportBeam.pulse);
+    const pulse=.985+.015*Math.sin(time*4.4),sway=Math.sin(time*2.35)*5;
+    const cy=p.y+TELEPORT_BEAM_RADIUS*.86,rx=TELEPORT_BEAM_RADIUS*.54*pulse,ry=Math.max(6,TELEPORT_BEAM_RADIUS*.075);
+    const cx=p.x+sway;
+    g.save();g.globalCompositeOperation='screen';
+    let rg=g.createRadialGradient(cx,cy,0,cx,cy,rx);
+    rg.addColorStop(0,`rgba(255,239,145,${.045*strength})`);
+    rg.addColorStop(.72,`rgba(255,211,75,${.022*strength})`);
+    rg.addColorStop(1,'rgba(255,196,48,0)');
+    g.fillStyle=rg;g.beginPath();g.ellipse(cx,cy,rx,ry,0,0,TAU);g.fill();
+    g.shadowColor='rgba(255,222,95,.18)';g.shadowBlur=3;
+    g.strokeStyle=`rgba(255,232,132,${.20*strength})`;g.lineWidth=Math.max(worldPixelSize()*.75,.65);
+    // Four short brackets instead of a full bright ring.
+    for(const ang of [0,Math.PI*.5,Math.PI,Math.PI*1.5]){
+      g.beginPath();g.ellipse(cx,cy,rx,ry,0,ang-.14,ang+.14);g.stroke();
+    }
+    g.fillStyle=`rgba(255,241,165,${.19*strength})`;g.fillRect(Math.round(cx-1),Math.round(cy-1),2,2);
+    g.restore();
+  };
+}
+
+/* ---------------------------------------------------------
+   ROAD-SAFE BUILDING PLACEMENT
+   Check the actual rendered facade footprint (x +/- w/2 and
+   y-h .. y), not only the entity center. This prevents large
+   facades from visually covering the asphalt cross in a chunk.
+   --------------------------------------------------------- */
+function isUrbanRoadChunkV11(ch){return ch&&!['field','rural','farm','village','coast','ocean'].includes(ch.district||ch.biome)}
+function isBuildingV11(e){
+  if(!e||e.gone||e.hit||e.decorative||e.terrainHazard)return false;
+  if(e.arch)return true;
+  if(typeof DENSITY_BUILDINGS_V6!=='undefined'&&DENSITY_BUILDINGS_V6.has(e.type))return true;
+  if(typeof BUILDING_TYPES!=='undefined'&&BUILDING_TYPES.has(e.type))return true;
+  return false;
+}
+function closestSafeV11(current,a,b,min,max){
+  const ca=clamp(a,min,max),cb=clamp(b,min,max);
+  return Math.abs(current-ca)<=Math.abs(current-cb)?ca:cb;
+}
+function roadSafeBuildingV11(ch,e){
+  if(!isUrbanRoadChunkV11(ch)||!isBuildingV11(e))return;
+  const cx=chunkCenterLocalX(ch.x),cy=chunkCenterLocalY(ch.y),roadX=ch.avenueX?88:54,roadY=ch.avenueY?78:48;
+  const w=Math.max(12,e.w||e.size||24),h=Math.max(14,e.h||e.size||24),pad=7,edge=9;
+  const chunkL=cx-CHUNK_WIDTH*.5+edge,chunkR=cx+CHUNK_WIDTH*.5-edge,chunkT=cy-CHUNK_HEIGHT*.5+edge,chunkB=cy+CHUNK_HEIGHT*.5-edge;
+  const roadL=cx-roadX*.5-pad,roadR=cx+roadX*.5+pad,roadT=cy-roadY*.5-pad,roadB=cy+roadY*.5+pad;
+  let left=e.x-w*.5,right=e.x+w*.5,top=e.y-h,bottom=e.y;
+  if(right>roadL&&left<roadR){
+    const lx=roadL-w*.5-pad,rx=roadR+w*.5+pad;
+    e.x=closestSafeV11(e.x,lx,rx,chunkL+w*.5,chunkR-w*.5);
+  }
+  left=e.x-w*.5;right=e.x+w*.5;top=e.y-h;bottom=e.y;
+  if(bottom>roadT&&top<roadB){
+    const above=roadT-pad,below=roadB+h+pad;
+    e.y=closestSafeV11(e.y,above,below,chunkT+h,chunkB);
+  }
+  // One deterministic fallback for very large facades near chunk edges.
+  left=e.x-w*.5;right=e.x+w*.5;top=e.y-h;bottom=e.y;
+  if((right>roadL&&left<roadR)||(bottom>roadT&&top<roadB)){
+    const side=((hashSeed(ch.seed||0,Math.round(e.x),Math.round(e.y))&1)?1:-1);
+    e.x=clamp(cx+side*(roadX*.5+pad+w*.5+12),chunkL+w*.5,chunkR-w*.5);
+    const preferBelow=((hashSeed(ch.seed||0,Math.round(e.y),77)&1)===1);
+    e.y=preferBelow?clamp(roadB+h+pad+10,chunkT+h,chunkB):clamp(roadT-pad-10,chunkT+h,chunkB);
+  }
+}
+function sanitizeChunkRoadsV11(ch){
+  if(!ch||!ch.loaded||!ch.entities||ch.__roadSafeV11)return;ch.__roadSafeV11=true;
+  for(const e of ch.entities)roadSafeBuildingV11(ch,e);
+}
+if(typeof generateChunk==='function'){
+  const __generateChunkRoadV11=generateChunk;
+  generateChunk=function(ch){const r=__generateChunkRoadV11(ch);sanitizeChunkRoadsV11(ch);return r};
+}
+// Also sanitize anything already generated if this build is resumed/reloaded into a live state.
+try{for(const ch of worldState.generatedChunks.values())sanitizeChunkRoadsV11(ch)}catch{}
+
+/* A brighter but still architectural facade palette. */
+if(typeof nightFacadePalette==='function'){
+  nightFacadePalette=function(e){
+    const s=(e.arch?.seed||e.variant||0)|0,arr=[
+      ['#d69a63','#f0c58f','#9b613c'],['#79aac5','#b6d8e8','#47758d'],['#d47c68','#efa893','#984e43'],
+      ['#81b577','#b9dbaa','#4f764b'],['#c8ad62','#edcf83','#856e35'],['#aa82c4','#d2afe4','#704c8a'],
+      ['#63aab1','#9dd6d4','#3d777d'],['#d48b43','#efb86e','#945727']
+    ];return arr[Math.abs(s)%arr.length]
+  };
+}
+
+console.info('ALIEN THREAT v11: refined UFO shadow, discreet beam reticle, road-safe building footprints and vivid city palette active.');
+})();
+</script>
+
+
+
+<style id="alienThreatAirForceStyleV12">
+/* Compact wanted / air-force status row. */
+.wantedHudRow{display:flex;align-items:center;gap:6px;margin-top:4px;padding-top:4px;border-top:1px solid #808080;color:#000;min-height:11px}
+.wantedHudRow .wantedLabel{min-width:75px;font:bold 7px/1 "MS Sans Serif",Tahoma,Arial,sans-serif}
+.wantedStars{display:flex;gap:2px;letter-spacing:0;font:bold 9px/1 monospace;white-space:nowrap}.wantedStars i{font-style:normal;color:#777}.wantedStars i.on{color:#d69b00;text-shadow:1px 1px #fff}.wantedStars i.hot{color:#c21b17}
+.wantedAirState{margin-left:auto;min-width:92px;text-align:right;font:bold 7px/1 "MS Sans Serif",Tahoma,Arial,sans-serif;white-space:nowrap}.wantedHudRow.airborne .wantedAirState{color:#800000}.wantedHudRow.max{background:#fff1a8;padding-left:3px;padding-right:3px}
+body.ui-dark .wantedHudRow{color:#fff;border-color:#aaa}body.ui-dark .wantedStars i{color:#555}body.ui-dark .wantedStars i.on{color:#ffd43b;text-shadow:none}body.ui-dark .wantedStars i.hot{color:#ff655d}body.ui-dark .wantedHudRow.airborne .wantedAirState{color:#ff9b8f}
+@media(max-width:760px){.wantedHudRow .wantedLabel{min-width:57px}.wantedAirState{min-width:72px;font-size:6px}.wantedStars{font-size:8px}}
+</style>
+<script id="alienThreatAirForceInterceptorsPatchV12">
+(function(){
+'use strict';
+if(typeof military==='undefined'||typeof militaryShots==='undefined'||typeof militaryLevel!=='function')return;
+
+/* ---------------------------------------------------------
+   UFO SPEED — another deliberate step up without touching
+   hitbox, camera, boost duration or beam-energy economy.
+   --------------------------------------------------------- */
+const UFO_SPEED_MULT_V12=1.15;
+const UFO_ACCEL_MULT_V12=1.06;
+try{
+  for(const k of ['easy','normal','hard'])if(DIFF[k]&&!DIFF[k].__airSpeedV12){
+    DIFF[k].base*=UFO_SPEED_MULT_V12;
+    DIFF[k].accel*=UFO_ACCEL_MULT_V12;
+    DIFF[k].__airSpeedV12=true;
+  }
+}catch{}
+
+/* ---------------------------------------------------------
+   WANTED DISPLAY
+   Uses the game's canonical militaryLevel(), so UI and Earth
+   response escalation stay in sync.
+   --------------------------------------------------------- */
+function wantedV12(){return clamp(Math.round(militaryLevel()),0,5)}
+function ptV12(pt,en){return cfg.lang==='pt-BR'?pt:en}
+function ensureWantedHudV12(){
+  const host=document.getElementById('modeHud');if(!host)return null;
+  let row=document.getElementById('wantedHudRowV12');if(row)return row;
+  row=document.createElement('div');row.id='wantedHudRowV12';row.className='wantedHudRow';
+  row.innerHTML='<span class="wantedLabel">PROCURADO</span><span class="wantedStars" aria-label="wanted level"></span><span class="wantedAirState">RESPOSTA LOCAL</span>';
+  host.appendChild(row);return row;
+}
+function updateWantedHudV12(){
+  const row=ensureWantedHudV12();if(!row)return;const level=wantedV12(),stars=row.querySelector('.wantedStars'),label=row.querySelector('.wantedLabel'),status=row.querySelector('.wantedAirState');
+  label.textContent=ptV12('PROCURADO','WANTED');
+  stars.innerHTML='';for(let i=1;i<=5;i++){let s=document.createElement('i');s.textContent='★';if(i<=level)s.className='on'+(level>=4?' hot':'');stars.appendChild(s)}
+  const jets=military.filter(e=>e&&e.airForceV12&&e.hp>0).length;
+  status.textContent=level>=5?ptV12(jets?'INTERCEP. MÁXIMA':'ALERTA MÁXIMO',jets?'MAX INTERCEPT':'MAX ALERT'):level>=4?ptV12(jets?'CAÇAS NO SETOR':'AERONÁUTICA',jets?'FIGHTERS IN AREA':'AIR FORCE'):level>=2?ptV12('RESPOSTA MILITAR','MILITARY RESPONSE'):ptV12('RESPOSTA LOCAL','LOCAL RESPONSE');
+  row.classList.toggle('airborne',jets>0);row.classList.toggle('max',level>=5);
+}
+const __updateModeHudV12=updateModeHud;
+updateModeHud=function(){let r=__updateModeHudV12.apply(this,arguments);updateWantedHudV12();return r};
+
+/* ---------------------------------------------------------
+   AIR FORCE DIRECTOR
+   Normal military spawner no longer rolls generic jets.
+   Fighters enter only as dedicated high-wanted formations.
+   --------------------------------------------------------- */
+const airForceV12={nextWave:28,lastWanted:0,waves:0,announced4:false,announced5:false};
+const __spawnMilitaryAirV12=spawnMilitary;
+spawnMilitary=function(type){return __spawnMilitaryAirV12(type==='jet'?'helicopter':type)};
+
+function normalizedV12(x,y){let d=Math.hypot(x,y)||1;return[x/d,y/d]}
+function fighterHeadingV12(){
+  let vx=p.vx,vy=p.vy;if(Math.hypot(vx,vy)<12){let a=p.heading||0;vx=Math.cos(a);vy=Math.sin(a)}
+  return Math.atan2(vy,vx);
+}
+function spawnFighterV12(slot,count,wanted){
+  const h=fighterHeadingV12(),spread=(slot-(count-1)/2)*.24,approach=h+Math.PI+spread+rnd(-.08,.08),rad=rnd(720,930);
+  const x=p.x+Math.cos(approach)*rad,y=p.y+Math.sin(approach)*rad;
+  const [ux,uy]=normalizedV12(p.x-x,p.y-y);
+  const jet={type:'jet',x,y,hp:wanted>=5?26:22,damage:0,speed:28,cool:999,phase:rnd(0,TAU),air:true,airForceV12:true,
+    afState:'ingress',afTime:0,afPass:0,afCooldown:rnd(.45,1.15),afSlot:slot,afCount:count,afMaxSpeed:wanted>=5?286:258,
+    afDirX:ux,afDirY:uy,aiV5:{slot:slot/count*TAU,nerve:.92,retreat:false,burst:0,formation:slot},hpMax:wanted>=5?26:22};
+  military.push(jet);return jet;
+}
+function announceAirForceV12(level){
+  if(level>=5&&!airForceV12.announced5){airForceV12.announced5=true;msg(ptV12('⚠ PROCURADO 5 · INTERCEPTAÇÃO MÁXIMA DA AERONÁUTICA','⚠ WANTED 5 · MAXIMUM AIR FORCE INTERCEPTION'));tone(760,.10,'square',.028);tone(520,.16,'sawtooth',.022,'sfx',.08);return}
+  if(level>=4&&!airForceV12.announced4){airForceV12.announced4=true;msg(ptV12('⚠ AERONÁUTICA ACIONADA · CAÇAS DE INTERCEPTAÇÃO','⚠ AIR FORCE SCRAMBLED · INTERCEPTOR FIGHTERS'));tone(680,.09,'square',.026);tone(430,.15,'triangle',.02,'sfx',.07)}
+}
+function launchWaveV12(wanted){
+  const maxActive=IS_MOBILE?(wanted>=5?3:2):(wanted>=5?4:3),active=military.filter(e=>e&&e.airForceV12&&e.hp>0).length,room=Math.max(0,maxActive-active);if(room<=0)return false;
+  const desired=wanted>=5?3:2,count=Math.min(desired,room);if(count<=0)return false;
+  for(let i=0;i<count;i++)spawnFighterV12(i,count,wanted);
+  airForceV12.waves++;msg(ptV12(`✈ AERONÁUTICA · FORMAÇÃO ${count} EM INTERCEPTAÇÃO`,`✈ AIR FORCE · ${count}-SHIP INTERCEPT FORMATION`));
+  tone(305,.08,'sawtooth',.018);tone(410,.08,'sawtooth',.014,'sfx',.09);return true;
+}
+function airForceDirectorV12(){
+  const wanted=wantedV12();announceAirForceV12(wanted);
+  if(wanted>=4&&airForceV12.lastWanted<4)airForceV12.nextWave=Math.min(airForceV12.nextWave,time+1.35);
+  airForceV12.lastWanted=wanted;if(wanted<4){airForceV12.nextWave=Math.max(airForceV12.nextWave,time+3);return}
+  if(time>=airForceV12.nextWave){launchWaveV12(wanted);airForceV12.nextWave=time+(wanted>=5?rnd(10.5,13.5):rnd(15.5,19.5))}
+}
+
+/* Suppress the legacy rapid-fire gun for dedicated interceptors;
+   their own attack-pass logic below owns their weapons. */
+const __updateMilitaryAirV12=updateMilitary;
+updateMilitary=function(dt){
+  for(const e of military)if(e&&e.airForceV12)e.cool=Math.max(900,e.cool||0);
+  return __updateMilitaryAirV12(dt);
+};
+
+function fireFighterMissileV12(e,wanted){
+  let dx=p.x-e.x,dy=p.y-e.y,d=Math.hypot(dx,dy)||1,lead=clamp(d/380,.28,.92),tx=p.x+p.vx*lead*.62,ty=p.y+p.vy*lead*.62,[ux,uy]=normalizedV12(tx-e.x,ty-e.y),sp=wanted>=5?350:326;
+  militaryShots.push({x:e.x+ux*18,y:e.y+uy*18,vx:ux*sp,vy:uy*sp,damage:wanted>=5?7.1:6.1,life:3.25,type:'fighterMissile',fighterV12:true,turn:wanted>=5?.72:.55});
+  tone(215,.045,'sawtooth',.012);filteredNoise(.065,'bandpass',920,.008,'sfx');
+}
+function updateFighterV12(e,dt,wanted){
+  e.afTime+=dt;e.afCooldown-=dt;let dx=p.x-e.x,dy=p.y-e.y,d=Math.max(1,Math.hypot(dx,dy)),[ux,uy]=normalizedV12(dx,dy),tx=-uy,ty=ux;
+  if(e.afState==='ingress'){
+    let lead=clamp(d/420,.25,1.0),aimX=p.x+p.vx*lead*.72,aimY=p.y+p.vy*lead*.72,[ax,ay]=normalizedV12(aimX-e.x,aimY-e.y),weave=Math.sin(e.afTime*3.3+e.afSlot*2.2)*22;
+    e.x+=(ax*e.afMaxSpeed+tx*weave)*dt;e.y+=(ay*e.afMaxSpeed+ty*weave)*dt;e.afDirX=ax;e.afDirY=ay;
+    if(e.afCooldown<=0&&d<540&&d>125){fireFighterMissileV12(e,wanted);e.afCooldown=(wanted>=5?rnd(1.15,1.55):rnd(1.55,2.05))}
+    if(d<175){e.afState='egress';e.afPass++;e.afTime=0;let [ex,ey]=normalizedV12(p.x-e.x,p.y-e.y);e.afDirX=ex;e.afDirY=ey;e.afCooldown=Math.max(e.afCooldown,.75)}
+  }else{
+    const side=(e.afSlot%2?1:-1),spd=e.afMaxSpeed*1.16;e.x+=(e.afDirX*spd-e.afDirY*side*20)*dt;e.y+=(e.afDirY*spd+e.afDirX*side*20)*dt;
+    if(e.afTime>1.55||d>620){e.afState='ingress';e.afTime=0;e.afCooldown=Math.max(e.afCooldown,.35)}
+  }
+}
+function steerFighterMissilesV12(dt){
+  for(const q of militaryShots){if(!q||!q.fighterV12||q.life<=0)continue;let sp=Math.hypot(q.vx,q.vy)||1,dx=p.x-q.x,dy=p.y-q.y,[ux,uy]=normalizedV12(dx,dy),desiredX=ux*sp,desiredY=uy*sp,k=Math.min(.055,(q.turn||.55)*dt*.075);q.vx+=(desiredX-q.vx)*k;q.vy+=(desiredY-q.vy)*k}
+}
+function updateAirForceV12(dt){
+  if(state!=='play')return;airForceDirectorV12();const wanted=wantedV12();
+  for(const e of military)if(e&&e.airForceV12&&e.hp>0)updateFighterV12(e,dt,wanted);
+  steerFighterMissilesV12(dt);updateWantedHudV12();
+}
+const __baseUpdateAirV12=baseUpdate;
+baseUpdate=function(dt){let r=__baseUpdateAirV12(dt);if(state==='play')updateAirForceV12(dt);return r};
+
+/* ---------------------------------------------------------
+   VISUALS — sleek interceptor overlay and readable missiles.
+   Old military rendering remains underneath for compatibility.
+   --------------------------------------------------------- */
+const __drawMilitaryAirV12=drawMilitary;
+drawMilitary=function(){
+  __drawMilitaryAirV12();
+  for(const e of military){if(!e||!e.airForceV12||e.hp<=0)continue;let ang=Math.atan2(e.afDirY||p.y-e.y,e.afDirX||p.x-e.x);g.save();g.translate(e.x,e.y);g.rotate(ang);
+    g.globalAlpha=.16;g.fillStyle='#091018';g.beginPath();g.ellipse(-3,7,31,8,0,0,TAU);g.fill();g.globalAlpha=1;
+    g.fillStyle='#8799a8';g.beginPath();g.moveTo(27,0);g.lineTo(5,-5);g.lineTo(-5,-18);g.lineTo(-10,-17);g.lineTo(-5,-5);g.lineTo(-25,-8);g.lineTo(-30,-3);g.lineTo(-13,0);g.lineTo(-30,3);g.lineTo(-25,8);g.lineTo(-5,5);g.lineTo(-10,17);g.lineTo(-5,18);g.lineTo(5,5);g.closePath();g.fill();
+    g.fillStyle='#2b3b49';g.fillRect(-3,-4,18,8);g.fillStyle='#9fdcff';g.fillRect(8,-2,8,4);g.fillStyle='#d64035';g.fillRect(-27,-2,5,4);g.fillStyle='#f6d552';g.fillRect(-24,-1,3,2);
+    g.strokeStyle='#dce9f0';g.lineWidth=Math.max(.8,worldPixelSize()*.75);g.beginPath();g.moveTo(-10,-16);g.lineTo(7,-4);g.moveTo(-10,16);g.lineTo(7,4);g.stroke();g.restore();
+  }
+  for(const q of militaryShots){if(!q||!q.fighterV12||q.life<=0)continue;let ang=Math.atan2(q.vy,q.vx);g.save();g.translate(q.x,q.y);g.rotate(ang);g.strokeStyle='rgba(255,116,48,.72)';g.lineWidth=Math.max(1,worldPixelSize());g.beginPath();g.moveTo(-13,0);g.lineTo(-3,0);g.stroke();g.fillStyle='#f2f3e8';g.beginPath();g.moveTo(5,0);g.lineTo(-3,-2.2);g.lineTo(-3,2.2);g.closePath();g.fill();g.fillStyle='#ff9d31';g.fillRect(-5,-1,3,2);g.restore()}
+};
+
+const __baseResetAirV12=baseReset;
+baseReset=function(){let r=__baseResetAirV12.apply(this,arguments);airForceV12.nextWave=28;airForceV12.lastWanted=0;airForceV12.waves=0;airForceV12.announced4=false;airForceV12.announced5=false;updateWantedHudV12();return r};
+
+try{ensureWantedHudV12();updateWantedHudV12()}catch{}
+window.alienAirForce={get wanted(){return wantedV12()},get activeFighters(){return military.filter(e=>e&&e.airForceV12&&e.hp>0).length},get waves(){return airForceV12.waves},speedMultiplier:UFO_SPEED_MULT_V12};
+console.info('ALIEN THREAT v12: +15% UFO cruise speed; dedicated Air Force fighter waves at wanted levels 4-5 active.');
 })();
 </script>
 

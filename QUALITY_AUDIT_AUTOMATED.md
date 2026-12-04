@@ -4,37 +4,92 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 
 | Game | Platform | Native pause | Native restart | Native touch | Touch gap? | Audio | Storage | i18n signal | Bytes |
 |---|---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---:|
+| `Nebula_Duel.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 1280448 |
 | `advinhe_o_numero.html` | v2 | — | ✅ | — | ⚠️ | ✅ | ✅ | ✅ | 22428 |
-| `alien_threat.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 485488 |
-| `bow_and_arrow.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 55300 |
-| `campo_minado.html` | v1 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 69630 |
+| `alien_threat.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 551938 |
+| `alien_threat_3d.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 524508 |
+| `atomic_raid.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 363869 |
+| `bow_and_arrow.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 94923 |
+| `brain_matrix.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 111629 |
+| `campo_minado.html` | v1 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 73963 |
 | `click_speed.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 35680 |
-| `corrida_de_cavalos.html` | v1 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 48077 |
+| `corrida_de_cavalos.html` | none | — | ✅ | ✅ | — | ✅ | ✅ | ✅ | 47510 |
+| `domination_wars.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 67573 |
 | `dropworks.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 144991 |
-| `foguetinho.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 39582 |
-| `idle_trader.html` | v1 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 63644 |
+| `foguetinho.html` | v2 | — | — | ✅ | — | ✅ | ✅ | ✅ | 71237 |
+| `hover_heroes_25d.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 2668863 |
+| `hover_heroes_2d.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 2578531 |
+| `hover_heroes_3d.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 3156819 |
+| `idle_trader.html` | v1 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 82615 |
+| `iron_delta.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 167632 |
+| `iron_delta_25d.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 215342 |
 | `jogo_da_forca.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 61874 |
 | `jogo_da_velha.html` | v2 | — | ✅ | ✅ | — | ✅ | ✅ | ✅ | 22196 |
 | `kombo_blocks.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 118942 |
 | `memory_genius.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 55024 |
 | `pixel_bomberman.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 35170 |
+| `pixel_joust.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 39531 |
 | `pong.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 51921 |
-| `reef_runner.html` | v2 | — | — | ✅ | — | ✅ | ✅ | ✅ | 31004 |
-| `salve_os_gatinhos.html` | v2 | — | — | ✅ | — | ✅ | ✅ | ✅ | 40591 |
-| `snowball_avalanche.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 207925 |
+| `psycho_worms.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 6611051 |
+| `reef_runner.html` | v2 | — | ✅ | ✅ | — | ✅ | ✅ | ✅ | 53847 |
+| `rift_run.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | 158626 |
+| `salve_os_gatinhos.html` | v2 | — | — | ✅ | — | ✅ | ✅ | ✅ | 122409 |
+| `skate_or_die.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 271934 |
+| `snowball_avalanche.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 942080 |
 | `sudoku.html` | v2 | — | — | — | — | ✅ | ✅ | ✅ | 39066 |
+| `survive_ninja_mayhem.html` | none | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 1516338 |
 | `the_worm.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 34279 |
 | `torre_de_hanoi.html` | v2 | — | ✅ | ✅ | — | ✅ | ✅ | ✅ | 31009 |
-| `tron.html` | v2 | ✅ | ✅ | ✅ | — | ✅ | ✅ | ✅ | 46674 |
 
 ## Automated findings
 
-- Platform layer not v2: `alien_threat.html`, `campo_minado.html`, `corrida_de_cavalos.html`, `dropworks.html`, `idle_trader.html`, `kombo_blocks.html`, `pong.html`, `snowball_avalanche.html`
-- No native pause signal: `advinhe_o_numero.html`, `jogo_da_velha.html`, `reef_runner.html`, `salve_os_gatinhos.html`, `sudoku.html`, `torre_de_hanoi.html`
-- No native restart/new-game signal: `reef_runner.html`, `salve_os_gatinhos.html`, `sudoku.html`
+- Platform layer not v2: `alien_threat.html`, `alien_threat_3d.html`, `atomic_raid.html`, `brain_matrix.html`, `campo_minado.html`, `corrida_de_cavalos.html`, `dropworks.html`, `hover_heroes_25d.html`, `hover_heroes_2d.html`, `hover_heroes_3d.html`, `idle_trader.html`, `kombo_blocks.html`, `pixel_joust.html`, `pong.html`, `psycho_worms.html`, `rift_run.html`, `snowball_avalanche.html`, `survive_ninja_mayhem.html`
+- No native pause signal: `advinhe_o_numero.html`, `corrida_de_cavalos.html`, `foguetinho.html`, `jogo_da_velha.html`, `reef_runner.html`, `salve_os_gatinhos.html`, `sudoku.html`, `torre_de_hanoi.html`
+- No native restart/new-game signal: `foguetinho.html`, `salve_os_gatinhos.html`, `sudoku.html`
 - Canvas + keyboard but no native touch signal: `advinhe_o_numero.html`
 
 ## Per-game controls and balance candidates
+
+### `Nebula_Duel.html`
+**Control flow signals**
+- `L2714: function startAsteroidRain(gs) {`
+- `L3874: window.addEventListener('keydown', handleKeyDown);`
+- `L4133: window.addEventListener('keydown', handleKeyPress);`
+- `L4415: window.addEventListener('keydown', handleKeyDown);`
+- `L4538: window.addEventListener('keydown', handleKeyDown);`
+- `L4629: document.addEventListener('keydown', handleKeyDown);`
+- `L5460: function startLoop(mode) {`
+- `L5491: if (audioContext.state === 'suspended') {`
+- `L5635: const resumeMusic = () => { paused = false; if (audioContext?.state === 'suspended')`
+**Gameplay tuning signals**
+- `L623: console.warn('Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation'),`
+- `L780: function luminance(hex){ const c = hexToRgb(hex); const n = [c.r,c.g,c.b].map(v => { v/=255; return v <= 0.04045 ? v/12.92 : Math.pow((v+0.055)/1.055, 2.4);}); return n[0]*0.2126+n[1]*0.7152+n[2]*0.0722; }`
+- `L781: function textColorFor(bg){ return luminance(bg) > 0.46 ? '#0a1020' : '#f8fcff'; }`
+- `L863: const ring = (radius=s*.22, alpha=1) => { ctx.save(); ctx.globalAlpha=alpha; ctx.strokeStyle = accent; ctx.lineWidth = s*.035; ctx.beginPath(); ctx.arc(0,-s*.02,radius,0,Math.PI*2); ctx.stroke(); ctx.restore(); };`
+- `L919: const countryColors = pickUnique(rng, country.palette, Math.min(3, country.palette.length));`
+- `L924: const accent = luminance(mixed[2]) > 0.45 ? darken(mixed[2],0.18) : lighten(mixed[2],0.18);`
+- `L974: const plateW=Math.min(w*.58,170);const plateX=(w-plateW)/2;const plateY=h*.79;`
+- `L989: const speedDeltaPct = forced.isCustom ? 0 : Math.round(-10 + rng()*20);`
+- `L990: const speedBaseFactor = forced.isCustom ? 1 : +(1 + speedDeltaPct/100).toFixed(3);`
+- `L1009: speedVariance: forced.isCustom ? 0.03 : 0.02,`
+- `L1011: averageSpeedLabel: forced.isCustom ? 'Padrão ±3%' : '${speedDeltaPct>=0?'+':''}${speedDeltaPct}% base · oscilação ±2%'`
+- `L1025: teams.forEach((team,index)=>{ team.intelligenceRank = index + 1; team.levelSeed = index + 1; });`
+- `L1049: const active = picked.map((team,index) => ({...team, tournamentLevel:index+1, tournamentSlot:index+1}));`
+- `L1055: function getLevelTeam(activeTournament, roster, level){ return (Array.isArray(activeTournament) && activeTournament[level-1]) || (Array.isArray(roster) && roster[level-1]) || null; }`
+- `L1057: function formatSpeed(team){ if (!team) return '0%'; if (team.isCustom) return 'Padrão ±3%'; return '${team.speedDeltaPct >= 0 ? '+' : ''}${team.speedDeltaPct}% · oscilação ±2%'; }`
+- `L1060: 'P01 — Criar módulo TeamSystem com gerador procedural de 100 equipes, nacionalidades, nomes, estilos, velocidades e inteligência, mais desenho de brasões e mini-bandeiras em canvas.',`
+- `L1129: const timer = window.setTimeout(() => setReady(true), 850);`
+- `L1153: react_1.default.createElement("div", { className: "sr-duel-ship enemy" },`
+- `L1171: const { screen, setScreen, lastGameStats, settings, t, currentLevel, completeLevel, startLevel, rerollTournament } = (0, GameContext_1.useGameState)();`
+- `L1195: const onLevelComplete = (0, react_1.useCallback)(() => {`
+- `L1207: const onRetryLevel = (0, react_1.useCallback)(() => { startLevel(currentLevel); }, [startLevel, currentLevel]);`
+- `L1217: return react_1.default.createElement(Game_1.default, { onGameOver: onGameOver, onLevelComplete: onLevelComplete, onReturnToMenu: onReturnToMenu });`
+- `L1219: return react_1.default.createElement(GameOverScreen_1.default, { stats: lastGameStats, onRestart: onReturnToMenu, onRetry: onRetryLevel });`
+- `L1231: react_1.default.createElement("div", { className: 'relative w-full max-w-[1200px] aspect-[4/3] glassmorphism rounded-2xl shadow-2xl shadow-[var(--primary-glow)]/10 flex items-center justify-center ${immersiveUiClass}' },`
+- `L1259: const { highestLevelUnlocked, startLevel, t, activeTournament } = (0, GameContext_1.useGameState)();`
+- `L1260: const currentLevelRef = (0, react_1.useRef)(null);`
+- `L1267: const level = index + 1;`
+- `L1271: const levelData = window.SR_LEVELS[level - 1];`
 
 ### `advinhe_o_numero.html`
 **Control flow signals**
@@ -51,128 +106,259 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 
 ### `alien_threat.html`
 **Control flow signals**
-- `L274: function resumeAudio(){let ctx=ensureAudio();if(!ctx)return Promise.resolve(null);if(ctx.state==='running')return Promise.resolve(ctx);if(audioResumePromise)return audioResumePromise;audioResumePromise=ctx.resume().catch(()=>null).then(()=>{audioResumePromise=null;return ctx.state==='running'?ctx:null});return audioResumePromise}`
-- `L276: function startCue(){if(!cfg.sound)return;duckMusic(.48,.7);alienPulseSfx(.8);tone(63,.42,'sine',.055,'sfx');tone(91,.28,'sawtooth',.022,'sfx',.12)}`
-- `L300: function beginRunAudio(withCue=true){if(!cfg.sound)return;let token=++runAudioToken,ctx=ensureAudio();if(!ctx)return;resumeAudio().then(ok=>{if(!ok||token!==runAudioToken||state!=='play'||!cfg.sound)return;if(withCue)startCue();setTimeout(()=>{if(token===runAudioToken&&state==='play'&&cfg.sound)music()},withCue?430:0)})}`
-- `L301: function unlockAudioFromGesture(){if(!cfg.sound)return;resumeAudio().then(ok=>{if(ok&&state==='play'&&!seqTimer)music(musicKind||'normal')})}`
-- `L314: function music(kind='normal'){if(seqTimer){clearTimeout(seqTimer);seqTimer=null}let token=++musicToken;if(kind==='off'||!cfg.sound)return;musicKind=kind;musicStep=0;let ctx=ensureAudio();if(!ctx)return;if(ctx.state==='running')scheduleMusic(token);else resumeAudio().then(ok=>{if(ok&&token===musicToken&&cfg.sound&&state==='play')scheduleMusic(token)})}`
-- `L318: let input={x:0,y:-1,keys:{},jump:false,trick:false,gpj:false,gpp:false},state='menu',world=[],biomass=[],fx=[],trail=[],marks=[],absorptionFx=[],santa=null,ufo=null,beast=null,deathCrash=null,nextSanta=210,nextUfo=95,mode='survival',time=0,dist=0,score=0,style=0,gates=0,miss=0,cam=0,shake=0,buried=0,life=100,timeLimit=60,terrainNotice=0;`
-- `L395: addEventListener('keydown',e=>{input.keys[e.code]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault();if(e.code==='Escape')pause();if(e.code==='F2'&&state==='play')reset(mode);if(e.code==='KeyH')$('#hud').classList.toggle('hidden')});addEventListener('keyup',e=>input.keys[e.code]=false);`
-- `L396: cv.addEventListener('mousemove',e=>{if(state!=='play')return;let r=cv.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*W,sy=(e.clientY-r.top)/r.height*H,m=screenToWorld(sx,sy);input.x=clamp((m.x-p.x)/92,-1,1);input.y=clamp((m.y-p.y)/115,-1,1);pointerSteerUntil=performance.now()+320});cv.oncontextmenu=e=>e.preventDefault();`
-- `L513: if(state==='crash'&&deathCrash?.shattered)return;`
-- `L646: function startIncidentIntro(modeName){installCommercialOverlay();commercialV3.seen.clear();commercialV3.intro={t:0,mode:modeName};commercialV3.skipArmed=true;state='intro';let d=document.getElementById('incidentCinema');d.classList.add('intro');document.getElementById('skipCinema').style.display='block';music('off');}`
-- `L649: function reset(m='survival'){startIncidentIntro(m)}`
-- `L659: function drawCommercialV3(){if(state==='intro'){drawIncidentIntro();return}if(state!=='play'&&state!=='pause')return;let s=worldToScreen(p.x,p.y),r=Math.max(18,p.r*camera.finalZoom),pulse=1+Math.sin(time*5.2)*.06;g.save();g.globalCompositeOperation='screen';`
+- `L277: function resumeAudio(){let ctx=ensureAudio();if(!ctx)return Promise.resolve(null);if(ctx.state==='running')return Promise.resolve(ctx);if(audioResumePromise)return audioResumePromise;audioResumePromise=ctx.resume().catch(()=>null).then(()=>{audioResumePromise=null;return ctx.state==='running'?ctx:null});return audioResumePromise}`
+- `L279: function startCue(){if(!cfg.sound)return;duckMusic(.48,.7);alienPulseSfx(.8);tone(63,.42,'sine',.055,'sfx');tone(91,.28,'sawtooth',.022,'sfx',.12)}`
+- `L303: function beginRunAudio(withCue=true){if(!cfg.sound)return;let token=++runAudioToken,ctx=ensureAudio();if(!ctx)return;resumeAudio().then(ok=>{if(!ok||token!==runAudioToken||state!=='play'||!cfg.sound)return;if(withCue)startCue();setTimeout(()=>{if(token===runAudioToken&&state==='play'&&cfg.sound)music()},withCue?430:0)})}`
+- `L304: function unlockAudioFromGesture(){if(!cfg.sound)return;resumeAudio().then(ok=>{if(ok&&state==='play'&&!seqTimer)music(musicKind||'normal')})}`
+- `L317: function music(kind='normal'){if(seqTimer){clearTimeout(seqTimer);seqTimer=null}let token=++musicToken;if(kind==='off'||!cfg.sound)return;musicKind=kind;musicStep=0;let ctx=ensureAudio();if(!ctx)return;if(ctx.state==='running')scheduleMusic(token);else resumeAudio().then(ok=>{if(ok&&token===musicToken&&cfg.sound&&state==='play')scheduleMusic(token)})}`
+- `L321: let input={x:0,y:-1,keys:{},jump:false,trick:false,gpj:false,gpp:false},state='menu',world=[],biomass=[],fx=[],trail=[],marks=[],absorptionFx=[],santa=null,ufo=null,beast=null,deathCrash=null,nextSanta=210,nextUfo=95,mode='survival',time=0,dist=0,score=0,style=0,gates=0,miss=0,cam=0,shake=0,buried=0,life=100,timeLimit=60,terrainNotice=0;`
+- `L398: addEventListener('keydown',e=>{input.keys[e.code]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault();if(e.code==='Escape')pause();if(e.code==='F2'&&state==='play')reset(mode);if(e.code==='KeyH')$('#hud').classList.toggle('hidden')});addEventListener('keyup',e=>input.keys[e.code]=false);`
+- `L399: cv.addEventListener('mousemove',e=>{if(state!=='play')return;let r=cv.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*W,sy=(e.clientY-r.top)/r.height*H,m=screenToWorld(sx,sy);input.x=clamp((m.x-p.x)/92,-1,1);input.y=clamp((m.y-p.y)/115,-1,1);pointerSteerUntil=performance.now()+320});`
+- `L520: if(state==='crash'&&deathCrash?.shattered)return;`
+- `L653: function startIncidentIntro(modeName){installCommercialOverlay();commercialV3.seen.clear();commercialV3.intro=null;commercialV3.skipArmed=false;baseReset(modeName)}`
+- `L656: function reset(m='survival'){commercialV3.intro=null;commercialV3.skipArmed=false;baseReset(m)}`
+- `L666: function drawCommercialV3(){if(state==='intro'){drawIncidentIntro();return}if(state!=='play'&&state!=='pause')return;let s=worldToScreen(p.x,p.y),r=Math.max(18,p.r*camera.finalZoom),pulse=1+Math.sin(time*5.2)*.06;g.save();g.globalCompositeOperation='screen';`
 **Gameplay tuning signals**
-- `L119: const IS_MOBILE=matchMedia('(pointer: coarse)').matches,MIN_ZOOM=IS_MOBILE?.32:.34,MAX_ZOOM=1,MAX_RADIUS=600,DEBUG_CAMERA=false,MAX_SPAWN_PER_UPDATE=IS_MOBILE?4:7,MAX_ENTITIES=IS_MOBILE?125:170,MAX_PARTICLES=IS_MOBILE?280:450,MAX_MARKS=IS_MOBILE?220:350,MAX_TRAIL=500;`
-- `L120: const camera={x:W/2,y:H/2,zoom:1,targetZoom:1,impactZoom:1,growthZoom:1,lookAheadX:0,lookAheadY:0,offsetY:0,finalZoom:1,bounds:null};`
-- `L121: const ISLAND_RADIUS=7600,COAST_WIDTH=520,CHUNK_WIDTH=720,CHUNK_HEIGHT=620,MAX_CHUNKS_GENERATED_PER_UPDATE=IS_MOBILE?1:2,REBASE_DISTANCE=50000,WORLD_SEED=0x5a17c9d3;`
-- `L124: const CONTAM_CELL=24,MAX_CONTAM_PER_CHUNK=220;let contaminationStore=new Map(),contaminationStep=0;`
-- `L125: const deluxe={weather:'clear',weatherStrength:0,targetWeatherStrength:0,lastBiome:'alpine',combo:0,comboTimer:0,bestCombo:0,variety:new Set(),districtScore:0,eventBonus:0,wind:0,oneShotBiome:true};`
-- `L130: function updateCombo(type,value){deluxe.combo=Math.min(99,deluxe.combo+1);deluxe.comboTimer=2.8;deluxe.bestCombo=Math.max(deluxe.bestCombo,deluxe.combo);deluxe.variety.add(type);let varietyBonus=Math.min(2.5,1+deluxe.variety.size*.08),multi=1+Math.min(3,deluxe.combo*.035);return Math.round(value*varietyBonus*multi)}`
-- `L153: return{key:chunkKey(cx,cy),x:cx,y:cy,seed,biome,district:biome,urbanity:biome==='downtown'?1:biome==='commercial'?.82:biome==='industrial'?.7:biome==='residential'?.48:biome==='village'?.2:.05,difficulty:Math.min(1,Math.max(0,cy/80)),density:.9+random()*.35,corridor:0,roadWidth:avenueX||avenueY?88:54,avenueX,avenueY,events:[],entities:[],loaded:false};`
-- `L158: if(b==='frozen')return r<.24?'dog':r<.37?'bear':r<.43?'villager':r<.54?'rock':r<.65?'hydrant':r<.74?'skatePark':r<.82?'cityBlock':r<.90?'tourist':r<.97?'truck':'waterTower';`
-- `L159: if(b==='industrial')return r<.13?'warehouse':r<.24?'factory':r<.33?'garage':r<.42?'parking':r<.50?'train':r<.57?'maintenance':r<.64?'truck':r<.71?'fireTruck':r<.77?'car':r<.84?'waterTower':r<.90?'billboard':r<.96?'powerPlant':r<.985?'villager':'monsterTruck';`
-- `L165: const STRUCTURE_COMBO_WINDOW=2.2;let structureCombo={count:0,lastAt:-99,expires:0,mult:1,best:0,lastTier:0};`
-- `L176: function featureEntity(chunk,type,x,y,extra={}){let st=OBJECT_STATS[type]||[10,10];return pushChunkEntity(chunk,{type,x,y,w:st[0]*1.2,h:st[0],size:st[0],value:st[1],variant:0,phase:0,hit:false,gone:false,chunkKey:chunk.key,biome:chunk.biome,material:materialFor(type),hp:1,maxHp:1,...extra})}`
-- `L179: function makeRiverPoints(random,height=CHUNK_HEIGHT*1.18,turns=7){let pts=[],phase=random()*TAU,amp=35+random()*90,drift=(random()-.5)*60;for(let i=0;i<turns;i++){let t=i/(turns-1),yy=-height/2+t*height,xx=Math.sin(phase+t*(2.2+random()*2.2)*Math.PI)*amp+(t-.5)*drift;pts.push([xx,yy])}return pts}`
-- `L200: if(random()<.045)featureEntity(chunk,'lake',cx,cy,{w:100+random()*170,h:60+random()*100,size:0,terrainHazard:true,decorative:true,waterPower:.5});`
-- `L201: if(random()<.035)featureEntity(chunk,'river',cx,cy,{w:18+random()*20,h:CHUNK_HEIGHT*1.2,size:0,terrainHazard:true,decorative:true,points:makeRiverPoints(random),waterPower:.45});chunk.loaded=true;return`
-- `L203: let pool=cityBuildingPool(d),roadX=chunk.avenueX?88:54,roadY=chunk.avenueY?78:48,sidewalk=14,marginX=roadX*.5+sidewalk+12,marginY=roadY*.5+sidewalk+12,blocks=[[-1,-1],[1,-1],[-1,1],[1,1]],blockW=CHUNK_WIDTH*.5-marginX-18,blockH=CHUNK_HEIGHT*.5-marginY-18;`
-- `L220: function canOverrun(e){if(!e||e.terrainHazard||e.decorative)return false;let ballSpan=Math.max(p.r,p.targetR*.96)*2,objectSpan=Math.max(4,e.size||Math.max(e.w||0,e.h||0)*.5),need=overrunRequirement(e);return ballSpan>=objectSpan*need}`
-- `L221: function overrunImpact(e){let beforeSpeed=p.speed,beforeMass=p.mass;bury(e);p.speed=Math.max(beforeSpeed,p.speed,p.speedPeak||0);p.speedPeak=Math.max(p.speedPeak||0,p.speed);p.vx*=.985;camera.impactZoom=Math.max(camera.impactZoom,.985);shake=Math.min(shake,Math.max(1.2,(e.size||8)*.035));return p.mass>beforeMass}`
-- `L224: function clamp(v,a,b){return Math.max(a,Math.min(b,v))}function lerp(a,b,t){return a+(b-a)*clamp(t,0,1)}`
-- `L225: function radiusFromMass(mass){let raw=Math.sqrt(Math.max(0,mass));if(raw<=80)return raw;if(raw<=160)return 80+(raw-80)*.7;return Math.min(MAX_RADIUS,136+(raw-160)*.45)}`
-- `L226: function calculateTargetZoom(r){let z;if(r<=40)z=1;else if(r<=75)z=lerp(1,.9,(r-40)/35);else if(r<=130)z=lerp(.9,.79,(r-75)/55);else if(r<=180)z=lerp(.79,.70,(r-130)/50);else if(r<=300)z=lerp(.70,.58,(r-180)/120);else if(r<=450)z=lerp(.58,.46,(r-300)/150);else z=lerp(.46,IS_MOBILE?.35:.37,(r-450)/150);return clamp(z,MIN_ZOOM,MAX_ZOOM)}`
-- `L230: function getTargetEntityCount(){let factor=1/(camera.zoom*camera.zoom),raw=46*DIFF[cfg.dif].density*Math.min(2.8,factor);return clamp(Math.round(raw),40,MAX_ENTITIES)}`
-- `L261: const PREVIEW=new URLSearchParams(location.search).get('preview')==='1',GAME_ID='alien_threat',SHARED_STATS='ppg_minigames_stats_v1';let statActive=false,statLast=performance.now();`
-- `L265: function flushShared(){if(PREVIEW||!statActive)return;let now=performance.now(),delta=Math.min(10,Math.max(0,(now-statLast)/1000));statLast=now;if(delta<.05)return;let all=sharedRead(),s=all[GAME_ID]||{};s.totalSeconds=(s.totalSeconds||0)+delta;all[GAME_ID]=s;sharedWrite(all)}`
-- `L270: let ac,seqTimer=null,musicToken=0,musicStep=0,musicKind='normal',noiseBuffer=null,windBuffer=null,crowdAudioTimer=0,windAudioTimer=0,bgmBus=null,bgmTone=null,sfxBus=null,masterBus=null,masterComp=null,audioResumePromise=null,runAudioToken=0,musicRecoveryCooldown=0,lastMusicBeat=0,crawlAudioTimer=0,growthAudioRadius=9;const MUSIC_GAIN=1.9;`
-- `L273: function duckMusic(amount=.58,duration=.34){let ctx=ensureAudio();if(!ctx||!bgmBus)return;let now=ctx.currentTime,target=Math.max(.24,Math.min(1.06,amount));bgmBus.gain.cancelScheduledValues(now);bgmBus.gain.setTargetAtTime(target,now,.025);bgmBus.gain.setTargetAtTime(1.06,now+Math.max(.08,duration),.08)}`
-- `L281: function crawlSfx(){if(!cfg.sound||state!=='play')return;let size=clamp(p.r/300,0,1),speed=clamp(p.speed/260,0,1),base=48-size*15;filteredNoise(.12+.08*size,'lowpass',135+speed*95,.009+.014*size);tone(base,.09+.07*size,'sine',.01+.012*size,'sfx');if(size>.45)tone(base*.66,.16,'triangle',.006+.008*size,'sfx',.025)}`
-- `L311: function windGust(intensity=.5){alienPulseSfx(.3+intensity*.5)}`
-- `L312: function updateEnvironmentalAudio(dt){if(!cfg.sound||state!=='play')return;crawlAudioTimer-=dt;crowdAudioTimer-=dt;if(crawlAudioTimer<=0){crawlSfx();crawlAudioTimer=clamp(.48-p.speed*.0007-p.r*.00035,.17,.48)}if(crowdAudioTimer<=0){let danger=musicTension();if(Math.random()<.18+danger*.2)alienPulseSfx(.25+danger*.55);crowdAudioTimer=rnd(2.4,4.8)}}`
+- `L122: const IS_MOBILE=matchMedia('(pointer: coarse)').matches,MIN_ZOOM=IS_MOBILE?.32:.34,MAX_ZOOM=1,MAX_RADIUS=600,DEBUG_CAMERA=false,MAX_SPAWN_PER_UPDATE=IS_MOBILE?4:7,MAX_ENTITIES=IS_MOBILE?125:170,MAX_PARTICLES=IS_MOBILE?280:450,MAX_MARKS=IS_MOBILE?220:350,MAX_TRAIL=500;`
+- `L123: const camera={x:W/2,y:H/2,zoom:1,targetZoom:1,impactZoom:1,growthZoom:1,lookAheadX:0,lookAheadY:0,offsetY:0,finalZoom:1,bounds:null};`
+- `L124: const ISLAND_RADIUS=7600,COAST_WIDTH=520,CHUNK_WIDTH=720,CHUNK_HEIGHT=620,MAX_CHUNKS_GENERATED_PER_UPDATE=IS_MOBILE?1:2,REBASE_DISTANCE=50000,WORLD_SEED=0x5a17c9d3;`
+- `L127: const CONTAM_CELL=24,MAX_CONTAM_PER_CHUNK=220;let contaminationStore=new Map(),contaminationStep=0;`
+- `L128: const deluxe={weather:'clear',weatherStrength:0,targetWeatherStrength:0,lastBiome:'alpine',combo:0,comboTimer:0,bestCombo:0,variety:new Set(),districtScore:0,eventBonus:0,wind:0,oneShotBiome:true};`
+- `L133: function updateCombo(type,value){deluxe.combo=Math.min(99,deluxe.combo+1);deluxe.comboTimer=2.8;deluxe.bestCombo=Math.max(deluxe.bestCombo,deluxe.combo);deluxe.variety.add(type);let varietyBonus=Math.min(2.5,1+deluxe.variety.size*.08),multi=1+Math.min(3,deluxe.combo*.035);return Math.round(value*varietyBonus*multi)}`
+- `L156: return{key:chunkKey(cx,cy),x:cx,y:cy,seed,biome,district:biome,urbanity:biome==='downtown'?1:biome==='commercial'?.82:biome==='industrial'?.7:biome==='residential'?.48:biome==='village'?.2:.05,difficulty:Math.min(1,Math.max(0,cy/80)),density:.9+random()*.35,corridor:0,roadWidth:avenueX||avenueY?88:54,avenueX,avenueY,events:[],entities:[],loaded:false};`
+- `L161: if(b==='frozen')return r<.24?'dog':r<.37?'bear':r<.43?'villager':r<.54?'rock':r<.65?'hydrant':r<.74?'skatePark':r<.82?'cityBlock':r<.90?'tourist':r<.97?'truck':'waterTower';`
+- `L162: if(b==='industrial')return r<.13?'warehouse':r<.24?'factory':r<.33?'garage':r<.42?'parking':r<.50?'train':r<.57?'maintenance':r<.64?'truck':r<.71?'fireTruck':r<.77?'car':r<.84?'waterTower':r<.90?'billboard':r<.96?'powerPlant':r<.985?'villager':'monsterTruck';`
+- `L168: const STRUCTURE_COMBO_WINDOW=2.2;let structureCombo={count:0,lastAt:-99,expires:0,mult:1,best:0,lastTier:0};`
+- `L179: function featureEntity(chunk,type,x,y,extra={}){let st=OBJECT_STATS[type]||[10,10];return pushChunkEntity(chunk,{type,x,y,w:st[0]*1.2,h:st[0],size:st[0],value:st[1],variant:0,phase:0,hit:false,gone:false,chunkKey:chunk.key,biome:chunk.biome,material:materialFor(type),hp:1,maxHp:1,...extra})}`
+- `L182: function makeRiverPoints(random,height=CHUNK_HEIGHT*1.18,turns=7){let pts=[],phase=random()*TAU,amp=35+random()*90,drift=(random()-.5)*60;for(let i=0;i<turns;i++){let t=i/(turns-1),yy=-height/2+t*height,xx=Math.sin(phase+t*(2.2+random()*2.2)*Math.PI)*amp+(t-.5)*drift;pts.push([xx,yy])}return pts}`
+- `L203: if(random()<.045)featureEntity(chunk,'lake',cx,cy,{w:100+random()*170,h:60+random()*100,size:0,terrainHazard:true,decorative:true,waterPower:.5});`
+- `L204: if(random()<.035)featureEntity(chunk,'river',cx,cy,{w:18+random()*20,h:CHUNK_HEIGHT*1.2,size:0,terrainHazard:true,decorative:true,points:makeRiverPoints(random),waterPower:.45});chunk.loaded=true;return`
+- `L206: let pool=cityBuildingPool(d),roadX=chunk.avenueX?88:54,roadY=chunk.avenueY?78:48,sidewalk=14,marginX=roadX*.5+sidewalk+12,marginY=roadY*.5+sidewalk+12,blocks=[[-1,-1],[1,-1],[-1,1],[1,1]],blockW=CHUNK_WIDTH*.5-marginX-18,blockH=CHUNK_HEIGHT*.5-marginY-18;`
+- `L223: function canOverrun(e){if(!e||e.terrainHazard||e.decorative)return false;let ballSpan=Math.max(p.r,p.targetR*.96)*2,objectSpan=Math.max(4,e.size||Math.max(e.w||0,e.h||0)*.5),need=overrunRequirement(e);return ballSpan>=objectSpan*need}`
+- `L224: function overrunImpact(e){let beforeSpeed=p.speed,beforeMass=p.mass;bury(e);p.speed=Math.max(beforeSpeed,p.speed,p.speedPeak||0);p.speedPeak=Math.max(p.speedPeak||0,p.speed);p.vx*=.985;camera.impactZoom=Math.max(camera.impactZoom,.985);shake=Math.min(shake,Math.max(1.2,(e.size||8)*.035));return p.mass>beforeMass}`
+- `L227: function clamp(v,a,b){return Math.max(a,Math.min(b,v))}function lerp(a,b,t){return a+(b-a)*clamp(t,0,1)}`
+- `L228: function radiusFromMass(mass){let raw=Math.sqrt(Math.max(0,mass));if(raw<=80)return raw;if(raw<=160)return 80+(raw-80)*.7;return Math.min(MAX_RADIUS,136+(raw-160)*.45)}`
+- `L229: function calculateTargetZoom(r){let z;if(r<=40)z=1;else if(r<=75)z=lerp(1,.9,(r-40)/35);else if(r<=130)z=lerp(.9,.79,(r-75)/55);else if(r<=180)z=lerp(.79,.70,(r-130)/50);else if(r<=300)z=lerp(.70,.58,(r-180)/120);else if(r<=450)z=lerp(.58,.46,(r-300)/150);else z=lerp(.46,IS_MOBILE?.35:.37,(r-450)/150);return clamp(z*.5,MIN_ZOOM*.88,MAX_ZOOM*.5)}`
+- `L233: function getTargetEntityCount(){let factor=1/(camera.zoom*camera.zoom),raw=46*DIFF[cfg.dif].density*Math.min(2.8,factor);return clamp(Math.round(raw),40,MAX_ENTITIES)}`
+- `L264: const PREVIEW=new URLSearchParams(location.search).get('preview')==='1',GAME_ID='alien_threat',SHARED_STATS='ppg_minigames_stats_v1';let statActive=false,statLast=performance.now();`
+- `L268: function flushShared(){if(PREVIEW||!statActive)return;let now=performance.now(),delta=Math.min(10,Math.max(0,(now-statLast)/1000));statLast=now;if(delta<.05)return;let all=sharedRead(),s=all[GAME_ID]||{};s.totalSeconds=(s.totalSeconds||0)+delta;all[GAME_ID]=s;sharedWrite(all)}`
+- `L273: let ac,seqTimer=null,musicToken=0,musicStep=0,musicKind='normal',noiseBuffer=null,windBuffer=null,crowdAudioTimer=0,windAudioTimer=0,bgmBus=null,bgmTone=null,sfxBus=null,masterBus=null,masterComp=null,audioResumePromise=null,runAudioToken=0,musicRecoveryCooldown=0,lastMusicBeat=0,crawlAudioTimer=0,growthAudioRadius=9;const MUSIC_GAIN=1.9;`
+- `L276: function duckMusic(amount=.58,duration=.34){let ctx=ensureAudio();if(!ctx||!bgmBus)return;let now=ctx.currentTime,target=Math.max(.24,Math.min(1.06,amount));bgmBus.gain.cancelScheduledValues(now);bgmBus.gain.setTargetAtTime(target,now,.025);bgmBus.gain.setTargetAtTime(1.06,now+Math.max(.08,duration),.08)}`
+- `L284: function crawlSfx(){if(!cfg.sound||state!=='play')return;let size=clamp(p.r/300,0,1),speed=clamp(p.speed/260,0,1),base=48-size*15;filteredNoise(.12+.08*size,'lowpass',135+speed*95,.009+.014*size);tone(base,.09+.07*size,'sine',.01+.012*size,'sfx');if(size>.45)tone(base*.66,.16,'triangle',.006+.008*size,'sfx',.025)}`
+- `L314: function windGust(intensity=.5){alienPulseSfx(.3+intensity*.5)}`
+- `L315: function updateEnvironmentalAudio(dt){if(!cfg.sound||state!=='play')return;crawlAudioTimer-=dt;crowdAudioTimer-=dt;if(crawlAudioTimer<=0){crawlSfx();crawlAudioTimer=clamp(.48-p.speed*.0007-p.r*.00035,.17,.48)}if(crowdAudioTimer<=0){let danger=musicTension();if(Math.random()<.18+danger*.2)alienPulseSfx(.25+danger*.55);crowdAudioTimer=rnd(2.4,4.8)}}`
+
+### `alien_threat_3d.html`
+**Control flow signals**
+- `L277: function resumeAudio(){let ctx=ensureAudio();if(!ctx)return Promise.resolve(null);if(ctx.state==='running')return Promise.resolve(ctx);if(audioResumePromise)return audioResumePromise;audioResumePromise=ctx.resume().catch(()=>null).then(()=>{audioResumePromise=null;return ctx.state==='running'?ctx:null});return audioResumePromise}`
+- `L279: function startCue(){if(!cfg.sound)return;duckMusic(.48,.7);alienPulseSfx(.8);tone(63,.42,'sine',.055,'sfx');tone(91,.28,'sawtooth',.022,'sfx',.12)}`
+- `L303: function beginRunAudio(withCue=true){if(!cfg.sound)return;let token=++runAudioToken,ctx=ensureAudio();if(!ctx)return;resumeAudio().then(ok=>{if(!ok||token!==runAudioToken||state!=='play'||!cfg.sound)return;if(withCue)startCue();setTimeout(()=>{if(token===runAudioToken&&state==='play'&&cfg.sound)music()},withCue?430:0)})}`
+- `L304: function unlockAudioFromGesture(){if(!cfg.sound)return;resumeAudio().then(ok=>{if(ok&&state==='play'&&!seqTimer)music(musicKind||'normal')})}`
+- `L317: function music(kind='normal'){if(seqTimer){clearTimeout(seqTimer);seqTimer=null}let token=++musicToken;if(kind==='off'||!cfg.sound)return;musicKind=kind;musicStep=0;let ctx=ensureAudio();if(!ctx)return;if(ctx.state==='running')scheduleMusic(token);else resumeAudio().then(ok=>{if(ok&&token===musicToken&&cfg.sound&&state==='play')scheduleMusic(token)})}`
+- `L321: let input={x:0,y:-1,keys:{},jump:false,trick:false,gpj:false,gpp:false},state='menu',world=[],biomass=[],fx=[],trail=[],marks=[],absorptionFx=[],santa=null,ufo=null,beast=null,deathCrash=null,nextSanta=210,nextUfo=95,mode='survival',time=0,dist=0,score=0,style=0,gates=0,miss=0,cam=0,shake=0,buried=0,life=100,timeLimit=60,terrainNotice=0;`
+- `L398: addEventListener('keydown',e=>{input.keys[e.code]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault();if(e.code==='Escape')pause();if(e.code==='F2'&&state==='play')reset(mode);if(e.code==='KeyH')$('#hud').classList.toggle('hidden')});addEventListener('keyup',e=>input.keys[e.code]=false);`
+- `L399: cv.addEventListener('mousemove',e=>{if(state!=='play')return;let r=cv.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*W,sy=(e.clientY-r.top)/r.height*H,m=screenToWorld(sx,sy);input.x=clamp((m.x-p.x)/92,-1,1);input.y=clamp((m.y-p.y)/115,-1,1);pointerSteerUntil=performance.now()+320});`
+- `L520: if(state==='crash'&&deathCrash?.shattered)return;`
+- `L653: function startIncidentIntro(modeName){installCommercialOverlay();commercialV3.seen.clear();commercialV3.intro=null;commercialV3.skipArmed=false;baseReset(modeName)}`
+- `L656: function reset(m='survival'){commercialV3.intro=null;commercialV3.skipArmed=false;baseReset(m)}`
+- `L666: function drawCommercialV3(){if(state==='intro'){drawIncidentIntro();return}if(state!=='play'&&state!=='pause')return;let s=worldToScreen(p.x,p.y),r=Math.max(18,p.r*camera.finalZoom),pulse=1+Math.sin(time*5.2)*.06;g.save();g.globalCompositeOperation='screen';`
+**Gameplay tuning signals**
+- `L122: const IS_MOBILE=matchMedia('(pointer: coarse)').matches,MIN_ZOOM=IS_MOBILE?.32:.34,MAX_ZOOM=1,MAX_RADIUS=600,DEBUG_CAMERA=false,MAX_SPAWN_PER_UPDATE=IS_MOBILE?4:7,MAX_ENTITIES=IS_MOBILE?125:170,MAX_PARTICLES=IS_MOBILE?280:450,MAX_MARKS=IS_MOBILE?220:350,MAX_TRAIL=500;`
+- `L123: const camera={x:W/2,y:H/2,zoom:1,targetZoom:1,impactZoom:1,growthZoom:1,lookAheadX:0,lookAheadY:0,offsetY:0,finalZoom:1,bounds:null};`
+- `L124: const ISLAND_RADIUS=7600,COAST_WIDTH=520,CHUNK_WIDTH=720,CHUNK_HEIGHT=620,MAX_CHUNKS_GENERATED_PER_UPDATE=IS_MOBILE?1:2,REBASE_DISTANCE=50000,WORLD_SEED=0x5a17c9d3;`
+- `L127: const CONTAM_CELL=24,MAX_CONTAM_PER_CHUNK=220;let contaminationStore=new Map(),contaminationStep=0;`
+- `L128: const deluxe={weather:'clear',weatherStrength:0,targetWeatherStrength:0,lastBiome:'alpine',combo:0,comboTimer:0,bestCombo:0,variety:new Set(),districtScore:0,eventBonus:0,wind:0,oneShotBiome:true};`
+- `L133: function updateCombo(type,value){deluxe.combo=Math.min(99,deluxe.combo+1);deluxe.comboTimer=2.8;deluxe.bestCombo=Math.max(deluxe.bestCombo,deluxe.combo);deluxe.variety.add(type);let varietyBonus=Math.min(2.5,1+deluxe.variety.size*.08),multi=1+Math.min(3,deluxe.combo*.035);return Math.round(value*varietyBonus*multi)}`
+- `L156: return{key:chunkKey(cx,cy),x:cx,y:cy,seed,biome,district:biome,urbanity:biome==='downtown'?1:biome==='commercial'?.82:biome==='industrial'?.7:biome==='residential'?.48:biome==='village'?.2:.05,difficulty:Math.min(1,Math.max(0,cy/80)),density:.9+random()*.35,corridor:0,roadWidth:avenueX||avenueY?88:54,avenueX,avenueY,events:[],entities:[],loaded:false};`
+- `L161: if(b==='frozen')return r<.24?'dog':r<.37?'bear':r<.43?'villager':r<.54?'rock':r<.65?'hydrant':r<.74?'skatePark':r<.82?'cityBlock':r<.90?'tourist':r<.97?'truck':'waterTower';`
+- `L162: if(b==='industrial')return r<.13?'warehouse':r<.24?'factory':r<.33?'garage':r<.42?'parking':r<.50?'train':r<.57?'maintenance':r<.64?'truck':r<.71?'fireTruck':r<.77?'car':r<.84?'waterTower':r<.90?'billboard':r<.96?'powerPlant':r<.985?'villager':'monsterTruck';`
+- `L168: const STRUCTURE_COMBO_WINDOW=2.2;let structureCombo={count:0,lastAt:-99,expires:0,mult:1,best:0,lastTier:0};`
+- `L179: function featureEntity(chunk,type,x,y,extra={}){let st=OBJECT_STATS[type]||[10,10];return pushChunkEntity(chunk,{type,x,y,w:st[0]*1.2,h:st[0],size:st[0],value:st[1],variant:0,phase:0,hit:false,gone:false,chunkKey:chunk.key,biome:chunk.biome,material:materialFor(type),hp:1,maxHp:1,...extra})}`
+- `L182: function makeRiverPoints(random,height=CHUNK_HEIGHT*1.18,turns=7){let pts=[],phase=random()*TAU,amp=35+random()*90,drift=(random()-.5)*60;for(let i=0;i<turns;i++){let t=i/(turns-1),yy=-height/2+t*height,xx=Math.sin(phase+t*(2.2+random()*2.2)*Math.PI)*amp+(t-.5)*drift;pts.push([xx,yy])}return pts}`
+- `L203: if(random()<.045)featureEntity(chunk,'lake',cx,cy,{w:100+random()*170,h:60+random()*100,size:0,terrainHazard:true,decorative:true,waterPower:.5});`
+- `L204: if(random()<.035)featureEntity(chunk,'river',cx,cy,{w:18+random()*20,h:CHUNK_HEIGHT*1.2,size:0,terrainHazard:true,decorative:true,points:makeRiverPoints(random),waterPower:.45});chunk.loaded=true;return`
+- `L206: let pool=cityBuildingPool(d),roadX=chunk.avenueX?88:54,roadY=chunk.avenueY?78:48,sidewalk=14,marginX=roadX*.5+sidewalk+12,marginY=roadY*.5+sidewalk+12,blocks=[[-1,-1],[1,-1],[-1,1],[1,1]],blockW=CHUNK_WIDTH*.5-marginX-18,blockH=CHUNK_HEIGHT*.5-marginY-18;`
+- `L223: function canOverrun(e){if(!e||e.terrainHazard||e.decorative)return false;let ballSpan=Math.max(p.r,p.targetR*.96)*2,objectSpan=Math.max(4,e.size||Math.max(e.w||0,e.h||0)*.5),need=overrunRequirement(e);return ballSpan>=objectSpan*need}`
+- `L224: function overrunImpact(e){let beforeSpeed=p.speed,beforeMass=p.mass;bury(e);p.speed=Math.max(beforeSpeed,p.speed,p.speedPeak||0);p.speedPeak=Math.max(p.speedPeak||0,p.speed);p.vx*=.985;camera.impactZoom=Math.max(camera.impactZoom,.985);shake=Math.min(shake,Math.max(1.2,(e.size||8)*.035));return p.mass>beforeMass}`
+- `L227: function clamp(v,a,b){return Math.max(a,Math.min(b,v))}function lerp(a,b,t){return a+(b-a)*clamp(t,0,1)}`
+- `L228: function radiusFromMass(mass){let raw=Math.sqrt(Math.max(0,mass));if(raw<=80)return raw;if(raw<=160)return 80+(raw-80)*.7;return Math.min(MAX_RADIUS,136+(raw-160)*.45)}`
+- `L229: function calculateTargetZoom(r){let z;if(r<=40)z=1;else if(r<=75)z=lerp(1,.9,(r-40)/35);else if(r<=130)z=lerp(.9,.79,(r-75)/55);else if(r<=180)z=lerp(.79,.70,(r-130)/50);else if(r<=300)z=lerp(.70,.58,(r-180)/120);else if(r<=450)z=lerp(.58,.46,(r-300)/150);else z=lerp(.46,IS_MOBILE?.35:.37,(r-450)/150);return clamp(z*.5,MIN_ZOOM*.88,MAX_ZOOM*.5)}`
+- `L233: function getTargetEntityCount(){let factor=1/(camera.zoom*camera.zoom),raw=46*DIFF[cfg.dif].density*Math.min(2.8,factor);return clamp(Math.round(raw),40,MAX_ENTITIES)}`
+- `L264: const PREVIEW=new URLSearchParams(location.search).get('preview')==='1',GAME_ID='alien_threat',SHARED_STATS='ppg_minigames_stats_v1';let statActive=false,statLast=performance.now();`
+- `L268: function flushShared(){if(PREVIEW||!statActive)return;let now=performance.now(),delta=Math.min(10,Math.max(0,(now-statLast)/1000));statLast=now;if(delta<.05)return;let all=sharedRead(),s=all[GAME_ID]||{};s.totalSeconds=(s.totalSeconds||0)+delta;all[GAME_ID]=s;sharedWrite(all)}`
+- `L273: let ac,seqTimer=null,musicToken=0,musicStep=0,musicKind='normal',noiseBuffer=null,windBuffer=null,crowdAudioTimer=0,windAudioTimer=0,bgmBus=null,bgmTone=null,sfxBus=null,masterBus=null,masterComp=null,audioResumePromise=null,runAudioToken=0,musicRecoveryCooldown=0,lastMusicBeat=0,crawlAudioTimer=0,growthAudioRadius=9;const MUSIC_GAIN=1.9;`
+- `L276: function duckMusic(amount=.58,duration=.34){let ctx=ensureAudio();if(!ctx||!bgmBus)return;let now=ctx.currentTime,target=Math.max(.24,Math.min(1.06,amount));bgmBus.gain.cancelScheduledValues(now);bgmBus.gain.setTargetAtTime(target,now,.025);bgmBus.gain.setTargetAtTime(1.06,now+Math.max(.08,duration),.08)}`
+- `L284: function crawlSfx(){if(!cfg.sound||state!=='play')return;let size=clamp(p.r/300,0,1),speed=clamp(p.speed/260,0,1),base=48-size*15;filteredNoise(.12+.08*size,'lowpass',135+speed*95,.009+.014*size);tone(base,.09+.07*size,'sine',.01+.012*size,'sfx');if(size>.45)tone(base*.66,.16,'triangle',.006+.008*size,'sfx',.025)}`
+- `L314: function windGust(intensity=.5){alienPulseSfx(.3+intensity*.5)}`
+- `L315: function updateEnvironmentalAudio(dt){if(!cfg.sound||state!=='play')return;crawlAudioTimer-=dt;crowdAudioTimer-=dt;if(crawlAudioTimer<=0){crawlSfx();crawlAudioTimer=clamp(.48-p.speed*.0007-p.r*.00035,.17,.48)}if(crowdAudioTimer<=0){let danger=musicTension();if(Math.random()<.18+danger*.2)alienPulseSfx(.25+danger*.55);crowdAudioTimer=rnd(2.4,4.8)}}`
+
+### `atomic_raid.html`
+**Control flow signals**
+- `L1346: window.addEventListener('keydown', e => {`
+- `L1721: async function initializeAudioContextAndBuffers() { if (isAudioContextStarted) return; audioContext = new (window.AudioContext || window.webkitAudioContext)(); if (audioContext.state === 'suspended') { await audioContext.resume(); } initializeAudioBuffers(); isAudioContextStarted = true; updateAudioButtonUIState(); }`
+- `L1790: function drawNewPlayerEvolution(ctx, level, x, y, w, h) {`
+- `L2589: function startGameTimer() {`
+- `L2628: function togglePause() {`
+- `L3389: submitScoreBtn.addEventListener('click', () => {`
+- `L3403: function resetAllProgress() {`
+- `L3514: window.addEventListener('keydown', (e) => {`
+- `L3601: startButton.addEventListener('click', async () => { loadingOverlay.classList.add('hidden'); await initializeAudioContextAndBuffers(); initGame(); });`
+- `L3602: newGameBtn.addEventListener('click', async () => {`
+- `L3606: confirmNewGameBtn.addEventListener('click', () => { newGameConfirmModal.classList.add('hidden'); showGameUI(); initGame(); });`
+- `L3607: cancelNewGameBtn.addEventListener('click', () => { newGameConfirmModal.classList.add('hidden'); if (gamePaused) togglePause(); showGameUI(); if (typeof draw === 'function') draw(); });`
+**Gameplay tuning signals**
+- `L1006: var isMobile = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.maxTouchPoints>0);`
+- `L1050: window.__i18n__ = { t, get lang(){return currentLang}, set lang(v){`
+- `L1057: I18N = (window.__AR_LOCALES__ && (window.__AR_LOCALES__[lang] || window.__AR_LOCALES__.en)) || {};`
+- `L1058: window.__AR_I18N_CURRENT__ = I18N;`
+- `L1120: window.__i18n__.lang = next;`
+- `L1182: function __T(s){ try { return (window.__i18n__ && window.__i18n__.t) ? window.__i18n__.t(s, s) : s; } catch(e){ return s; } }`
+- `L1305: playerSpeed: 0,`
+- `L1306: bulletSpeed: 0,`
+- `L1307: bulletDamage: 0,`
+- `L1329: deathsByEnemyBullet: 0,`
+- `L1332: megaBombsFound: 0,`
+- `L1333: megaBombsUsed: 0,`
+- `L1334: extraLivesFound: 0,`
+- `L1362: if (levelUpBuffer.length > 5) levelUpBuffer = levelUpBuffer.slice(-5);`
+- `L1397: const PLAYER_BULLET_SPEED_BASE = 6.4 * 1.15;`
+- `L1398: const ENEMY_BULLET_WIDTH = 3 * SIZE_MODIFIER, ENEMY_BULLET_HEIGHT = 6 * SIZE_MODIFIER;`
+- `L1399: const INITIAL_ENEMY_BULLET_SPEED = 5 * 1.15;`
+- `L1400: const ENEMY_WIDTH = 28 * SIZE_MODIFIER, ENEMY_HEIGHT = 28 * SIZE_MODIFIER;`
+- `L1406: const INITIAL_PLAYER_SPEED_BASE = 4 * 1.05;`
+- `L1410: const INITIAL_LIVES = 3;`
+- `L1411: const MAX_LIVES = 7;`
+- `L1412: const MAX_PLAYER_DAMAGE_BASE = 75;`
+- `L1414: const FUEL_STATION_SPAWN_INTERVAL = 550;`
+- `L1415: const AMMO_BOX_SPAWN_INTERVAL = 1000;`
+- `L1417: const LEVEL_UP_TIME_SECONDS = 60 * 0.95;`
+- `L1418: const INITIAL_RIVER_MIN_WIDTH_PERCENT = 0.60, INITIAL_RIVER_MAX_WIDTH_PERCENT = 0.70;`
+- `L1419: const INITIAL_SCROLL_SPEED = 0.77 * 1.2075;`
+- `L1420: const isTouchDevice = ('ontouchstart' in window || navigator.maxTouchPoints > 0);`
 
 ### `bow_and_arrow.html`
 **Control flow signals**
 - `L43: function restart(){if(paused)setPaused(false);if(typeof window.PPGGameRestart==='function'){window.PPGGameRestart();return}location.reload()}`
-- `L99: function audio(){if(!audioOn)return;if(!AC){const A=window.AudioContext||window.webkitAudioContext;if(A)AC=new A()}if(AC&&AC.state==='suspended')AC.resume()}`
-- `L108: function reset(){score=0;combo=0;lives=LIVES_MAX;phase=1;totalTime=0;phaseTime=35;spawnTimer=.5;arrows.length=0;targets.length=0;particles.length=0;rainDrops.length=0;charging=false;charge=0;tripleShotTime=0;screenShake=0;lightning=0;chooseWeather(1);hud();showBanner('FASE 1 • '+currentWeather.name)}`
-- `L109: function start(){if(running)return;audio();reset();running=true;$('menu').className='menu hidden';startMusic()}`
-- `L115: canvas.addEventListener('mousedown',down);addEventListener('mousemove',move);addEventListener('mouseup',up);canvas.addEventListener('touchstart',down,{passive:false});canvas.addEventListener('touchmove',move,{passive:false});canvas.addEventListener('touchend',up,{passive:false});`
+- `L141: function audio(){if(!audioOn)return;if(!AC){const A=window.AudioContext||window.webkitAudioContext;if(A)AC=new A()}if(AC&&AC.state==='suspended')AC.resume()}`
+- `L152: function start(mode=runMode){if(running)return;configureMode(mode);audio();reset();running=true;$('menu').className='menu hidden';document.dispatchEvent(new CustomEvent('ppg:run-start',{detail:{game:'arqueiro',mode:runMode,date:dailyDate}}));startMusic()}`
+- `L176: function restartGame(){running=false;charging=false;stopMusic();start()}`
 **Gameplay tuning signals**
 - `L14: const qs=new URLSearchParams(location.search);if(qs.get('preview')==='1'||qs.has('preview'))return;`
 - `L24: window.setTimeout=(fn,ms,...args)=>{if(typeof fn!=='function')return nativeSetTimeout(fn,ms,...args);const run=()=>{if(paused)return nativeSetTimeout(run,50);fn(...args)};return nativeSetTimeout(run,ms)};`
-- `L59: const PREVIEW=new URLSearchParams(location.search).get('preview')==='1';`
-- `L61: let W=800,H=600,DPR=1,last=performance.now(),running=false,charging=false,charge=0,score=0,combo=0,lives=12,phase=1,totalTime=0,phaseTime=35,spawnTimer=.55,bannerTime=0;`
-- `L62: const LIVES_MAX=12,aim={x:600,y:250},arrows=[],targets=[],particles=[],rainDrops=[];`
-- `L63: let audioOn=!PREVIEW,AC=null,musicTimer=null,musicStep=0,currentWeather=null,tripleShotTime=0,screenShake=0,lightning=0,frameErrors=0;`
-- `L64: const wind={value:0,target:0,change:0};`
-- `L67: balloon:{name:'Balão',points:10,r:31,hp:1,speed:25,material:'soft'},`
-- `L68: bird:{name:'Pássaro',points:25,r:21,hp:1,speed:54,material:'soft'},`
-- `L69: kite:{name:'Pipa',points:40,r:29,hp:1,speed:39,material:'soft'},`
-- `L70: drone:{name:'Drone',points:70,r:30,hp:3,speed:28,material:'dense'},`
-- `L71: ghost:{name:'Fantasma',points:85,r:27,hp:1,speed:37,material:'soft'},`
-- `L72: meteor:{name:'Meteoro',points:100,r:30,hp:2,speed:57,material:'dense'},`
-- `L73: saucer:{name:'Disco',points:120,r:30,hp:2,speed:50,material:'dense'},`
-- `L74: rocket:{name:'Foguete',points:145,r:24,hp:2,speed:66,material:'dense'},`
-- `L75: boss:{name:'Mini-chefe',points:200,r:40,hp:4,speed:33,material:'dense'},`
-- `L76: dragon:{name:'Dragão',points:350,r:44,hp:4,speed:44,material:'dense'},`
-- `L77: gift:{name:'Presente',points:0,r:33,hp:1,speed:18,material:'soft',power:true}`
-- `L81: {name:'Sol aberto',key:'sunny',clouds:3,rain:0,storm:false,windBase:12,windSwing:18,skyTop:'#3e96ef',skyMid:'#83d1ff',skyBot:'#ffe0a2'},`
-- `L82: {name:'Poucas nuvens',key:'fair',clouds:6,rain:0,storm:false,windBase:18,windSwing:24,skyTop:'#5088db',skyMid:'#9bd8f5',skyBot:'#f7d8a5'},`
-- `L83: {name:'Nublado',key:'cloudy',clouds:10,rain:0,storm:false,windBase:23,windSwing:30,skyTop:'#69798e',skyMid:'#b4c2cf',skyBot:'#d9c8ad'},`
-- `L84: {name:'Chuva',key:'rain',clouds:13,rain:60,storm:false,windBase:31,windSwing:38,skyTop:'#536272',skyMid:'#8095a9',skyBot:'#b9bea8'},`
-- `L85: {name:'Tempestade',key:'storm',clouds:16,rain:88,storm:true,windBase:39,windSwing:46,skyTop:'#2e3d57',skyMid:'#556273',skyBot:'#777665'}`
-- `L89: if(hudLeft&&!$('weatherLabel')){const a=document.createElement('span');a.className='weather-chip';a.innerHTML='Clima <b id="weatherLabel">—</b>';hudLeft.appendChild(a);const b=document.createElement('span');b.className='wind-chip';b.innerHTML='Vento <b id="windLabel">↔ 0</b>';hudLeft.appendChild(b)}`
-- `L91: const intro=$('menu').querySelector('p');if(intro)intro.innerHTML='Sobreviva a 10 fases com <b>'+LIVES_MAX+' vidas</b>. Mire, tensione e solte. Clima e vento alteram a física; presentes carregados por balões liberam poderes.';`
-- `L94: function showError(msg){frameErrors++;const box=$('errorBox');box.textContent='Falha recuperável: '+msg;box.style.display='block';clearTimeout(showError.t);showError.t=setTimeout(()=>box.style.display='none',3500)}`
-- `L96: function resize(){DPR=Math.min(devicePixelRatio||1,2);W=Math.max(320,innerWidth);H=Math.max(240,innerHeight);canvas.width=Math.round(W*DPR);canvas.height=Math.round(H*DPR);ctx.setTransform(DPR,0,0,DPR,0,0);if(currentWeather)seedClouds(false)}`
-- `L98: function archer(){return{x:Math.max(92,W*.11),y:H*.72}}`
+- `L61: const PREVIEW=new URLSearchParams(location.search).get('preview')==='1';`
+- `L63: const LIVES_MAX=12, COMBO_STEP=4, BEST_KEY='ppg_arqueiro_best_v3', DAILY_KEY='ppg_arqueiro_daily_v1';`
+- `L64: let W=800,H=600,DPR=1,last=performance.now(),running=false,charging=false,charge=0,score=0,combo=0,lives=LIVES_MAX,phase=1,totalTime=0,phaseTime=22,spawnTimer=.55,bannerTime=0;`
+- `L65: let runMode='normal',dailyDate='',gameRng=Math.random,weatherRng=Math.random,currentObjective=null,objectivesCompleted=0,objectiveBonusTotal=0,hitStreak=0,criticalStreak=0,bossDefeated=false,phaseStartLives=LIVES_MAX;`
+- `L66: const aim={x:600,y:250},arrows=[],targets=[],particles=[],rainDrops=[],floaters=[];`
+- `L67: let shots=0,hitShots=0,kills=0,bestCombo=0,perfectHits=0,volleySeq=0;`
+- `L69: let audioOn=!PREVIEW,AC=null,NOISE_BUFFER=null,musicTimer=null,musicStep=0,currentWeather=null,tripleShotTime=0,screenShake=0,lightning=0,frameErrors=0;`
+- `L70: const wind={value:0,target:0,change:0};`
+- `L73: balloon:{name:'Balão',points:10,r:31,hp:1,speed:25,material:'soft'},`
+- `L74: bird:{name:'Pássaro',points:25,r:21,hp:1,speed:54,material:'soft'},`
+- `L75: kite:{name:'Pipa',points:40,r:29,hp:1,speed:39,material:'soft'},`
+- `L76: drone:{name:'Drone',points:70,r:30,hp:3,speed:28,material:'dense'},`
+- `L77: ghost:{name:'Fantasma',points:85,r:27,hp:1,speed:37,material:'soft'},`
+- `L78: meteor:{name:'Meteoro',points:100,r:30,hp:2,speed:57,material:'dense'},`
+- `L79: saucer:{name:'Disco',points:120,r:30,hp:2,speed:50,material:'dense'},`
+- `L80: rocket:{name:'Foguete',points:145,r:24,hp:2,speed:66,material:'dense'},`
+- `L81: boss:{name:'Mini-chefe',points:200,r:40,hp:4,speed:33,material:'dense'},`
+- `L82: dragon:{name:'Dragão',points:350,r:64,hp:20,speed:44,material:'dense'},`
+- `L83: fireball:{name:'Bola de Fogo',points:35,r:18,hp:1,speed:92,material:'soft'},`
+- `L84: gift:{name:'Presente',points:0,r:33,hp:1,speed:18,material:'soft',power:true}`
+- `L87: {name:'Festival dos Balões',duration:22,types:['balloon','balloon','balloon','balloon','bird'],rate:1.05,weather:[0,0,1],objective:{type:'killsType',targetType:'balloon',target:7,label:'Estoure 7 balões',bonus:160}},`
+- `L88: {name:'Bando ao Entardecer',duration:23,types:['bird','bird','bird','balloon'],rate:.94,weather:[0,1,1],objective:{type:'volleyStreak',target:5,label:'Acerte 5 disparos seguidos',bonus:200}},`
+- `L89: {name:'Dança dos Ventos',duration:24,types:['kite','kite','bird','kite'],rate:.92,weather:[1,1,2],objective:{type:'criticalStreak',target:3,label:'Faça 3 críticos seguidos',bonus:240}},`
+- `L90: {name:'Patrulha Mecânica',duration:25,types:['drone','drone','balloon','drone'],rate:1.00,weather:[1,2,2],objective:{type:'killsType',targetType:'drone',target:2,label:'Derrube 2 drones antes que escapem',bonus:280}},`
+- `L91: {name:'Névoa dos Antigos',duration:25,types:['ghost','ghost','kite','ghost'],rate:.88,weather:[2,2,3],objective:{type:'killsType',targetType:'ghost',target:5,label:'Dissipe 5 fantasmas',bonus:300}},`
+- `L92: {name:'Chuva de Pedra',duration:25,types:['meteor','meteor','bird','meteor'],rate:.90,weather:[2,3,3],objective:{type:'survive',target:1,label:'Atravesse a chuva sem perder vida',bonus:360}},`
+
+### `brain_matrix.html`
+**Control flow signals**
+- `L1473: if (this.ctx.state === "suspended") {`
+- `L1805: function portalStartRun() {`
+- `L1838: function portalPauseTime() {`
+- `L1843: function portalResumeTime() {`
+- `L1866: document.getElementById("btn-confirm-yes").addEventListener("click", () => {`
+- `L1875: document.getElementById("btn-confirm-no").addEventListener("click", () => {`
+- `L1908: btnSel.addEventListener("click", () => {`
+- `L1922: btnDel.addEventListener("click", () => {`
+- `L1941: function addNewProfile(name) {`
+- `L2284: canvas.addEventListener("pointerdown", (e) => {`
+- `L2300: canvas.addEventListener("keydown", (e) => {`
+- `L2353: btn.addEventListener("click", () => switchScreen(btn.dataset.target));`
+**Gameplay tuning signals**
+- `L1202: help2: "2. Clear numbers first, then letters in alphabetical order (A-Z).",`
+- `L1224: help2: "2. Termine os números primeiro, depois as letras em ordem (A-Z).",`
+- `L1225: help3: "3. Erros descontam o dobro de pontos, desviram a última peça e embaralham a tela!",`
+- `L1313: help3: "3. Gli errori tolgono il doppio, annullano l'ultima mossa e rimescolano la matrice!",`
+- `L1454: this.currentIntervalMs = 0;`
+- `L1465: this.compressor.threshold.setValueAtTime(-18, this.ctx.currentTime);`
+- `L1679: let interval = mode === "menu" ? 340 : Math.max(130, 240 - Math.floor(this.tension * 110));`
+- `L1720: const oldInterval = Math.max(130, 240 - Math.floor(this.tension * 110));`
+- `L1721: this.tension = Math.min(1.0, Math.max(0.0, progress));`
+- `L1722: const newInterval = Math.max(130, 240 - Math.floor(this.tension * 110));`
+- `L1723: if (this.bgmMode === "game" && this.bgmEnabled && !this.isMuted && Math.abs(newInterval - oldInterval) >= 14) {`
+- `L1754: const PORTAL_STATS_KEY = "ppg_minigames_stats_v1";`
+- `L1756: const PREVIEW = new URLSearchParams(location.search).get("preview") === "1";`
+- `L1781: // V1 stored records only by level, mixing modes. Preserve them as Normal records.`
+- `L1824: st.longestStreak = Math.max(st.longestStreak || 0, streak);`
+- `L1833: st.totalSeconds = (st.totalSeconds || 0) + Math.max(0, (performance.now() - portalSegmentStart) / 1000);`
+- `L1847: setInterval(() => { if (portalSegmentStart) portalCommitActiveTime(); }, 30000);`
+- `L1902: btnGroup.style.gap = "6px";`
+- `L1956: 5. GAME ENGINE & MASTERMIND MATRIX LOGIC`
+- `L1959: { level: 1, size: 2, numCount: 4, letCount: 0, mult: 1.0 },`
+- `L1960: { level: 2, size: 3, numCount: 9, letCount: 0, mult: 1.1 },`
+- `L1961: { level: 3, size: 4, numCount: 16, letCount: 0, mult: 1.2 },`
+- `L1962: { level: 4, size: 5, numCount: 25, letCount: 0, mult: 1.3 },`
+- `L1963: { level: 5, size: 6, numCount: 36, letCount: 0, mult: 1.4 },`
+- `L1964: { level: 6, size: 7, numCount: 49, letCount: 0, mult: 1.5 },`
+- `L1965: { level: 7, size: 8, numCount: 64, letCount: 0, mult: 1.6 },`
+- `L1966: { level: 8, size: 9, numCount: 81, letCount: 0, mult: 1.7 },`
+- `L1967: { level: 9, size: 10, numCount: 100, letCount: 0, mult: 1.8 },`
 
 ### `campo_minado.html`
 **Control flow signals**
-- `L357: window.Tone={Synth,PolySynth,NoiseSynth,start:async()=>{const A=get();if(A.state==='suspended')await A.resume()},now:()=>get().currentTime,get context(){return get()}};`
-- `L398: function restart(){if(paused)setPaused(false);if(typeof window.PPGGameRestart==='function'){window.PPGGameRestart();return}location.reload()}`
-- `L489: if (audioCtx.state === 'suspended') await audioCtx.resume();`
-- `L523: function playGameOverSound() {`
-- `L1002: function startTimer() {`
-- `L1060: canvas.addEventListener('click', (event) => {`
-- `L1095: newGameBtn.addEventListener('click', initGame);`
-- `L1097: resetAllBtn.addEventListener('click', () => {`
-- `L1101: confirmResetBtn.addEventListener('click', async () => {`
-- `L1106: cancelResetBtn.addEventListener('click', () => {`
-- `L1110: darkModeBtn.addEventListener('click', () => {`
-- `L1115: backBtn.addEventListener('click', () => {`
+- `L438: function restart(){if(paused)setPaused(false);if(typeof window.PPGGameRestart==='function'){window.PPGGameRestart();return}location.reload()}`
+- `L528: if (audioCtx.state === 'suspended') await audioCtx.resume();`
+- `L588: function playGameOverSound() {`
+- `L890: function startEffectLoop() {`
+- `L1085: function startTimer() {`
+- `L1144: canvas.addEventListener('click', (event) => {`
+- `L1179: newGameBtn.addEventListener('click', initGame);`
+- `L1181: resetAllBtn.addEventListener('click', () => {`
+- `L1185: confirmResetBtn.addEventListener('click', async () => {`
+- `L1190: cancelResetBtn.addEventListener('click', () => {`
+- `L1212: darkModeBtn.addEventListener('click', () => {`
+- `L1217: backBtn.addEventListener('click', () => {`
 **Gameplay tuning signals**
-- `L369: const qs=new URLSearchParams(location.search);if(qs.get('preview')==='1'||qs.has('preview'))return;`
-- `L379: window.setTimeout=(fn,ms,...args)=>{if(typeof fn!=='function')return nativeSetTimeout(fn,ms,...args);const run=()=>{if(paused)return nativeSetTimeout(run,50);fn(...args)};return nativeSetTimeout(run,ms)};`
-- `L500: if (endFreq) osc.frequency.exponentialRampToValueAtTime(Math.max(25, endFreq), t + duration);`
-- `L501: gain.gain.setValueAtTime(Math.max(0.0001, volume), t);`
-- `L557: this.radius = Math.random() * 3 + 1;`
-- `L567: this.alpha -= 1 / this.life;`
-- `L575: ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);`
-- `L611: const availableWidth = Math.min(600, window.innerWidth - padding);`
-- `L614: const canvasMaxWidth = Math.min(availableWidth, 560);`
-- `L624: while (bombsToPlace > 0) {`
-- `L663: if (nr >= 0 && nr < GRID_SIZE && nc >= 0 && nc < GRID_SIZE && board[nr][nc].isBomb) {`
-- `L701: createExplosionParticles(col * cellSize + cellSize / 2, row * cellSize + cellSize / 2);`
-- `L716: if (board[row][col].adjacentBombs === 0) {`
-- `L834: } else if (cell.adjacentBombs > 0) {`
-- `L839: ctx.fillText(cell.adjacentBombs.toString(), x + cellSize / 2, y + cellSize / 2 + 2);`
-- `L887: ctx.lineWidth = Math.max(1.4, cellSize * 0.04);`
-- `L903: ctx.shadowBlur = Math.max(3, cellSize * 0.10);`
-- `L907: ctx.lineWidth = Math.max(1.2, cellSize * 0.03);`
-- `L945: ctx.shadowBlur = Math.max(8, cellSize * 0.18);`
-- `L951: ctx.lineWidth = Math.max(1.2, cellSize * 0.03);`
-- `L957: ctx.lineWidth = Math.max(2, cellSize * 0.06);`
-- `L962: ctx.lineWidth = Math.max(1, cellSize * 0.025);`
-- `L989: if (particles[i].life <= 0) {`
-- `L1026: adjacentBombs: 0,`
-- `L1046: timerEl.textContent = 'Tempo: 0s';`
-- `L1141: if (scores.length > 0) {`
-- `L1143: scores.slice(0, 5).forEach((score, index) => {`
-- `L1145: li.textContent = '${index + 1}. ${score.name}: ${score.time}s';`
+- `L409: const qs=new URLSearchParams(location.search);if(qs.get('preview')==='1'||qs.has('preview'))return;`
+- `L419: window.setTimeout=(fn,ms,...args)=>{if(typeof fn!=='function')return nativeSetTimeout(fn,ms,...args);const run=()=>{if(paused)return nativeSetTimeout(run,50);fn(...args)};return nativeSetTimeout(run,ms)};`
+- `L539: if (endFreq) osc.frequency.exponentialRampToValueAtTime(Math.max(25, endFreq), t + duration);`
+- `L540: gain.gain.setValueAtTime(Math.max(0.0001, volume), t);`
+- `L551: const length = Math.max(1, Math.floor(audioCtx.sampleRate * duration));`
+- `L570: const p = Math.max(0, Math.min(8, proximity));`
+- `L572: synthTone(base, 0.055, 'triangle', 0.06, 0, Math.max(120, base - 45));`
+- `L622: this.radius = Math.random() * 3 + 1;`
+- `L632: this.alpha -= 1 / this.life;`
+- `L640: ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);`
+- `L678: const viewportWidth = Math.max(280, document.documentElement.clientWidth || window.innerWidth);`
+- `L679: const viewportHeight = Math.max(360, window.innerHeight);`
+- `L680: const canvasMaxWidth = Math.min(560, viewportWidth - 24);`
+- `L681: const reservedHeight = viewportHeight < 760 ? 175 : 230;`
+- `L682: const canvasMaxHeight = Math.max(240, viewportHeight - reservedHeight);`
+- `L683: cellSize = Math.max(15, Math.floor(Math.min(canvasMaxWidth / GRID_SIZE, canvasMaxHeight / GRID_SIZE)));`
+- `L690: while (bombsToPlace > 0) {`
+- `L729: if (nr >= 0 && nr < GRID_SIZE && nc >= 0 && nc < GRID_SIZE && board[nr][nc].isBomb) {`
+- `L748: if (cell.adjacentBombs === 0) {`
+- `L777: createExplosionParticles(col * cellSize + cellSize / 2, row * cellSize + cellSize / 2);`
+- `L908: ? (cell.isBomb ? palette.contacts[0] : palette.contacts[cell.adjacentBombs])`
+- `L913: const density = cell.isBomb ? 0 : cell.adjacentBombs;`
+- `L915: ctx.fillRect(x + 2, y + 2, cellSize * 0.38, Math.max(2, cellSize * 0.15));`
+- `L916: ctx.fillRect(x + cellSize * 0.54, y + cellSize * 0.64, cellSize * 0.22, Math.max(2, cellSize * 0.10));`
+- `L923: vignette.addColorStop(1, 'rgba(22,18,10,${Math.min(.34, density * .035)})');`
+- `L970: ctx.lineWidth = Math.max(1.4, cellSize * 0.04);`
+- `L986: ctx.shadowBlur = Math.max(3, cellSize * 0.10);`
+- `L990: ctx.lineWidth = Math.max(1.2, cellSize * 0.03);`
 
 ### `click_speed.html`
 **Control flow signals**
@@ -189,40 +375,55 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 
 ### `corrida_de_cavalos.html`
 **Control flow signals**
-- `L139: function restart(){if(paused)setPaused(false);if(typeof window.PPGGameRestart==='function'){window.PPGGameRestart();return}location.reload()}`
-- `L209: function startGame() {`
-- `L483: if (audioContext.state === 'suspended') audioContext.resume();`
-- `L509: function playStartBugle() {`
-- `L524: function startHoofbeats() {`
+- `L180: addEventListener('pointerdown',unlockAudio,{once:true});addEventListener('keydown',unlockAudio,{once:true});`
+- `L195: function resetHud(){$('#posHud').textContent='—';$('#timeHud').textContent='0,00 s';$('#scoreHud').textContent='0';$('#reactionText')&&($('#reactionText').textContent='—');$('#reactionGrade')&&($('#reactionGrade').textContent='AGUARDANDO')}`
+- `L243: $('#jumpTouch').addEventListener('pointerdown',e=>{e.preventDefault();doJump();e.currentTarget.classList.add('active')});['pointerup','pointercancel','pointerleave'].forEach(ev=>$('#jumpTouch').addEventListener(ev,e=>e.currentTarget.classList.remove('active')));`
+- `L244: $('#sprintTouch').addEventListener('pointerdown',e=>{e.preventDefault();registerLaunchInput();if(phase==='race'&&playerLaunched)setSprintHeld(true)});['pointerup','pointercancel','pointerleave'].forEach(ev=>$('#sprintTouch').addEventListener(ev,e=>setSprintHeld(false)));`
+- `L251: function drawStartLine(x,y,h){ctx.fillStyle='rgba(255,255,255,.78)';ctx.fillRect(x,y,3,h);ctx.save();ctx.translate(x+10,y+h/2);ctx.rotate(-Math.PI/2);ctx.fillStyle='rgba(255,255,255,.8)';ctx.font='900 11px Segoe UI';ctx.textAlign='center';ctx.fillText('LARGADA',0,0);ctx.restore()}`
+- `L259: function openModal(html){$('#modalBody').innerHTML=html;$('#modal').classList.add('open')}function closeModal(){$('#modal').classList.remove('open')}$('#modalClose').onclick=closeModal;$('#modal').addEventListener('click',e=>{if(e.target===$('#modal'))closeModal()});`
 **Gameplay tuning signals**
-- `L110: const qs=new URLSearchParams(location.search);if(qs.get('preview')==='1'||qs.has('preview'))return;`
-- `L120: window.setTimeout=(fn,ms,...args)=>{if(typeof fn!=='function')return nativeSetTimeout(fn,ms,...args);const run=()=>{if(paused)return nativeSetTimeout(run,50);fn(...args)};return nativeSetTimeout(run,ms)};`
-- `L201: let bank = 1000, bet = 100, raceInProgress = false, animationId = null;`
-- `L204: function money(value) { return value.toLocaleString('pt-BR', {style:'currency', currency:'BRL', maximumFractionDigits:0}); }`
-- `L223: const speed = 60 + Math.random() * 35;`
-- `L224: const stamina = 60 + Math.random() * 35;`
-- `L226: const rating = speed * .46 + stamina * .34 + temperament * .20;`
-- `L227: return { id: crypto.randomUUID ? crypto.randomUUID() : Date.now() + '-' + i, name, color: horseColors[i], speed, stamina, temperament, rating, odds: 0, x: 62, lane: i, phase: Math.random() * Math.PI * 2, finished: false };`
-- `L235: h.odds = Math.max(1.35, Math.min(8.5, fair * .9));`
-- `L243: bet = Math.min(100, bank);`
-- `L245: document.getElementById('raceStatus').textContent = bank > 0 ? 'Selecione um cavalo e confirme sua aposta.' : 'Sua banca terminou. Recarregue a página para recomeçar.';`
-- `L247: updateBank(); showHorseButtons(); updateBetUI(); drawScene(0);`
-- `L248: document.getElementById('placeBetBtn').disabled = bank <= 0;`
-- `L255: btn.innerHTML = '<span class="horse-color" style="background:${horse.color}"></span><span class="horse-name">${index + 1}. ${horse.name}</span><span class="odds">${horse.odds.toFixed(2)}x</span>';`
-- `L268: bet = Number.isFinite(raw) ? Math.max(1, Math.floor(raw)) : 100;`
-- `L274: readBet(); bet = Math.max(1, Math.min(bank, bet + delta));`
-- `L288: if (bet <= 0 || bet > bank) return setMessage('Valor de aposta inválido.', 'error');`
-- `L304: const dt = Math.min(.032, (time - lastTime) / 1000 || .016); lastTime = time;`
-- `L309: const fatigue = progress > .7 ? (h.stamina / 100) : 1;`
-- `L312: h.x += (52 + h.speed * 1.08) * fatigue * variance * temperamentBurst * dt;`
-- `L313: h.phase += dt * (10 + h.speed / 10);`
-- `L364: const frame = Math.floor(h.phase / 1.6) % 4;`
-- `L456: const steps = Math.max(Math.abs(x2 - x1), Math.abs(y2 - y1));`
-- `L470: const r = Math.max(0, Math.min(255, (value >> 16) + amount));`
-- `L471: const g = Math.max(0, Math.min(255, ((value >> 8) & 255) + amount));`
-- `L472: const b = Math.max(0, Math.min(255, (value & 255) + amount));`
-- `L503: gain.gain.exponentialRampToValueAtTime(options.volume || 0.1, start + Math.min(.025, duration / 4));`
-- `L537: hoofbeatTimer = setInterval(scheduleGroup, 515);`
+- `L147: const STORAGE={prefs:'ppg_platform_prefs_v1',stats:'ppg_minigames_stats_v1',records:'ppg_records_corrida_habilidade_v2'};`
+- `L151: let horses=[],player=null,selectedIndex=0,obstacles=[];`
+- `L152: let phase='menu',raceStartPerf=0,raceElapsed=0,lastFrame=0,raf=0,countdownStarted=0,startGoAt=0,startSignalPerf=0;`
+- `L153: let sprintEnergy=100,sprintHeld=false,sprintLocked=false,falseStartPenalty=0,playerLaunched=false,startReaction=null,startBonus=0,startBoostTimer=0,falseStartQueued=false,launchLampStage=0;`
+- `L154: let jumpsPerfect=0,jumpsTotal=0,scoreLive=0;`
+- `L155: let finishers=[],feedbackTimer=0,screenShake=0,gameStartRegistered=false;`
+- `L156: let audioCtx=null,master=null,sfxBus=null,musicBus=null,compressor=null,bgmTimer=null,bgmStep=0;`
+- `L163: function fmtTime(v){return v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+' s'}`
+- `L183: function diffLabel(h){const avg=(h.speed+h.stam+h.control)/3;if(h.control<67)return'DIFÍCIL';if(avg>82)return'ELITE';if(h.stam>82)return'RESISTENTE';return'EQUILIBRADO'}`
+- `L195: function resetHud(){$('#posHud').textContent='—';$('#timeHud').textContent='0,00 s';$('#scoreHud').textContent='0';$('#reactionText')&&($('#reactionText').textContent='—');$('#reactionGrade')&&($('#reactionGrade').textContent='AGUARDANDO')}`
+- `L197: function loop(now){const dt=Math.min(.033,(now-lastFrame)/1000||.016);lastFrame=now;if(phase==='countdown')updateCountdown(now);else if(phase==='race')updateRace(dt,now);drawScene(now);if(phase==='countdown'||phase==='race')raf=requestAnimationFrame(loop)}`
+- `L209: function saveRecord(score,time,position){let r=readJSON(STORAGE.records,[]);r.push({score,time,position,horse:player.name,at:Date.now()});r.sort((a,b)=>b.score-a.score||a.time-b.time);writeJSON(STORAGE.records,r.slice(0,10))}`
+- `L216: if(!falseStartQueued){falseStartQueued=true;$('#startSignal').classList.add('false-start');setTimeout(()=>$('#startSignal').classList.remove('false-start'),550);setFeedback('LARGADA QUEIMADA!','hit');$('#startHeadline').textContent='QUEIMOU!';$('#startSubline').textContent='Você receberá atraso na saída.';sfx('miss');navigator.vibrate?.([35,25,35])}`
+- `L221: playerLaunched=true;startReaction=Math.max(0,(performance.now()-startSignalPerf)/1000);`
+- `L222: if(startReaction<=.18){startBonus=900;startBoostTimer=1.0;setFeedback('LARGADA PERFEITA!','perfect');$('#reactionGrade').textContent='PERFEITA';$('#reactionGrade').style.color='var(--gold)';sfx('perfect')}`
+- `L223: else if(startReaction<=.30){startBonus=600;startBoostTimer=.65;setFeedback('ÓTIMA LARGADA','perfect');$('#reactionGrade').textContent='ÓTIMA';$('#reactionGrade').style.color='var(--green)';sfx('good')}`
+- `L224: else if(startReaction<=.50){startBonus=300;startBoostTimer=.3;setFeedback('BOA LARGADA','');$('#reactionGrade').textContent='BOA';$('#reactionGrade').style.color='var(--cyan)';sfx('okay')}`
+- `L225: else{startBonus=0;setFeedback('LARGADA LENTA','hit');$('#reactionGrade').textContent='LENTA';$('#reactionGrade').style.color='var(--red)';sfx('miss')}`
+- `L226: $('#reactionText').textContent=Math.round(startReaction*1000)+' ms';updateStartSignal(99999);`
+- `L229: function doJump(){if(phase!=='race'||!playerLaunched||player.jumping)return;player.jumping=true;player.jumpT=0;$('#jumpCard').classList.add('active');setTimeout(()=>$('#jumpCard').classList.remove('active'),150);setFeedback('SALTO!','');sfx('jump')}`
+- `L230: function setFeedback(text,cls=''){const f=$('#feedback');f.textContent=text;f.className='feedback '+cls;feedbackTimer=.55}`
+- `L246: function drawScene(time){ctx.save();if(screenShake){ctx.translate((Math.random()-.5)*screenShake,(Math.random()-.5)*screenShake)}ctx.clearRect(-20,-20,canvas.width+40,canvas.height+40);drawTrack();drawObstacles();horses.forEach(h=>drawHorse(h.x,laneTop+h.lane*laneH+48-h.jumpY,h,time));drawProgress();drawStartOverlay(time);ctx.restore()}`
+- `L256: function pr(x,y,w,h,s){ctx.fillRect(x*s,y*s,w*s,h*s)}function leg(x1,y1,x2,y2,s){const st=Math.max(Math.abs(x2-x1),Math.abs(y2-y1));for(let i=0;i<=st;i++){const t=st?i/st:0;ctx.fillRect(Math.round(x1+(x2-x1)*t)*s,Math.round(y1+(y2-y1)*t)*s,s,s)}ctx.fillStyle='#171717';ctx.fillRect((x2-1)*s,y2*s,2*s,s)}`
+
+### `domination_wars.html`
+**Control flow signals**
+- `L324: function initAudio(){if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();buildAudioGraph();if(audioCtx.state==='suspended')audioCtx.resume();if(prefs.sound&&musicOn&&!musicTimer)startMusic()}`
+- `L372: function setPaused(v){v=!!v;if(v===paused)return;paused=v;$('#pauseLayer').classList.toggle('open',paused);$('#pauseBtn').textContent=paused?'▶ Continuar':'⏸ Pausar';if(!paused)last=performance.now()}`
+- `L373: const keys=new Set();function updateInputs(){steer=(keys.has('ArrowRight')||keys.has('d')||keys.has('D')?1:0)-(keys.has('ArrowLeft')||keys.has('a')||keys.has('A')?1:0);throttle=(keys.has('ArrowUp')||keys.has('w')||keys.has('W')?1:0)-(keys.has('ArrowDown')||keys.has('s')||keys.has('S')?1:0)}function quickRestart(){initAudio();sfx('restart');resetGame()}`
+- `L380: const modal=$('#modal'),modalBody=$('#modalBody');function openModal(html){modalBody.innerHTML=html;modal.classList.add('open')}function closeModal(){modal.classList.remove('open')}modal.addEventListener('click',e=>{if(e.target===modal||e.target.closest('.close'))closeModal()});`
+- `L389: function startFreshFromMenu(){hideMainMenu();initAudio();quickRestart()}`
+**Gameplay tuning signals**
+- `L315: let territory,player,ai,running=false,paused=false,last=0,elapsed=0,rafId=0,powerups=[],powerSpawn=8,damageParticles=[],damageShake=0,damageFlash=0,steer=0,throttle=0;`
+- `L316: let audioCtx=null,sfxOn=true,musicOn=true,musicTimer=null,musicStep=0,organicTex=null,organicBlobs=[];`
+- `L318: const SCORE_KEY='dominationWarsScoresV1',STATS_KEY='ppg_minigames_stats_v1',PREF_KEY='ppg_platform_prefs_v2',REC_KEY='ppg_records_v2_'+CFG.id;`
+- `L329: function musicNoise(duration=.055,volume=.008,when=0,hp=900,lp=2400){if(!audioCtx||!prefs.sound||!musicOn)return;noise(duration,volume,when,musicBus,hp,lp)}`
+- `L332: function makeUnit(x,y,angle,owner,color){return{x,y,angle,owner,color,trailCells:[],trailSet:new Set(),trailPath:[],centerTrail:[],centerTrailIndex:new Map(),alive:true,area:0,life:100,lastDamage:-99,hitCooldown:0,shieldUntil:0,boostUntil:0,powerText:'',burnUntil:0,burnDps:0,targetAngle:angle,aiThink:0,throttle:1,exposed:false,lastCx:-1,lastCy:-1}}`
+- `L337: function speedProgress(t){return Math.min(1.55,1+Math.max(0,t-18)*.0045)}function unitSpeed(r){const dif={easy:68,medium:78,hard:88}[$('#difficulty').value],boost=elapsed<r.boostUntil?1.34:1;return dif*speedProgress(elapsed)*boost*(r===player?r.throttle:1)}function turnRate(){return {easy:2.45,medium:2.65,hard:2.8}[$('#difficulty').value]}`
+- `L347: function sweepPath(r,x0,y0,x1,y1){const dist=Math.hypot(x1-x0,y1-y0),steps=Math.max(1,Math.ceil(dist/(CELL*.35)));for(let i=1;i<=steps;i++){const t=i/steps,x=x0+(x1-x0)*t,y=y0+(y1-y0)*t,cx=Math.floor(x/CELL),cy=Math.floor(y/CELL);const hit=processCell(r,cx,cy);if(hit!=='ok')return {hit,x,y,cx,cy}}return null}`
+- `L354: function recount(){let p=0,a=0;for(const v of territory){if(v===1)p++;else if(v===2)a++}player.area=p;ai.area=a;territoryDirty=true;updateHUD()}`
+- `L371: function loop(now){const dt=Math.min(.035,(now-last)/1000||0);last=now;update(dt);draw();rafId=requestAnimationFrame(loop)}`
+- `L382: function bestScoreForCurrentDifficulty(){const db=scoreDB(),d=$('#difficulty'),dk=d.options[d.selectedIndex].text,arr=db[dk]||[];return arr.length?arr[0].area.toFixed(1).replace('.',',')+'%':'--'}`
 
 ### `dropworks.html`
 **Control flow signals**
@@ -259,74 +460,306 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 
 ### `foguetinho.html`
 **Control flow signals**
-- `L54: function restart(){if(paused)setPaused(false);if(typeof window.PPGGameRestart==='function'){window.PPGGameRestart();return}location.reload()}`
-- `L99: function startMusic(){stopMusic();musicTimer=setInterval(()=>{if(!playing||muted)return;const notes=[110,138.59,164.81,220,164.81,138.59];tone(notes[beat++%notes.length],.16,'triangle',.08);if(beat%4===0)tone(55,.08,'square',.05)},220)}`
-- `L102: function resetRocket(){Object.assign(rocket,{x:W/2,y:H-190,vx:0,vy:0,targetX:W/2,tilt:0})}`
-- `L128: canvas.addEventListener('pointerdown',e=>{pointer(e);canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(e.buttons||e.pointerType==='touch')pointer(e)});`
-- `L129: addEventListener('keydown',e=>{keys[e.key]=true;if(e.code==='Space'){e.preventDefault();playing?cashOut():start()}});addEventListener('keyup',e=>keys[e.key]=false);`
+- `L206: function startEngine(){`
+- `L211: function startMusic(){`
+- `L235: addEventListener('pointerdown',wakeAudio,{once:true});addEventListener('keydown',wakeAudio,{once:true});`
+- `L268: function resetRocket(){Object.assign(rocket,{x:W/2,y:H-182,vx:0,tilt:0})}`
+- `L407: canvas.addEventListener('pointerdown',e=>{pointer(e);canvas.setPointerCapture?.(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(e.buttons||e.pointerType==='touch')pointer(e)});`
+- `L411: const modal=$('#modal'),mb=$('#modalBody');function openModal(html){mb.innerHTML=html;modal.classList.add('open')}function closeModal(){modal.classList.remove('open')}modal.addEventListener('click',e=>{if(e.target===modal||e.target.closest('.ppg-close'))closeModal()});addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});`
+- `L421: const lv=profile.upgrades[k],max=5,cost=upCost(k),isMax=lv>=max,can=!isMax&&balance>=cost,state=isMax?'maxed':can?'affordable':'unaffordable';`
 **Gameplay tuning signals**
-- `L25: const qs=new URLSearchParams(location.search);if(qs.get('preview')==='1'||qs.has('preview'))return;`
-- `L35: window.setTimeout=(fn,ms,...args)=>{if(typeof fn!=='function')return nativeSetTimeout(fn,ms,...args);const run=()=>{if(paused)return nativeSetTimeout(run,50);fn(...args)};return nativeSetTimeout(run,ms)};`
-- `L89: const W=480,H=720,ui={bank:document.querySelector('#bank'),best:document.querySelector('#best'),mult:document.querySelector('#multiplier'),status:document.querySelector('#status'),bet:document.querySelector('#bet'),action:document.querySelector('#action'),sound:document.querySelector('#sound'),flash:document.querySelector('#flash')};`
-- `L90: let bank=100,best=1,playing=false,over=false,stake=0,mult=1,time=0,last=0,spawn=0,difficulty=0,shake=0,muted=false,animationId,hull=100,lastHullHit=-99,hullInvulnUntil=0,dodges=0;`
-- `L92: const rocket={x:W/2,y:H-190,vx:0,vy:0,r:15,targetX:W/2,tilt:0};`
-- `L96: let ac,master,musicTimer,beat=0;`
-- `L97: function initAudio(){if(ac)return;ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=muted?0:.18;master.connect(ac.destination)}`
-- `L99: function startMusic(){stopMusic();musicTimer=setInterval(()=>{if(!playing||muted)return;const notes=[110,138.59,164.81,220,164.81,138.59];tone(notes[beat++%notes.length],.16,'triangle',.08);if(beat%4===0)tone(55,.08,'square',.05)},220)}`
-- `L102: function resetRocket(){Object.assign(rocket,{x:W/2,y:H-190,vx:0,vy:0,targetX:W/2,tilt:0})}`
-- `L104: function updateUI(){ui.bank.textContent=bank.toFixed(2);ui.best.textContent=best.toFixed(2);ui.mult.textContent=mult.toFixed(2)+'x'}`
-- `L106: const r=Math.random();return Math.min(12,1.15+(-Math.log(1-r))*1.7)}`
-- `L109: function cashOut(){if(!playing)return;bank+=stake*mult;best=Math.max(best,mult);playing=false;ui.action.textContent='Iniciar';ui.action.className='btn primary';ui.bet.disabled=false;setStatus('Resgate concluído: +'+(stake*mult).toFixed(2)+' créditos');tone(523,.1);setTimeout(()=>tone(659,.1),80);setTimeout(()=>tone(784,.25),160);stopMusic();updateUI()}`
-- `L112: function burst(x,y,c,n=8){for(let i=0;i<n;i++)particles.push({x,y,vx:(Math.random()-.5)*90,vy:(Math.random()-.5)*90,life:.2+Math.random()*.3,c,s:1+Math.random()*3})}`
-- `L114: function update(dt){stars.forEach(s=>{s.y+=s.z*(playing?55+mult*12:16)*dt;if(s.y>H){s.y=0;s.x=Math.random()*W}});particles.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=70*dt;p.life-=dt});for(let i=particles.length-1;i>=0;i--)if(particles[i].life<=0)particles.splice(i,1);if(!playing)return;`
-- `L115: time+=dt;if(hull<100&&time-lastHullHit>5)hull=Math.min(100,hull+3*dt);mult=1+time*.115+time*time*.0018;difficulty=Math.min(1,(mult-1)/5);if(mult>=crashAt){explode('Falha crítica no propulsor!');return}`
-- `L118: trail.push({x:rocket.x+(Math.random()-.5)*8,y:rocket.y+24,life:.25,s:2+Math.random()*5});if(trail.length>42)trail.shift();trail.forEach(t=>{t.y+=100*dt;t.life-=dt});`
-- `L119: spawn-=dt;if(spawn<=0){spawnRock();spawn=Math.max(.28,.82-difficulty*.40)}`
-- `L126: function loop(ts){const dt=Math.min(.033,(ts-last)/1000||0);last=ts;update(dt);draw();animationId=requestAnimationFrame(loop)}`
+- `L118: const W=480,H=720, PROFILE_KEY='ppg_crystal_xplorer_profile_v1', RECORD_KEY='ppg_crystal_xplorer_records_v1', PREF_KEY='ppg_platform_prefs_v2', STATS_KEY='ppg_minigames_stats_v1';`
+- `L124: if((profile.version||1)<2){profile.crystals.blue=Math.max(profile.crystals.blue||0,Math.floor(profile.reserve||0));profile.version=2}`
+- `L126: function crystalBalance(){return Math.max(0,Math.round(profile.crystals.blue*1+profile.crystals.violet*3+profile.crystals.core*8))}`
+- `L129: value=Math.max(0,Math.round(value));if(crystalBalance()<value)return false;`
+- `L140: function maxHull(){return 100+profile.upgrades.armor*18}`
+- `L141: function missionCost(){return 12+Math.max(0,profile.upgrades.thrusters-2)}`
+- `L142: function ensureEconomy(){if(profile.credits<missionCost()&&profile.reserve<5){profile.credits=Math.max(profile.credits,missionCost());setStatus('Contrato emergencial da estação: combustível liberado para evitar bloqueio de progresso.');save()}}`
+- `L143: if(!Number.isFinite(profile.hull)||profile.hull<=0)profile.hull=maxHull();profile.hull=clamp(profile.hull,1,maxHull());ensureEconomy();`
+- `L151: function setStatus(s,lock=0){ui.status.textContent=s;statusLock=Math.max(statusLock,lock)}`
+- `L156: function visualRisk(){const damage=(1-profile.hull/maxHull())*26;const v=(1-Math.exp(-hazard/42))*76+cargoRad*.52+damage;return clamp(v,2,100)}`
+- `L158: ui.credits.textContent=Math.floor(profile.credits);ui.reserve.textContent=Math.floor(profile.reserve);ui.cargo.textContent=cargo;ui.time.textContent=missionTime.toFixed(1);`
+- `L159: const mh=maxHull(),hp=clamp(profile.hull/mh*100,0,100);ui.hullText.textContent=Math.ceil(profile.hull)+'/'+mh;ui.hullBar.style.width=hp+'%';`
+- `L162: ui.boostBtn.textContent=profile.loadedBoost?(usedBoost?'BOOST USADO':boostName(profile.loadedBoost)):'SEM BOOST';ui.boostBtn.disabled=!profile.loadedBoost||usedBoost;ui.weaponLevel.textContent=profile.upgrades.weapon;ui.fireBtn.classList.toggle('ready',mode==='mission'&&fireCooldown<=0);ui.fireBtn.disabled=mode!=='mission';`
+- `L167: let ac=null,master=null,sfxBus=null,musicBus=null,compressor=null,musicTimer=null,beat=0,hangarBeat=0,engineOscA=null,engineOscB=null,engineGain=null,audioTickT=0;`
+- `L171: compressor.threshold.value=-18;compressor.knee.value=18;compressor.ratio.value=5;compressor.attack.value=.003;compressor.release.value=.18;`
+- `L177: o.type=type;o.frequency.setValueAtTime(Math.max(30,f),t);o.frequency.exponentialRampToValueAtTime(Math.max(30,f+slide),t+d);`
+- `L178: g.gain.setValueAtTime(Math.max(.0001,v),t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(dest);o.start(t);o.stop(t+d+.03)`
+- `L190: else if(k==='enemyBoom'){noise(.16,.13);tone(175,.2,'sawtooth',.13,-80)}`
+- `L191: else if(k==='enemyShot'){tone(205,.065,'square',.075,105)}`
+- `L192: else if(k==='enemyWarn'){tone(760,.05,'square',.052,-90)}`
+- `L201: else if(k==='error'){tone(125,.18,'square',.12,-45);noise(.05,.045)}`
+- `L202: else if(k==='boost'){tone(320,.11,'square',.11,250);tone(650,.18,'sine',.10,350,.075)}`
+- `L210: function stageTempo(){const s=riskStage()[1];return [370,330,285,235,195][s]}`
+- `L233: function setSound(on){prefs.sound=!!on;write(PREF_KEY,prefs);$('#ppg-sound').textContent=prefs.sound?'🔊 Som ON':'🔇 Som OFF';ui.soundBtn.textContent=prefs.sound?'🔊':'🔇';if(master)master.gain.setTargetAtTime(prefs.sound?.62:0,ac.currentTime,.025);if(!prefs.sound)stopMusic();else{initAudio();ac.resume?.().catch(()=>{});startMusic()}}`
+- `L241: function instabilitySpawnFactor(){const st=riskStage()[1],pressure=1+st*.13;return pressure*(dampenerT>0?.62:1)}`
+- `L245: anomalies.push({x:55+Math.random()*(W-110),y:-r-20,r,vy:64+st*12+Math.random()*20,phase:Math.random()*6.28,spin:(Math.random()<.5?-1:1)*(1.1+Math.random()*1.4),force:115+st*34,life:14});`
+- `L251: radZones.push({x:55+Math.random()*(W-110),y:-r-30,r,vy:70+st*10+Math.random()*18,phase:Math.random()*6.28,tick:.1+Math.random()*.35,life:16});`
+- `L256: emStormT=3.8+st*.75+Math.random()*1.6;emStormCooldown=(st===2?19:st===3?13:8)*(dampenerT>0?1.45:1);`
+
+### `hover_heroes_25d.html`
+**Control flow signals**
+- `L689: function clinicalLabel(r){if(!r)return '—';if(r.incidentType==='cat')return r.stability>=72?'ASSUSTADO, MAS SEGURO':'ESTRESSADO';if(r.state==='carrying'&&(r.stability<56||cable.risk>.62))return 'INSTÁVEL NO TRANSPORTE';if(r.stability>=76)return 'ESTÁVEL';if(r.stability>=54)return 'GRAVE';return 'CRÍTICO'}`
+- `L837: function resetContextualTutorial(){tutorialSeen={};Store.set(TUTORIAL_KEY,tutorialSeen);message('Dicas contextuais reativadas.')}`
+- `L960: begin(){this.active=true;this.frames=0;this.tipPending=true;state='boot';renderOperationalBriefing();const tip=$('#firstRunTip');if(tip)tip.classList.add('hidden')},`
+- `L961: afterRender(){if(!this.active||state!=='boot')return;this.frames++;if(this.frames<2)return;this.active=false;if(this.tipPending){renderOperationalBriefing();const tip=$('#firstRunTip');if(tip)tip.classList.remove('hidden')}else{state='play';QuickControls.show()}},`
+- `L962: accept(){Store.set(FIRST_RUN_BOOT_KEY,true);const tip=$('#firstRunTip');if(tip)tip.classList.add('hidden');this.active=false;state='play';QuickControls.show()},`
+- `L998: pad.addEventListener('pointerdown',e=>{pad.setPointerCapture(e.pointerId);move(e)});pad.addEventListener('pointermove',e=>{if(e.buttons)move(e)});pad.addEventListener('pointerup',end);pad.addEventListener('pointercancel',end);`
+- `L1003: cv.addEventListener('mousemove',e=>{if(state!=='play'||isMobileWorldBudget()||desktopControlMode()!=='MOUSE')return;let r=cv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*W,y=(e.clientY-r.top)/r.height*H;pointer.x=clamp((x-W/2)/180,-1,1);pointer.y=clamp((y-H/2)/150,-1,1);pointer.active=Math.hypot(pointer.x,pointer.y)>.10});`
+- `L1004: cv.addEventListener('mouseleave',()=>pointer.active=false);`
+- `L1005: cv.addEventListener('mousedown',e=>{if(e.button===0)pointer.drop=true});`
+- `L1006: addEventListener('mouseup',()=>pointer.drop=false);`
+- `L1017: addEventListener('keydown',e=>{if(state!=='play'||!e.ctrlKey)return;const plus=e.code==='NumpadAdd'||e.code==='Equal'||e.key==='+';const minus=e.code==='NumpadSubtract'||e.code==='Minus'||e.key==='-';if(!plus&&!minus)return;e.preventDefault();adjustGameplayZoom(plus?1:-1)},{capture:true});`
+- `L1019: addEventListener('keydown',e=>{if(state!=='play'||e.repeat)return;const code=cfg.bindings?.land||DEFAULT_BINDINGS.land;if(e.code===code){e.preventDefault();Aeromedical.toggleLanding()}},{capture:true});`
+**Gameplay tuning signals**
+- `L557: 4. Pipelines coordinate extension points whose order matters (rescue, HUD, minimap, i18n and`
+- `L559: 5. cleanupTransientRuntimeState() is the lifecycle boundary for timers/input residue when a`
+- `L589: Stage 1 removes only duplicates proven equivalent and leaves active wrapper chains intact.`
+- `L622: const CAMERA_ZOOM=Object.freeze({min:.60,default:.90,max:1.25,step:.05});`
+- `L623: const GAMEPLAY_VIEW_ZOOM=.90; // +50% closer than the previous locked 60% view; streaming envelope remains unchanged.`
+- `L629: const DIFF=Object.freeze({easy:{spread:.78,damage:.70,ground:1.20},normal:{spread:1.10,damage:1.03,ground:1.04},hard:{spread:1.48,damage:1.31,ground:.84}});`
+- `L632: emptyThrust:278,fullThrust:214,emptyMaxSpeed:148,fullMaxSpeed:121,`
+- `L633: emptyCoastBrake:3.32,fullCoastBrake:2.34,emptyActiveDrag:1.12,fullActiveDrag:.90,`
+- `L634: precisionMaxSpeed:58,precisionThrust:.62,precisionBrakeBoost:2.72,`
+- `L635: carryMaxSpeed:86,carryThrust:.74,carryControlResponse:2.82,`
+- `L641: rotor:{label:'ROTOR',effect:'velocidade máxima reduzida',repair:5.8},`
+- `L649: explosion:{engine:.62,rotor:.78,cable:.48,hydraulic:.66,tank:1.0,radio:.72},`
+- `L654: attack:{label:'Caminhão de combate',short:'COMBATE',icon:'🚒',color:'#e84f3f',speed:35,waterCap:130,hose:110,heatLimit:.78,vehicle:true,attack:true,protect:true},`
+- `L655: tanker:{label:'Caminhão-pipa',short:'PIPA',icon:'🚛',color:'#3fa8d8',speed:29,waterCap:280,hose:72,heatLimit:.64,vehicle:true,attack:true,protect:true,supply:true},`
+- `L656: ambulance:{label:'Ambulância',short:'AMB',icon:'✚',color:'#f4f4f4',speed:39,waterCap:0,hose:0,heatLimit:.48,vehicle:true,medical:true,victims:true},`
+- `L657: rescue:{label:'Equipe de salvamento',short:'SALV',icon:'⛑',color:'#f0c43f',speed:25,waterCap:0,hose:0,heatLimit:.60,vehicle:false,victims:true},`
+- `L658: evacuation:{label:'Equipe de evacuação',short:'EVAC',icon:'⇢',color:'#d08be8',speed:24,waterCap:0,hose:0,heatLimit:.52,vehicle:false,victims:true,evac:true},`
+- `L659: utility:{label:'Manutenção elétrica',short:'ELÉTRICA',icon:'⚡',color:'#f3de65',speed:30,waterCap:0,hose:0,heatLimit:.46,vehicle:true,protect:true,utility:true}`
+- `L672: firefighter:{label:'BOMBEIRO FERIDO',short:'BOMBEIRO',decay:.68,stability:62,patients:1},`
+- `L684: truck_accident:{label:'ACIDENTE COM CAMINHÃO',short:'CAMINHÃO',decay:.72,stability:55,patients:1},`
+- `L688: function operationDef(){if(typeof runMode!=='undefined'&&runMode==='infinite')return INFINITE_OPERATION;return OPERATIONS[Math.max(0,Math.min(OPERATIONS.length-1,level-1))]||OPERATIONS[0]}`
+- `L769: function getCameraScreenBounds(zoom=cameraZoom(),pad=0){const z=cameraZoom(zoom),p=Math.max(0,Number(pad)||0),halfWidth=W/(2*z)+p,halfHeight=H/(2*z)+p;return {left:W/2-halfWidth,right:W/2+halfWidth,top:H/2-halfHeight,bottom:H/2+halfHeight,halfWidth,halfHeight,zoom:z,pad:p}}`
+- `L788: meta.version=1;meta.activeSlot=Math.max(1,Math.min(5,Number(meta.activeSlot)||1));meta.slots=(meta.slots||[]).filter(s=>s&&s.slotIndex>=1&&s.slotIndex<=5);`
+- `L794: physicalKey(key,slot=HH2D_PROFILE_BOOT.activeSlot){const k=String(key),base=k.endsWith('.bak')?k.slice(0,-4):k;if(k===HH2D_PROFILE_META_KEY||HH2D_GLOBAL_STORAGE_KEYS.has(k)||k.startsWith('hh2d:p'))return k;if(HH2D_PROFILE_STORAGE_KEYS.has(base))return 'hh2d:p${Math.max(1,Math.min(5,Number(slot)||1))}:${k}';return k},`
+- `L819: if(!Store.get(READABILITY_MIGRATION_KEY,false)){cfg.hudScale=Math.max(Number(cfg.hudScale)||1,1.18);cfg.dispatchPanelScale=Math.max(Number(cfg.dispatchPanelScale)||1,1.08);Store.set('fightingFireCfg',cfg);Store.set(READABILITY_MIGRATION_KEY,true)}`
+- `L822: let tutorialSeen=safeObject(Store.get(TUTORIAL_KEY,{}),{}),tutorialCooldown=0;`
+- `L836: function tutorialOnce(key){if(tutorialSeen[key]||tutorialCooldown>0)return false;tutorialSeen[key]=true;Store.set(TUTORIAL_KEY,tutorialSeen);tutorialCooldown=4;message('💡 '+tutorialText(key));return true}`
+- `L845: function addParticle(type,x,y,vx,vy,life,size,color){const mobile=isMobileWorldBudget(),cap=cfg.reducedParticles?(mobile?160:220):(mobile?360:550);if(cfg.reducedParticles&&Math.random()<.58)return;if(particles.length<cap)particles.push({type,x,y,vx,vy,life,max:life,size,color})}`
+
+### `hover_heroes_2d.html`
+**Control flow signals**
+- `L673: function clinicalLabel(r){if(!r)return '—';if(r.incidentType==='cat')return r.stability>=72?'ASSUSTADO, MAS SEGURO':'ESTRESSADO';if(r.state==='carrying'&&(r.stability<56||cable.risk>.62))return 'INSTÁVEL NO TRANSPORTE';if(r.stability>=76)return 'ESTÁVEL';if(r.stability>=54)return 'GRAVE';return 'CRÍTICO'}`
+- `L821: function resetContextualTutorial(){tutorialSeen={};Store.set(TUTORIAL_KEY,tutorialSeen);message('Dicas contextuais reativadas.')}`
+- `L944: begin(){this.active=true;this.frames=0;this.tipPending=true;state='boot';renderOperationalBriefing();const tip=$('#firstRunTip');if(tip)tip.classList.add('hidden')},`
+- `L945: afterRender(){if(!this.active||state!=='boot')return;this.frames++;if(this.frames<2)return;this.active=false;if(this.tipPending){renderOperationalBriefing();const tip=$('#firstRunTip');if(tip)tip.classList.remove('hidden')}else{state='play';QuickControls.show()}},`
+- `L946: accept(){Store.set(FIRST_RUN_BOOT_KEY,true);const tip=$('#firstRunTip');if(tip)tip.classList.add('hidden');this.active=false;state='play';QuickControls.show()},`
+- `L982: pad.addEventListener('pointerdown',e=>{pad.setPointerCapture(e.pointerId);move(e)});pad.addEventListener('pointermove',e=>{if(e.buttons)move(e)});pad.addEventListener('pointerup',end);pad.addEventListener('pointercancel',end);`
+- `L987: cv.addEventListener('mousemove',e=>{if(state!=='play'||isMobileWorldBudget()||desktopControlMode()!=='MOUSE')return;let r=cv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*W,y=(e.clientY-r.top)/r.height*H;pointer.x=clamp((x-W/2)/180,-1,1);pointer.y=clamp((y-H/2)/150,-1,1);pointer.active=Math.hypot(pointer.x,pointer.y)>.10});`
+- `L988: cv.addEventListener('mouseleave',()=>pointer.active=false);`
+- `L989: cv.addEventListener('mousedown',e=>{if(e.button===0)pointer.drop=true});`
+- `L990: addEventListener('mouseup',()=>pointer.drop=false);`
+- `L1001: addEventListener('keydown',e=>{if(state!=='play'||!e.ctrlKey)return;const plus=e.code==='NumpadAdd'||e.code==='Equal'||e.key==='+';const minus=e.code==='NumpadSubtract'||e.code==='Minus'||e.key==='-';if(!plus&&!minus)return;e.preventDefault();adjustGameplayZoom(plus?1:-1)},{capture:true});`
+- `L1003: addEventListener('keydown',e=>{if(state!=='play'||e.repeat)return;const code=cfg.bindings?.land||DEFAULT_BINDINGS.land;if(e.code===code){e.preventDefault();Aeromedical.toggleLanding()}},{capture:true});`
+**Gameplay tuning signals**
+- `L542: 4. Pipelines coordinate extension points whose order matters (rescue, HUD, minimap, i18n and`
+- `L544: 5. cleanupTransientRuntimeState() is the lifecycle boundary for timers/input residue when a`
+- `L574: Stage 1 removes only duplicates proven equivalent and leaves active wrapper chains intact.`
+- `L607: const CAMERA_ZOOM=Object.freeze({min:.60,default:1.00,max:1.25,step:.05});`
+- `L613: const DIFF=Object.freeze({easy:{spread:.78,damage:.70,ground:1.20},normal:{spread:1.10,damage:1.03,ground:1.04},hard:{spread:1.48,damage:1.31,ground:.84}});`
+- `L616: emptyThrust:288,fullThrust:218,emptyMaxSpeed:150,fullMaxSpeed:122,`
+- `L617: emptyCoastBrake:3.55,fullCoastBrake:2.30,emptyActiveDrag:1.18,fullActiveDrag:.88,`
+- `L618: precisionMaxSpeed:61,precisionThrust:.60,precisionBrakeBoost:2.55,`
+- `L619: carryMaxSpeed:88,carryThrust:.72,carryControlResponse:2.45,`
+- `L625: rotor:{label:'ROTOR',effect:'velocidade máxima reduzida',repair:5.8},`
+- `L633: explosion:{engine:.62,rotor:.78,cable:.48,hydraulic:.66,tank:1.0,radio:.72},`
+- `L638: attack:{label:'Caminhão de combate',short:'COMBATE',icon:'🚒',color:'#e84f3f',speed:35,waterCap:130,hose:110,heatLimit:.78,vehicle:true,attack:true,protect:true},`
+- `L639: tanker:{label:'Caminhão-pipa',short:'PIPA',icon:'🚛',color:'#3fa8d8',speed:29,waterCap:280,hose:72,heatLimit:.64,vehicle:true,attack:true,protect:true,supply:true},`
+- `L640: ambulance:{label:'Ambulância',short:'AMB',icon:'✚',color:'#f4f4f4',speed:39,waterCap:0,hose:0,heatLimit:.48,vehicle:true,medical:true,victims:true},`
+- `L641: rescue:{label:'Equipe de salvamento',short:'SALV',icon:'⛑',color:'#f0c43f',speed:25,waterCap:0,hose:0,heatLimit:.60,vehicle:false,victims:true},`
+- `L642: evacuation:{label:'Equipe de evacuação',short:'EVAC',icon:'⇢',color:'#d08be8',speed:24,waterCap:0,hose:0,heatLimit:.52,vehicle:false,victims:true,evac:true},`
+- `L643: utility:{label:'Manutenção elétrica',short:'ELÉTRICA',icon:'⚡',color:'#f3de65',speed:30,waterCap:0,hose:0,heatLimit:.46,vehicle:true,protect:true,utility:true}`
+- `L656: firefighter:{label:'BOMBEIRO FERIDO',short:'BOMBEIRO',decay:.68,stability:62,patients:1},`
+- `L668: truck_accident:{label:'ACIDENTE COM CAMINHÃO',short:'CAMINHÃO',decay:.72,stability:55,patients:1},`
+- `L672: function operationDef(){if(typeof runMode!=='undefined'&&runMode==='infinite')return INFINITE_OPERATION;return OPERATIONS[Math.max(0,Math.min(OPERATIONS.length-1,level-1))]||OPERATIONS[0]}`
+- `L753: function getCameraScreenBounds(zoom=cameraZoom(),pad=0){const z=cameraZoom(zoom),p=Math.max(0,Number(pad)||0),halfWidth=W/(2*z)+p,halfHeight=H/(2*z)+p;return {left:W/2-halfWidth,right:W/2+halfWidth,top:H/2-halfHeight,bottom:H/2+halfHeight,halfWidth,halfHeight,zoom:z,pad:p}}`
+- `L772: meta.version=1;meta.activeSlot=Math.max(1,Math.min(5,Number(meta.activeSlot)||1));meta.slots=(meta.slots||[]).filter(s=>s&&s.slotIndex>=1&&s.slotIndex<=5);`
+- `L778: physicalKey(key,slot=HH2D_PROFILE_BOOT.activeSlot){const k=String(key),base=k.endsWith('.bak')?k.slice(0,-4):k;if(k===HH2D_PROFILE_META_KEY||HH2D_GLOBAL_STORAGE_KEYS.has(k)||k.startsWith('hh2d:p'))return k;if(HH2D_PROFILE_STORAGE_KEYS.has(base))return 'hh2d:p${Math.max(1,Math.min(5,Number(slot)||1))}:${k}';return k},`
+- `L803: if(!Store.get(READABILITY_MIGRATION_KEY,false)){cfg.hudScale=Math.max(Number(cfg.hudScale)||1,1.18);cfg.dispatchPanelScale=Math.max(Number(cfg.dispatchPanelScale)||1,1.08);Store.set('fightingFireCfg',cfg);Store.set(READABILITY_MIGRATION_KEY,true)}`
+- `L806: let tutorialSeen=safeObject(Store.get(TUTORIAL_KEY,{}),{}),tutorialCooldown=0;`
+- `L820: function tutorialOnce(key){if(tutorialSeen[key]||tutorialCooldown>0)return false;tutorialSeen[key]=true;Store.set(TUTORIAL_KEY,tutorialSeen);tutorialCooldown=4;message('💡 '+tutorialText(key));return true}`
+- `L829: function addParticle(type,x,y,vx,vy,life,size,color){const mobile=isMobileWorldBudget(),cap=cfg.reducedParticles?(mobile?160:220):(mobile?360:550);if(cfg.reducedParticles&&Math.random()<.58)return;if(particles.length<cap)particles.push({type,x,y,vx,vy,life,max:life,size,color})}`
+- `L830: let screenShake=0;function addScreenShake(amount){screenShake=Math.max(screenShake,Math.max(0,amount)*clamp(Number(cfg.shakeIntensity??.55),0,1))}function updateScreenShake(dt){screenShake*=Math.exp(-8.5*dt);if(screenShake<.04)screenShake=0}`
+
+### `hover_heroes_3d.html`
+**Control flow signals**
+- `L522: function clinicalLabel(r){if(!r)return '—';if(r.incidentType==='cat')return r.stability>=72?'ASSUSTADO, MAS SEGURO':'ESTRESSADO';if(r.state==='carrying'&&(r.stability<56||cable.risk>.62))return 'INSTÁVEL NO TRANSPORTE';if(r.stability>=76)return 'ESTÁVEL';if(r.stability>=54)return 'GRAVE';return 'CRÍTICO'}`
+- `L718: function resetContextualTutorial(){tutorialSeen={};Store.set(TUTORIAL_KEY,tutorialSeen);message('Dicas contextuais reativadas.')}`
+- `L743: function resetRescueMagneticAssist(){`
+- `L778: if(rescueMagneticAssist.active){rescueMagneticAssist.phase=rescue.state==='loading'?'lock':'capture';rescueMagneticAssist.lastDistance=target.distance}`
+- `L784: const loading=rescue.state==='loading',servo=computeRescueMagneticServo({dx:target.dx,dy:target.dy,vx:heli.vx,vy:heli.vy,loading,dt});`
+- `L942: if(rescue&&rescue.state==='loading')return 'RESCUE_HOIST';`
+- `L943: if(rescue&&rescue.state==='waiting'&&Math.hypot(heli.x-(Number(rescue.x)||0),heli.y-(Number(rescue.y)||0))<96)return 'RESCUE_APPROACH';`
+- `L944: if(rescue&&rescue.state==='delivering'){`
+- `L993: const manual=getManualControlVector(),magnetic=updateRescueMagneticAssistIntent(),assist=magnetic?rescueMagneticAssistStrength(rescueMagneticAssist.lastDistance):0,loading=magnetic&&rescue?.state==='loading',manualScale=magnetic?(loading?1-assist:1-assist*.82):1,control={x:manual.x*manualScale,y:manual.y*manualScale};`
+- `L1002: pad.addEventListener('pointerdown',e=>{pad.setPointerCapture(e.pointerId);move(e)});pad.addEventListener('pointermove',e=>{if(e.buttons)move(e)});pad.addEventListener('pointerup',end);pad.addEventListener('pointercancel',end);`
+- `L1013: addEventListener('keydown',e=>{`
+- `L1018: if(state==='play'&&zoomKey){e.preventDefault();pendingEquipmentModifier=null;const zoomIn=e.code==='Equal'||e.code==='NumpadAdd'||e.key==='+';adjustGameplayZoom(zoomIn?1:-1,'keyboard');return}`
+**Gameplay tuning signals**
+- `L391: 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js',`
+- `L392: 'https://unpkg.com/three@0.128.0/build/three.min.js',`
+- `L393: 'https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js'`
+- `L396: if(window.THREE){S.ready=true;resolve(window.THREE);return}if(i>=sources.length){reject(new Error('Não foi possível carregar Three.js r128 por nenhuma das fontes configuradas.'));return}`
+- `L398: const finish=(ok,err)=>{if(settled)return;settled=true;clearTimeout(timer);script.onload=script.onerror=null;if(ok&&window.THREE){S.ready=true;S.source=url;resolve(window.THREE)}else{trySource(i+1).then(resolve,reject)}};`
+- `L400: const timer=setTimeout(()=>finish(false,new Error('Timeout ao carregar '+url)),4500);document.head.appendChild(script)`
+- `L402: S.promise=trySource(0).catch(err=>{S.error=String(err?.message||err);throw err});return S.promise`
+- `L448: const CAMERA_ZOOM=Object.freeze({min:.50,default:1.20,max:1.25,step:.05});`
+- `L449: const CAMERA_VIEW=Object.freeze({elevationDeg:4,azimuthDeg:-8,distance:860,targetHeight:4,minElevationDeg:3,maxElevationDeg:34});`
+- `L450: const CAMERA_ANGLE_ADJUST=Object.freeze({pitchMinDeg:17,pitchMaxDeg:34,yawMinDeg:-22,yawMaxDeg:6,dragPixelsForFullRange:280,smoothingHz:9.5,doubleRightClickMs:340,dragThresholdPx:5});`
+- `L461: const DIFF=Object.freeze({easy:{spread:.82,damage:.78,ground:1.16},normal:{spread:1.00,damage:1.00,ground:1.00},hard:{spread:1.30,damage:1.20,ground:.88}});`
+- `L463: const FIRE_VFX_ART=Object.freeze({highPlanes:6,mediumPlanes:4,lowPlanes:2,residueSeconds:2.35,heatDistance:560,lightDistance:920,desktopLights:4,mobileLights:2,desktopParticles:980,mobileParticles:420,smokeBase:4,emberBase:2,steamBase:4,windFlameTilt:.22,windSmokeDrift:34});`
+- `L465: emptyThrust:288,fullThrust:218,emptyMaxSpeed:150,fullMaxSpeed:122,`
+- `L466: emptyCoastBrake:3.55,fullCoastBrake:2.30,emptyActiveDrag:1.18,fullActiveDrag:.88,`
+- `L467: precisionMaxSpeed:61,precisionThrust:.60,precisionBrakeBoost:2.55,`
+- `L468: carryMaxSpeed:88,carryThrust:.72,carryControlResponse:2.45,`
+- `L474: rotor:{label:'ROTOR',effect:'velocidade máxima reduzida',repair:5.8},`
+- `L482: explosion:{engine:.62,rotor:.78,cable:.48,hydraulic:.66,tank:1.0,radio:.72},`
+- `L487: attack:{label:'Caminhão de combate',short:'COMBATE',icon:'🚒',color:'#e84f3f',speed:35,waterCap:130,hose:110,heatLimit:.78,vehicle:true,attack:true,protect:true},`
+- `L488: tanker:{label:'Caminhão-pipa',short:'PIPA',icon:'🚛',color:'#3fa8d8',speed:29,waterCap:280,hose:72,heatLimit:.64,vehicle:true,attack:true,protect:true,supply:true},`
+- `L489: ambulance:{label:'Ambulância',short:'AMB',icon:'✚',color:'#f4f4f4',speed:39,waterCap:0,hose:0,heatLimit:.48,vehicle:true,medical:true,victims:true},`
+- `L490: rescue:{label:'Equipe de salvamento',short:'SALV',icon:'⛑',color:'#f0c43f',speed:25,waterCap:0,hose:0,heatLimit:.60,vehicle:false,victims:true},`
+- `L491: evacuation:{label:'Equipe de evacuação',short:'EVAC',icon:'⇢',color:'#d08be8',speed:24,waterCap:0,hose:0,heatLimit:.52,vehicle:false,victims:true,evac:true},`
+- `L492: utility:{label:'Manutenção elétrica',short:'ELÉTRICA',icon:'⚡',color:'#f3de65',speed:30,waterCap:0,hose:0,heatLimit:.46,vehicle:true,protect:true,utility:true}`
+- `L505: firefighter:{label:'BOMBEIRO FERIDO',short:'BOMBEIRO',decay:.68,stability:62,patients:1},`
+- `L517: truck_accident:{label:'ACIDENTE COM CAMINHÃO',short:'CAMINHÃO',decay:.72,stability:55,patients:1},`
+- `L521: function operationDef(){if(typeof runMode!=='undefined'&&runMode==='infinite')return INFINITE_OPERATION;return OPERATIONS[Math.max(0,Math.min(OPERATIONS.length-1,level-1))]||OPERATIONS[0]}`
+- `L605: function cameraZoom(value){const raw=value==null?(typeof cfg!=='undefined'?Number(cfg.zoomScale):CAMERA_ZOOM.default):Number(value),maxZoom=Math.max(CAMERA_ZOOM.max,1.30);return clamp(Number.isFinite(raw)?raw:CAMERA_ZOOM.default,CAMERA_ZOOM.min,maxZoom)}`
 
 ### `idle_trader.html`
 **Control flow signals**
-- `L147: function restart(){if(paused)setPaused(false);if(typeof window.PPGGameRestart==='function'){window.PPGGameRestart();return}location.reload()}`
-- `L275: const state = {`
-- `L422: document.getElementById("saveBtn").addEventListener("click", ()=>save(true));`
-- `L423: document.getElementById("resetBtn").addEventListener("click", ()=>{`
-- `L428: modeBtn.addEventListener("click", ()=>{`
-- `L495: document.getElementById('buy1-${a.key}').addEventListener("click", ()=>buyAsset(a.key,1));`
-- `L496: document.getElementById('buy10-${a.key}').addEventListener("click", ()=>buyAsset(a.key,10));`
-- `L497: document.getElementById('buyMax-${a.key}').addEventListener("click", ()=>{`
-- `L536: document.getElementById('buyUpg-${u.key}').addEventListener("click", ()=>buyUpgrade(u.key));`
-- `L637: document.getElementById("prestigeBtn").addEventListener("click", doPrestige);`
-- `L639: function softReset(preserveRep=true){`
-- `L773: function newCandle(initial=false){`
+- `L595: function restart(){if(paused)setPaused(false);if(typeof window.PPGGameRestart==='function'){window.PPGGameRestart();return}location.reload()}`
+- `L737: const state = {`
+- `L888: tab.addEventListener("click",()=>activateTerminalPanel(index));`
+- `L889: tab.addEventListener("keydown",event=>{`
+- `L908: document.getElementById("saveBtn").addEventListener("click", ()=>save(true));`
+- `L909: document.getElementById("resetBtn").addEventListener("click", ()=>{`
+- `L914: modeBtn.addEventListener("click", ()=>{`
+- `L981: document.getElementById('buy1-${a.key}').addEventListener("click", ()=>buyAsset(a.key,1));`
+- `L982: document.getElementById('buy10-${a.key}').addEventListener("click", ()=>buyAsset(a.key,10));`
+- `L983: document.getElementById('buyMax-${a.key}').addEventListener("click", ()=>{`
+- `L1022: document.getElementById('buyUpg-${u.key}').addEventListener("click", ()=>buyUpgrade(u.key));`
+- `L1123: document.getElementById("prestigeBtn").addEventListener("click", doPrestige);`
 **Gameplay tuning signals**
-- `L118: const qs=new URLSearchParams(location.search);if(qs.get('preview')==='1'||qs.has('preview'))return;`
-- `L128: window.setTimeout=(fn,ms,...args)=>{if(typeof fn!=='function')return nativeSetTimeout(fn,ms,...args);const run=()=>{if(paused)return nativeSetTimeout(run,50);fn(...args)};return nativeSetTimeout(run,ms)};`
-- `L244: const dpr = window.devicePixelRatio || 1;`
-- `L246: const maxW = Math.max(1, Math.floor(r.width * dpr));`
-- `L247: const maxH = Math.max(1, Math.floor(r.height * dpr));`
-- `L248: const sx = Math.max(1, Math.floor(maxW / BASE_W));`
-- `L249: const sy = Math.max(1, Math.floor(maxH / BASE_H));`
-- `L250: PP.scale = Math.max(1, Math.min(sx, sy));`
-- `L266: if(n<1e3) return (neg?"-":"")+n.toLocaleString("pt-BR",{maximumFractionDigits:2});`
-- `L269: return (neg?"-":"")+n.toLocaleString("pt-BR",{maximumFractionDigits:2})+(u>=0?units[u]:"");`
-- `L280: prestige: { rep:0, mult:1.00, times:0 },`
-- `L295: const IPO_THRESHOLD = 1e9;`
-- `L365: const elapsed = Math.min(OFFLINE_CAP_HRS*3600, Math.max(0, (Date.now()- (state.lastSave||Date.now()))/1000));`
-- `L377: function getIPS(){ return getIPSBase() * state.ipsMult * state.prestige.mult * (state.market?.multIPS||1); }`
-- `L378: function getClickValue(){ return state.click * state.prestige.mult * (state.market?.multClick||1); }`
-- `L393: return Math.max(0, Math.floor(Math.log(numerator)/Math.log(r)));`
-- `L426: soundTgl.addEventListener("change", (e)=>{ state.sound = e.target.checked; if(state.sound) beep(1200,0.05,"square",0.08); save(); });`
-- `L461: prestigeBadge.textContent= (em?"🌟 ":"") + 'Reputação x${state.prestige.mult.toFixed(2)}';`
-- `L467: prestigeInfo.textContent = 'A cada IPO: converta patrimônio em Reputação permanente. Ganho atual: +${nextRep.toFixed(2)} Rep. (libera em R$ ${fmt(IPO_THRESHOLD)})';`
-- `L491: <button class="btn buy" id="buyMax-${a.key}">Máx<br><small id="costMax-${a.key}">R$ 0</small></button>`
-- `L498: const k = maxAffordable(a.key, state.money); if(k>0) buyAsset(a.key, k);`
-- `L515: if(btnMax){ btnMax.disabled = kmax<=0; document.getElementById('costMax-${a.key}').textContent = kmax>0?'x${kmax} = R$ ${fmt(cmax)}':"x0 = R$ 0"; }`
-- `L560: {key:"primeira_ipo", name:"Primeira IPO", desc:"Realize 1 Prestígio.", test: ()=>state.prestige.times>=1},`
-- `L600: const kmax = maxAffordable(key, state.money); k = Math.min(k, kmax); if(k<=0) return;`
-- `L604: if(!state.ui.reduced) particleBurst(BASE_W/2, BASE_H/2, 10+Math.min(50,k*2), "#73ffa5");`
-- `L605: if(!state.ui.reduced) beep(480+Math.min(1200, k*15), 0.05, "square", 0.08);`
-- `L627: function calcRepGain(money){ const base = money/1e6; const rep = Math.cbrt(base) * 0.9; return Math.max(0, rep); }`
-- `L632: state.prestige.rep += gain; state.prestige.times += 1;`
+- `L566: const qs=new URLSearchParams(location.search);if(qs.get('preview')==='1'||qs.has('preview'))return;`
+- `L576: window.setTimeout=(fn,ms,...args)=>{if(typeof fn!=='function')return nativeSetTimeout(fn,ms,...args);const run=()=>{if(paused)return nativeSetTimeout(run,50);fn(...args)};return nativeSetTimeout(run,ms)};`
+- `L701: const dpr=Math.max(1,window.devicePixelRatio||1);`
+- `L707: const cssW=Math.max(1,r.width-inset),cssH=Math.max(1,r.height-insetY);`
+- `L709: const integerScale=Math.max(1,Math.floor(Math.min(cssW/BASE_W,cssH/BASE_H)*dpr));`
+- `L714: canvas.style.width=Math.max(1,Math.floor(BASE_W*fit))+"px";`
+- `L715: canvas.style.height=Math.max(1,Math.floor(BASE_H*fit))+"px";`
+- `L728: if(n<1e3) return (neg?"-":"")+n.toLocaleString("pt-BR",{maximumFractionDigits:2});`
+- `L731: return (neg?"-":"")+n.toLocaleString("pt-BR",{maximumFractionDigits:2})+(u>=0?units[u]:"");`
+- `L742: prestige: { rep:0, mult:1.00, times:0 },`
+- `L757: const IPO_THRESHOLD = 1e9;`
+- `L827: const elapsed = Math.min(OFFLINE_CAP_HRS*3600, Math.max(0, (Date.now()- (state.lastSave||Date.now()))/1000));`
+- `L839: function getIPS(){ return getIPSBase() * state.ipsMult * state.prestige.mult * (state.market?.multIPS||1); }`
+- `L840: function getClickValue(){ return state.click * state.prestige.mult * (state.market?.multClick||1); }`
+- `L855: return Math.max(0, Math.floor(Math.log(numerator)/Math.log(r)));`
+- `L879: index=Math.max(0,Math.min(terminalPanels.length-1,Number(index)||0));`
+- `L893: if(event.key==="ArrowLeft")next=(index-1+terminalTabs.length)%terminalTabs.length;`
+- `L894: if(event.key==="ArrowRight")next=(index+1)%terminalTabs.length;`
+- `L896: if(event.key==="End")next=terminalTabs.length-1;`
+- `L900: activateTerminalPanel(0);`
+- `L912: soundTgl.addEventListener("change", (e)=>{ state.sound = e.target.checked; if(state.sound) beep(1200,0.05,"square",0.08); save(); });`
+- `L947: prestigeBadge.textContent= (em?"🌟 ":"") + 'Reputação x${state.prestige.mult.toFixed(2)}';`
+- `L953: prestigeInfo.textContent = 'A cada IPO: converta patrimônio em Reputação permanente. Ganho atual: +${nextRep.toFixed(2)} Rep. (libera em R$ ${fmt(IPO_THRESHOLD)})';`
+- `L977: <button class="btn buy" id="buyMax-${a.key}">Máx<br><small id="costMax-${a.key}">R$ 0</small></button>`
+- `L984: const k = maxAffordable(a.key, state.money); if(k>0) buyAsset(a.key, k);`
+- `L1001: if(btnMax){ btnMax.disabled = kmax<=0; document.getElementById('costMax-${a.key}').textContent = kmax>0?'x${kmax} = R$ ${fmt(cmax)}':"x0 = R$ 0"; }`
+- `L1046: {key:"primeira_ipo", name:"Primeira IPO", desc:"Realize 1 Prestígio.", test: ()=>state.prestige.times>=1},`
+- `L1086: const kmax = maxAffordable(key, state.money); k = Math.min(k, kmax); if(k<=0) return;`
+
+### `iron_delta.html`
+**Control flow signals**
+- `L62: let gameState = 'menu';`
+- `L117: $('#modal').addEventListener('click', (e) => { const target = e.target; if (target === $('#modal') || target.closest('.close'))`
+- `L156: gameState = state;`
+- `L161: if (state === 'playing') {`
+- `L166: else if (state === 'menu') {`
+- `L172: else if (state === 'paused') {`
+- `L177: else if (state === 'photo') {`
+- `L182: else if (state === 'gameover') {`
+- `L203: if (state === 'gameover' && stats) {`
+- `L212: function startGame(daily = false, seedOverride = null) {`
+- `L224: function resumeCheckpoint() {`
+- `L242: function renderGameOver() {`
+**Gameplay tuning signals**
+- `L64: let lastScore = 0;`
+- `L69: const STATS = 'ppg_minigames_stats_v1', PREF = 'ppg_platform_prefs_v2', REC = 'ppg_records_v2_' + CFG.id;`
+- `L97: const gap = s.lastDay ? Math.round((new Date(day + 'T12:00:00').getTime() - new Date(s.lastDay + 'T12:00:00').getTime()) / 86400000) : 99;`
+- `L98: s.currentStreak = gap === 1 ? (s.currentStreak || 0) + 1 : 1;`
+- `L99: s.longestStreak = Math.max(s.longestStreak || 0, s.currentStreak);`
+- `L106: setInterval(() => { const now = performance.now(), db = read(STATS, {}), x = db[CFG.id] || s; x.totalSeconds = (x.totalSeconds || 0) + (now - last) / 1000; x.lastPlayed = Date.now(); last = now; db[CFG.id] = x; write(STATS, db); }, 5000);`
+- `L122: openModal('<button class="close">✕</button><h2>🏆 Placares locais</h2><div class="records">${r.length ? r.map((x, i) => '<div class="rec"><b>${i + 1}</b><span>${x.mode}<small>${new Date(x.when).toLocaleDateString()}</small></span><strong>${String(x.score).padStart(6, '0')}</strong></div>').join('') : '<p>Nenhuma missão registrada ainda.</p>'}</div>');`
+- `L143: const TOUCH_UI = matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints > 0;`
+- `L206: rec.push({ score: score || 0, mode: '${engine.isDaily ? 'daily/' : ''}${difficulty}/${damageMode}', when: Date.now() });`
+- `L244: $('#finalScore').textContent = String(lastScore).padStart(6, '0');`
+- `L247: const delta = Math.max(0, (target || 0) - lastScore);`
+- `L248: $('#runHint').innerHTML = newRecord ? '<b>Rota dominada.</b> Agora tente consolidar o recorde.' : (delta > 0 ? 'Faltaram <b>${delta.toLocaleString()}</b> pontos para o recorde. Repetir a mesma rota ajuda a aprender os gargalos.' : 'Repita a rota para dominar o padrão ou gere uma nova missão.');`
+- `L369: if (this.engine.isExploding || this.engine.invulnTimer > 0)`
+- `L371: this.engine.directorScore = Math.max(-10, this.engine.directorScore - 2);`
+- `L374: if (this.engine.shieldTimer > 0) {`
+- `L375: this.engine.shieldTimer = 0;`
+- `L376: this.engine.invulnTimer = 1.0;`
+- `L382: this.engine.combo = 0;`
+- `L383: this.engine.comboMultiplier = 1;`
+- `L389: if (this.engine.hp <= 0) {`
+- `L393: this.engine.invulnTimer = 1.5;`
+- `L401: this.engine.explosionTimer = 1.5; // duration of slow-mo death`
+- `L412: life: 0,`
+- `L413: maxLife: 0.5 + Math.random(),`
+- `L424: this.musicTempo = 2; // Hz`
+- `L454: this.musicTimerId = window.setTimeout(this.scheduler, 25);`
+- `L471: getSfxVolume() { return (this.engine.settings.sfxVolume / 100) * (1 + Math.min(10, this.engine.combo) * 0.04); }`
+- `L475: const length = Math.max(1, Math.floor(this.ctx.sampleRate * seconds));`
+
+### `iron_delta_25d.html`
+**Control flow signals**
+- `L184: let gameState = 'menu';`
+- `L217: if (this.ctx.state === 'suspended') this.ctx.resume();`
+- `L245: splash?.addEventListener('pointerdown', skipSplash, {passive:true});`
+- `L246: window.addEventListener('keydown', skipSplash);`
+- `L251: document.addEventListener('pointerdown', (e) => {`
+- `L256: document.addEventListener('pointerover', (e) => {`
+- `L296: $('#modal').addEventListener('click', (e) => { const target = e.target; if (target === $('#modal') || target.closest('.close'))`
+- `L335: gameState = state;`
+- `L340: if (state === 'playing') {`
+- `L345: else if (state === 'menu') {`
+- `L351: else if (state === 'paused') {`
+- `L356: else if (state === 'photo') {`
+**Gameplay tuning signals**
+- `L173: desc: 'Arcade aéreo 2.5D sobre rios procedurais, com perspectiva pseudo-3D, relevo, sombras dinâmicas, combustível, pontes, biomas, chefes e combate de alta velocidade.',`
+- `L186: let lastScore = 0;`
+- `L191: const STATS = 'ppg_minigames_stats_v1', PREF = 'ppg_platform_prefs_v2', REC = 'ppg_records_v2_' + CFG.id;`
+- `L214: this.comp.threshold.value = -16; this.comp.knee.value = 12; this.comp.ratio.value = 4; this.comp.attack.value = 0.004; this.comp.release.value = 0.11;`
+- `L220: tone(f0, f1, dur = .055, level = .12, type = 'triangle') {`
+- `L223: o.type = type; o.frequency.setValueAtTime(Math.max(30,f0), now); o.frequency.exponentialRampToValueAtTime(Math.max(30,f1), now + dur);`
+- `L224: g.gain.setValueAtTime(level, now); g.gain.exponentialRampToValueAtTime(.0001, now + dur);`
+- `L276: const gap = s.lastDay ? Math.round((new Date(day + 'T12:00:00').getTime() - new Date(s.lastDay + 'T12:00:00').getTime()) / 86400000) : 99;`
+- `L277: s.currentStreak = gap === 1 ? (s.currentStreak || 0) + 1 : 1;`
+- `L278: s.longestStreak = Math.max(s.longestStreak || 0, s.currentStreak);`
+- `L285: setInterval(() => { const now = performance.now(), db = read(STATS, {}), x = db[CFG.id] || s; x.totalSeconds = (x.totalSeconds || 0) + (now - last) / 1000; x.lastPlayed = Date.now(); last = now; db[CFG.id] = x; write(STATS, db); }, 5000);`
+- `L301: openModal('<button class="close">✕</button><h2>🏆 Placares locais</h2><div class="records">${r.length ? r.map((x, i) => '<div class="rec"><b>${i + 1}</b><span>${x.mode}<small>${new Date(x.when).toLocaleDateString()}</small></span><strong>${String(x.score).padStart(6, '0')}</strong></div>').join('') : '<p>Nenhuma missão registrada ainda.</p>'}</div>');`
+- `L322: const TOUCH_UI = matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints > 0;`
+- `L385: rec.push({ score: score || 0, mode: '${engine.isDaily ? 'daily/' : ''}${difficulty}/${damageMode}', when: Date.now() });`
+- `L423: $('#finalScore').textContent = String(lastScore).padStart(6, '0');`
+- `L426: const delta = Math.max(0, (target || 0) - lastScore);`
+- `L427: $('#runHint').innerHTML = newRecord ? '<b>Rota dominada.</b> Agora tente consolidar o recorde.' : (delta > 0 ? 'Faltaram <b>${delta.toLocaleString()}</b> pontos para o recorde. Repetir a mesma rota ajuda a aprender os gargalos.' : 'Repita a rota para dominar o padrão ou gere uma nova missão.');`
+- `L543: difficulty: Object.freeze({ easy: 0.82, normal: 1.0, hard: 1.40 }),`
+- `L545: maxDifficultyMultiplier: 3.35,`
+- `L546: spawnDistanceBase: 420,`
+- `L548: fuelBoostDrain: 5.4,`
+- `L550: comboWindow: 2.35,`
+- `L551: maxComboMultiplier: 5,`
+- `L555: classic: Object.freeze({ max: 90, damageScale: 1.08, regenDelay: 5.8, regenRate: 5.4 }),`
+- `L556: modern: Object.freeze({ max: 110, damageScale: 0.94, regenDelay: 4.8, regenRate: 6.8 })`
+- `L558: damage: Object.freeze({ light: 12, normalImpact: 20, heavyImpact: 34, critical: 54 }),`
+- `L563: minForwardSpeed: 72, maxForwardSpeed: 292,`
+- `L564: lateralAccel: 1700, lateralAccelFrozen: 1080,`
 
 ### `jogo_da_forca.html`
 **Control flow signals**
@@ -473,6 +906,39 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 - `L79: function flameCell(x,y){if(!map[y]||map[y][x]==='wall')return false;flames.push({x,y,timer:24});if(map[y][x]==='block'){map[y][x]='empty';score+=15;return false}const chained=bombs.find(b=>b.x===x&&b.y===y&&b.timer>2);if(chained)chained.timer=1;return true}`
 - `L81: function movePlayer(dx,dy){if(gameOver||transitionFrames||window.__PPG_PAUSED__)return;const nx=player.x+dx,ny=player.y+dy;if(dx||dy){if(canWalk(nx,ny)){player.x=nx;player.y=ny}else sfx(170,.02)}}`
 
+### `pixel_joust.html`
+**Control flow signals**
+- `L60: function portalPauseTime(){if(!portalSegmentStart)return;portalCommitActiveTime();portalSegmentStart=0}`
+- `L61: function portalResumeTime(){if(!PREVIEW&&portalSessionActive&&state==='playing'&&!paused&&!portalSegmentStart)portalSegmentStart=performance.now()}`
+- `L72: let state='menu',paused=false,last=0,simTime=0,slow=1,messageUntil=0,messageText='',messageSub='',shakeTimer=0,flash=0;`
+- `L137: function beginSudden(){sudden=true;suddenCount++;pass++;postT=-999;P.balance=clamp(P.balance+18,1,100);E.balance=clamp(E.balance+18,1,100);showMsg(T[lang].draw,'',1.3);setTimeout(()=>{if(state==='playing')beginPass()},750)}`
+- `L180: pointerButtons.forEach(b=>{let code=b.dataset.key;const on=e=>{e.preventDefault();keys[code]=true;b.classList.add('on')},off=e=>{e.preventDefault();keys[code]=false;b.classList.remove('on')};b.addEventListener('pointerdown',on);b.addEventListener('pointerup',off);b.addEventListener('pointercancel',off);b.addEventListener('pointerleave',off)});`
+- `L181: function togglePause(){paused=!paused;if(paused)portalPauseTime();else portalResumeTime();sfx('ui')}`
+**Gameplay tuning signals**
+- `L52: const QS=new URLSearchParams(location.search),PREVIEW=QS.get('preview')==='1',EMBEDDED=QS.get('embedded')==='1';`
+- `L53: const PORTAL_STATS_KEY='ppg_minigames_stats_v1',GAME_ID='pixel_joust';`
+- `L59: function portalCommitActiveTime(){if(PREVIEW||!portalSegmentStart)return;const all=portalRead(),st=all[GAME_ID]||{};st.totalSeconds=(st.totalSeconds||0)+Math.max(0,(performance.now()-portalSegmentStart)/1000);st.lastPlayed=Date.now();all[GAME_ID]=st;portalWrite(all);portalSegmentStart=performance.now()}`
+- `L64: window.addEventListener('pagehide',portalPauseTime);setInterval(()=>{if(portalSegmentStart)portalCommitActiveTime()},30000);`
+- `L72: let state='menu',paused=false,last=0,simTime=0,slow=1,messageUntil=0,messageText='',messageSub='',shakeTimer=0,flash=0;`
+- `L74: let pass=1,maxPasses=5,sudden=false,suddenCount=0,runT=0,impactDone=false,postT=0,scoreP=0,scoreE=0,judgeP=0,judgeE=0,totalHits=0,totalAttacks=0,breaks=0;`
+- `L76: const makeFighter=(player)=>({player,x:player?125:1075,y:515,aim:.48,aimVis:.48,shield:'high',couched:false,couchT:0,power:0,balance:100,lanceIntegrity:100,broken:false,recoil:0,fall:0,fallRot:0,hitFlash:0,scoreFlash:0,weaponDir:null,lastWeaponDir:null,aiTarget:.34,aiGuard:'high',aiThink:0,aiCommit:0,aiFeintDone:false});`
+- `L80: let AC=null,master=null,musicGain=null,sfxGain=null,muted=false,musicTimer=0,gallopTick=0;`
+- `L81: function audioInit(){if(AC)return; AC=new (window.AudioContext||window.webkitAudioContext)();master=AC.createGain();musicGain=AC.createGain();sfxGain=AC.createGain();master.gain.value=.7;musicGain.gain.value=.18;sfxGain.gain.value=.55;musicGain.connect(master);sfxGain.connect(master);master.connect(AC.destination)}`
+- `L85: function musicStep(dt){if(!AC||muted||state!=='playing'||paused)return;musicTimer-=dt;if(musicTimer<=0){musicTimer=.32;let seq=[110,147,165,147,123,147,196,165],i=Math.floor(simTime/.32)%seq.length;tone(seq[i],.22,'triangle',.035,0,musicGain);if(i%2===0)tone(seq[i]*2,.07,'square',.018,.04,musicGain)}}`
+- `L99: let target=dir==='high'?.30:.69;`
+- `L108: else{P.couched=false;P.weaponDir=null;P.couchT=Math.max(0,P.couchT-dt*.62);P.power=clamp(P.couchT/1.12,0,1)}`
+- `L114: if(!E.couched){let playerGuard=P.shield;E.aiTarget=(playerGuard==='high'?.68:.31)+rnd(-.045,.045)*(1-d.skill)}}`
+- `L115: if(runT>E.aiCommit&&!E.couched){E.couched=true;E.weaponDir=E.aiTarget<.49?'high':'low';E.lastWeaponDir=E.weaponDir;E.aim=E.aiTarget}`
+- `L117: if(!E.aiFeintDone&&E.couched&&Math.random()<d.feint*dt*1.35&&dist<430&&dist>245){E.aiTarget=E.aiTarget<.49?.69:.30;E.weaponDir=E.aiTarget<.49?'high':'low';E.aim=E.aiTarget;E.couchT*=.56;E.aiFeintDone=true}`
+- `L118: E.aim=lerp(E.aim,E.aiTarget,clamp(dt*(E.couched?3.4:2.5),0,1));let gallop=Math.sin(runT*27+1.7)*(.012*d.wobble*(1-E.power*.5));E.aimVis=clamp(lerp(E.aimVis,E.aim,clamp(dt*4.6,0,1))+gallop*dt*5,.23,.76);E.shield=E.aiGuard}`
+- `L119: function updateRun(dt){let d=DIF[difficulty];runT+=dt;handlePlayer(dt);handleAI(dt);let p=clamp(runT/d.run,0,1),speed=lerp(125,270,p*p);P.x+=speed*dt;E.x-=speed*dt;crowdPulse+=dt*speed*.02;musicStep(dt);gallopSound(dt);if(E.x-P.x<=158&&!impactDone)resolveImpact();if(runT>d.run+1&&!impactDone)resolveImpact()}`
+- `L127: let c=contacts[0],pts=0,bal=0,broke=false,label='hit';if(c.type==='shield'){let y=seg.y1+(seg.y2-seg.y1)*c.t,edge=Math.abs(y-m.shield.cy);if(edge>23){label='glance';pts=1;bal=5+power*10}else{label='block';bal=4+power*12}if(power>.92&&quality>.82&&Math.random()<.12){broke=true;bal+=8}}`
+- `L132: showMsg(label,sub,1.25);if(pr.broke||er.broke)sfx('break');else if(pr.label==='block'||pr.label==='glance'||er.label==='block'||er.label==='glance')sfx('block');else if(pr.label==='miss'&&er.label==='miss')sfx('swish');else sfx('hit');sfx('cheer');updateHUD();postT=0}`
+- `L134: if(sudden){if(scoreP!==scoreE){endGame(scoreP>scoreE);return}if(suddenCount>=3){if(Math.abs(P.balance-E.balance)>.5)endGame(P.balance>E.balance);else endGame(judgeP>=judgeE);return}beginSudden();return}`
+- `L139: function spawnImpact(x,y,n,big){for(let i=0;i<n;i++){let a=rnd(0,Math.PI*2),sp=rnd(big?100:70,big?420:260);particles.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-rnd(20,160),g:420,life:rnd(.35,.9),size:rnd(2,big?10:7),kind:i%4===0?'wood':i%5===0?'metal':'spark',rot:rnd(0,6)})}}`
+- `L140: function updateParticles(dt){for(let p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=p.g*dt;p.life-=dt;p.rot+=dt*8}particles=particles.filter(p=>p.life>0);for(let q of confetti){q.x+=q.vx*dt;q.y+=q.vy*dt;q.vy+=70*dt;q.r+=dt*4;q.life-=dt}confetti=confetti.filter(q=>q.life>0&&q.y<H+30)}`
+- `L183: setDiff(difficulty);setLang();if(PREVIEW){muted=true;if(master)master.gain.value=0;setLang();setTimeout(startGame,50)}`
+
 ### `pong.html`
 **Control flow signals**
 - `L43: let state='menu',last=performance.now(),elapsed=0,serveTimer=.7,mode='ai',difficulty=1,seriesIndex=0,chaos=false,sudden=false,goalPauseTimer=0,goalPending=null;`
@@ -494,102 +960,265 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 - `L69: function mult(side){return Math.min(5,1+Math.floor(Math.max(0,combo[side]-1)/2)*.5)}function score(side,pts,why=''){const m=fx[side].glass>0?2:1;tech[side]+=Math.round(pts*m);if(why&&pts>=150)announce('${side==='p1'?'P1':'P2'} +${Math.round(pts*m)}',why,side==='p1'?'#63edff':'#ffd34d',.7)}`
 - `L81: function reflectBounds(b){const top=arenaTop()+b.r,bot=arenaBottom()-b.r;if(b.y<top&&b.vy<0){b.y=top;b.vy*=-1;osc(150+clamp((b.base-BASE)/(MAX-BASE),0,1)*280,.035,'triangle',.07)}if(b.y>bot&&b.vy>0){b.y=bot;b.vy*=-1;osc(150+clamp((b.base-BASE)/(MAX-BASE),0,1)*280,.035,'triangle',.07)}}`
 
+### `psycho_worms.html`
+**Control flow signals**
+- `L9677: input.addEventListener("keydown", (e) => {`
+- `L10290: function startRun() {`
+- `L11349: function resetGrowth(s) {`
+- `L11795: function resetNameBag() {`
+- `L11916: function resetNames() {`
+- `L12439: function resetReplay() {`
+- `L12594: const state = {`
+- `L12756: function startStage(n, score) {`
+- `L13808: function startBanquet() {`
+- `L14343: function showStartupSplash(returning = false) {`
+- `L14437: el.addEventListener("click", (e) => {`
+- `L14532: function resumeGameplay() {`
+**Gameplay tuning signals**
+- `L9341: MINIMAP_W = 176,`
+- `L9342: MINIMAP_H = 110,`
+- `L9385: let saveTimer = 0;`
+- `L9388: if (!saveTimer) saveTimer = setTimeout(flushSaves, 500);`
+- `L9392: saveTimer = 0;`
+- `L9402: // v1.0.0: RNG decorativo independente de spawns, roubo, IA, drop e economia.`
+- `L9411: // Psycho Worms v1.0.2: velocidade neutra igual para jogador, bots, elos e chefes.`
+- `L9412: const NORMAL_SPEED = 142,`
+- `L9414: MAX_SPEED_DECAY = 0.15;`
+- `L9416: return Math.max(0, Math.log10(Math.max(10, Number.isFinite(score) ? score : 10) / 10));`
+- `L9421: (1 - Math.min(MAX_SPEED_DECAY, metamorphosisProgress(score) * METAMORPHOSIS_SLOWDOWN))`
+- `L9426: maxBots: 15,`
+- `L9427: maxLinks: 2,`
+- `L9436: return score <= 200 ? 1 : score <= 1000 ? 0.9 : score <= 5000 ? 0.8 : 0.75;`
+- `L9439: return Math.max(50, Math.floor(score * 0.03));`
+- `L9563: bestCombo: 0,`
+- `L9564: bestScore: 96,`
+- `L9620: playerProfile.counts[sanitizeName(k)] = Math.max(1, Math.floor(v));`
+- `L9661: enemyNames[0] = currentPlayerName;`
+- `L9771: task: "Alcance um combo de 4 roubos",`
+- `L9781: task: "Alcance 1.000 pontos",`
+- `L9846: task: "3 fichas sazonais · " + x.window,`
+- `L9855: score: 96,`
+- `L9868: if (Number.isSafeInteger(p.score) && p.score >= 17) journey.score = p.score;`
+- `L9888: return { level: n, xp: left, next: 100 + (n - 1) * 40 };`
+- `L9895: unlockToasts.push({ text: "⭐ Jornada nível " + journeyLevel().level, until: clock + 5 });`
+- `L9921: { metric: "seconds", goal: 120, label: "Jogue 2 minutos (tempo ativo)" },`
+- `L9922: { metric: "combo", goal: 3, label: "Alcance combo de 3 roubos" },`
+
 ### `reef_runner.html`
 **Control flow signals**
-- No compact control-flow signal detected.
+- `L107: modal.addEventListener('click',e=>{if(e.target===modal||e.target.closest('.close'))closeModal()});`
+- `L137: function unlockAudio(){if(PREVIEW)return;initAudio();if(AC.state==='suspended')AC.resume()}`
+- `L169: function startMusic(){`
+- `L192: addEventListener('pointerdown',unlockAudio,{once:true});`
+- `L193: addEventListener('keydown',unlockAudio,{once:true});`
+- `L307: function reset(){`
+- `L320: function start(){`
+- `L361: function restartNoImpulse(){`
+- `L372: addEventListener('keydown',e=>{`
+- `L380: canvas.addEventListener('pointerdown',e=>{e.preventDefault();impulse()});`
 **Gameplay tuning signals**
-- `L34: let frog={},obstacles=[],particles=[],fireflies=[],score=0,running=false,startAt=0,last=performance.now(),spawnDist=0,shake=0,flash=0,demo=PREVIEW,waterT=0;function fmt(s){s=Math.max(0,Math.floor(s||0));return '${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}'}`
-- `L37: function addObstacle(){let m=MODES[diffEl.value],margin=88,floor=632,level=Math.min(1,score/26),center=margin+Math.random()*(floor-margin*2),gap=Math.max(132,m.gap-level*34+Math.sin(score*.55)*7);center=Math.max(135,Math.min(floor-135,center));obstacles.push({x:W+60,w:76,top:center-gap/2,bottom:center+gap/2,passed:false,seed:Math.random()*10,level});}`
-- `L38: function burst(x,y,color,n=12){for(let i=0;i<n;i++){let a=Math.random()*Math.PI*2,sp=25+Math.random()*95;particles.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:.35+Math.random()*.55,size:1.5+Math.random()*4,color})}}`
-- `L92: for(let i=particles.length-1;i>=0;i--){let p=particles[i];p.life-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=55*dt;ctx.globalAlpha=Math.max(0,p.life*1.7);ctx.fillStyle=p.color;ctx.shadowColor=p.color;ctx.shadowBlur=p.size>2?6:0;ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,7);ctx.fill();if(p.life<=0)particles.splice(i,1)}ctx.shadowBlur=0;ctx.globalAlpha=1`
-- `L95: function draw(dt){waterT+=dt;ctx.save();if(shake>0)ctx.translate((Math.random()-.5)*shake,(Math.random()-.5)*shake);sky();effects(dt);for(let o of obstacles)treeObstacle(o);lake(waterT);frogDraw();if(flash>0){ctx.fillStyle='rgba(210,245,255,${flash*.16})';ctx.fillRect(0,0,W,H)}ctx.restore();shake=Math.max(0,shake-dt*24);flash=Math.max(0,flash-dt*2.8)}`
-- `L96: function frame(now){let dt=Math.min(.035,(now-last)/1000||0);last=now;update(dt);draw(dt);requestAnimationFrame(frame)}reset();requestAnimationFrame(frame);if(PREVIEW)setTimeout(start,60);`
+- `L58: const STATS='ppg_minigames_stats_v1';`
+- `L80: const gap=s.lastDay?Math.round((new Date(day+'T12:00:00')-new Date(s.lastDay+'T12:00:00'))/86400000):99;`
+- `L81: s.currentStreak=gap===1?(s.currentStreak||0)+1:1;`
+- `L82: s.longestStreak=Math.max(s.longestStreak||0,s.currentStreak);`
+- `L90: const delta=Math.min(6,(now-statsClock)/1000);`
+- `L122: let AC=null,master=null,sfxBus=null,musicBus=null,musicTimer=null,beat=0;`
+- `L143: o.frequency.setValueAtTime(Math.max(20,f),t);`
+- `L144: o.frequency.exponentialRampToValueAtTime(Math.max(20,end),t+d);`
+- `L145: g.gain.setValueAtTime(Math.max(.0001,v),t);`
+- `L161: else if(k==='score'){tone(590,.08,'triangle',.075);tone(830,.10,'sine',.055,.055)}`
+- `L177: const tension=Math.min(1,score/32);`
+- `L188: master.gain.setTargetAtTime(prefs.sound?0.88:0,AC.currentTime,.025);`
+- `L197: s=Math.max(0,Math.floor(s||0));`
+- `L233: pond:{gravity:885,jump:-326,speed:102,gap:224,space:274,drift:86},`
+- `L234: marsh:{gravity:945,jump:-338,speed:115,gap:208,space:254,drift:96},`
+- `L235: storm:{gravity:1015,jump:-350,speed:128,gap:194,space:238,drift:106}`
+- `L240: let score=0,running=false,startAt=0,last=performance.now(),spawnDist=0,shake=0,flash=0,waterT=0;`
+- `L241: let demo=PREVIEW,runMode='marsh',runTime=0,gameOverTimer=0,lastGapCenter=330;`
+- `L253: quality:'high',qualityLevel:2,frameEMA:16.7,qualityCooldown:0,`
+- `L254: speeds:{abyss:.065,far:.15,mid:.34,play:1,near:1.27,front:1.62},`
+- `L267: s:minS+r()*(maxS-minS), seed:r()*1000, hue:r(), width:70+r()*105`
+- `L274: phase:r()*6.283,swim:4+r()*11,kind:r()<.10?'jelly':'fish',flip:r()<.28?-1:1,depth,hue:r()`
+- `L277: this.frontPlants=Array.from({length:12},(_,i)=>({x:(i+r()*.7)*(980/12),h:24+r()*58,w:5+r()*10,phase:r()*6.283,lean:(r()-.5)*14}));`
+- `L278: this.frontBubbles=Array.from({length:9},()=>({x:r()*760,y:120+r()*560,r:3+r()*7,phase:r()*6.283,spd:7+r()*15}));`
+- `L280: step(dt,worldSpeed){if(dt>0&&isFinite(worldSpeed))this.scroll+=worldSpeed*dt},`
+- `L284: this.qualityCooldown=Math.max(0,this.qualityCooldown-ms);`
+- `L285: if(this.qualityCooldown>0)return;`
+- `L287: if(this.frameEMA>29)this.qualityLevel=0;`
+
+### `rift_run.html`
+**Control flow signals**
+- `L564: let gameState = 'PLAYING'; // PLAYING | DYING | DESTROYED | BREACHED | VICTORY`
+- `L676: if (audioContext.state === 'suspended') {`
+- `L687: if (isChargingShot && player.alive && gameState === 'PLAYING') {`
+- `L856: const hz = (42 + logNorm * 44 + stutter) * (gameState === 'DYING' ? 0.6 : 1.0);`
+- `L857: const active = soundEnabled && (gameState === 'PLAYING' || gameState === 'DYING') && player.alive;`
+- `L1156: function portalStartRun() {`
+- `L1183: function portalPauseTime() {`
+- `L1188: function portalResumeTime() {`
+- `L1189: if (!PREVIEW && !paused && (gameState === 'PLAYING' || gameState === 'DYING') && !portalSegmentStart) portalSegmentStart = performance.now();`
+- `L1253: function setPaused(next) {`
+- `L1255: if (paused === next || (!player.alive && gameState === 'DESTROYED')) return;`
+- `L1584: function resetEnemyShip(ship, slot = 0, forceFar = false) {`
+**Gameplay tuning signals**
+- `L229: const PREVIEW = new URLSearchParams(location.search).get('preview') === '1';`
+- `L232: const PORTAL_STATS_KEY = 'ppg_minigames_stats_v1';`
+- `L270: const SPEED_TIERS = [900, 1250, 1650, 2100, 2650, 3250, 3950];`
+- `L271: const MIN_CRUISE_SPEED = SPEED_TIERS[0];`
+- `L272: const MAX_CRUISE_SPEED = SPEED_TIERS[SPEED_TIERS.length - 1];`
+- `L273: let cruiseSpeed = SPEED_TIERS[3];`
+- `L284: ghostShield: 100, // Lagging Ghost Health Bar`
+- `L286: deathTimer: 0,`
+- `L287: deathMaxTimer: 2.8,`
+- `L302: const MAX_VISIBLE_THREAT_Z = 14500;`
+- `L303: const AUTO_AIM_MIN_Z = 0.5;`
+- `L309: const AUTO_AIM_CONE_DIST_THRESHOLD = 0.45; // Max normalized offset from flight lead`
+- `L312: const MIN_CHARGE_TIME = 0.05;`
+- `L315: let shotChargeTimer = 0;`
+- `L317: let laserChargeLevel = 1; // 1 (Tap), 2 (Medium), 3 (Overcharge)`
+- `L323: const DAMAGE_TRAIL_PARTICLE_COUNT = 240;`
+- `L324: const ENEMY_BOLT_COUNT = 72;`
+- `L325: const ENEMY_BOLT_HIT_Z = 12;`
+- `L326: const ENEMY_BOLT_DESPAWN_Z = -220;`
+- `L330: let combatShieldTimer = 0;`
+- `L331: let combatShieldRechargeTimer = 0;`
+- `L334: let fireCooldownTimer = 0;`
+- `L336: let damageCooldown = 0;`
+- `L338: let damageVignette = 0;`
+- `L339: let damageShake = 0;`
+- `L340: let damageEmissionAccumulator = 0;`
+- `L341: let damageAlarmTimer = 0;`
+- `L342: let damageAlarmVisualPulse = 0;`
 
 ### `salve_os_gatinhos.html`
 **Control flow signals**
-- `L51: let state = 'menu', score = 0, lives = 3, combo = 1, best = 0, elapsed = 0;`
-- `L90: if (ac.state === 'suspended') ac.resume();`
-- `L140: function startBGM() {`
-- `L146: if (state === 'play' && !muted) {`
-- `L171: function reset() {`
-- `L187: state = 'play';`
-- `L200: function gameOver() {`
-- `L201: state = 'over';`
-- `L757: el.addEventListener('pointerdown', on);`
-- `L758: el.addEventListener('pointerup', off);`
-- `L759: el.addEventListener('pointercancel', off);`
-- `L760: el.addEventListener('pointerleave', off);`
+- `L115: let state = 'menu';`
+- `L324: if (ac.state === 'suspended') ac.resume().catch(() => {});`
+- `L406: function startBGM() {`
+- `L458: function reset() {`
+- `L489: state = 'play';`
+- `L512: function gameOver() {`
+- `L514: state = 'over';`
+- `L657: function resetInput() {`
+- `L672: const cameraIntent = state === 'play' ? (deadZoneDelta * .014 + player.vx * .0058) : 0;`
+- `L1548: canvas.addEventListener('pointermove',e=>{ if(e.pointerType==='mouse') setMouseTarget(e); });`
+- `L1549: canvas.addEventListener('pointerdown',e=>{ if(e.pointerType==='mouse'){ setMouseTarget(e); audioInit(); } });`
+- `L1550: canvas.addEventListener('pointerleave',e=>{ if(state!=='play') return; const r=canvas.getBoundingClientRect(); const localX=(e.clientX-r.left)*W/r.width; mouseTargetX=localX < W/2 ? -W*.35 : W*1.35; });`
 **Gameplay tuning signals**
-- `L51: let state = 'menu', score = 0, lives = 3, combo = 1, best = 0, elapsed = 0;`
-- `L52: let spawnTimer = 1.4, sceneCheckTimer = 3.0, shake = 0, flash = 0, muted = false;`
-- `L57: const player = { x: 430, y: 444, w: 106, h: 26, vx: 0, maxSpeed: 540, acc: 2900, drag: 11.5 };`
-- `L81: let ac = null, masterGain = null, bgmTimer = null, bgmStep = 0;`
-- `L102: osc.frequency.exponentialRampToValueAtTime(Math.max(20, freq + slide), t + dur);`
-- `L120: const baseFreq = 340 + Math.min(param, 10) * 45;`
-- `L162: { name: 'orange', color: '#f69d3b', inner: '#ffd383', points: 100 },`
-- `L172: score = 0;`
-- `L173: lives = 3;`
-- `L174: combo = 1;`
-- `L176: spawnTimer = 1.6;`
-- `L177: sceneCheckTimer = 2.0;`
-- `L194: ui.score.textContent = String(score).padStart(6, '0');`
-- `L196: ui.combo.style.transform = combo > 1 ? 'scale(1.15)' : 'scale(1)';`
-- `L197: ui.lives.textContent = '♥ '.repeat(Math.max(0, lives)).trim() || 'SEM VIDAS';`
-- `L211: const difficulty = Math.min(1, elapsed / 130);`
-- `L212: let availableWindows = windows.filter(w => w.f < 3 && !w.fire);`
-- `L217: availableWindows = availableWindows.filter(w => Math.abs(w.x - lastCat.x) < 420);`
-- `L218: if (availableWindows.length === 0) availableWindows = windows.filter(w => w.f < 3 && !w.fire);`
-- `L221: const win = availableWindows[(Math.random() * availableWindows.length) | 0];`
-- `L222: const isGolden = Math.random() < (0.04 + difficulty * 0.05);`
-- `L228: const vx = (Math.random() - 0.5) * (20 + difficulty * 20) + centerPull * difficulty;`
-- `L260: if (sceneCheckTimer <= 0) {`
-- `L261: sceneCheckTimer = 4.5 + Math.random() * 4.0; // Checagem espaçada`
-- `L266: const candidates = windows.filter(w => w.lit && !w.fire && !w.scene && w.f > 0);`
-- `L280: function addBurst(x, y, color, count = 10, speed = 80) {`
-- `L283: const s = Math.random() * speed + 20;`
-- `L288: life: 0.35 + Math.random() * 0.4,`
+- `L61: maxLives: 3,`
+- `L62: maxCombo: 15,`
+- `L63: difficultySeconds: 150,`
+- `L64: difficultyGrace: 9,`
+- `L67: maxParticles: 500,`
+- `L68: maxSmoke: 94,`
+- `L69: maxCatFallSpeed: 430,`
+- `L70: maxCatSideSpeed: 132,`
+- `L71: cameraMaxOffset: 10,`
+- `L72: qualityTargetMs: 18.8`
+- `L100: bestScore: 0, bestRescues: 0, bestCombo: 1, bestPerfect: 0, plays: 0,`
+- `L101: coins: 0, totalCoins: 0, highestLevel: 1, collectibles: [],`
+- `L102: upgrades: { width: 0, acceleration: 0, magnet: 0, insurance: 0 },`
+- `L104: steamStats: { catsSaved: 0, perfects: 0, odditiesCaught: 0, levelsReached: 1 }`
+- `L106: meta = { bestScore: 0, bestRescues: 0, bestCombo: 1, bestPerfect: 0, plays: 0,`
+- `L107: coins: 0, totalCoins: 0, highestLevel: 1, collectibles: [],`
+- `L108: upgrades: { width: 0, acceleration: 0, magnet: 0, insurance: 0 },`
+- `L110: steamStats: { catsSaved: 0, perfects: 0, odditiesCaught: 0, levelsReached: 1 }, ...meta };`
+- `L111: meta.upgrades = { width:0, acceleration:0, magnet:0, insurance:0, ...(meta.upgrades||{}) };`
+- `L113: meta.steamStats = { catsSaved:0, perfects:0, odditiesCaught:0, levelsReached:1, ...(meta.steamStats||{}) };`
+- `L116: let score = 0;`
+- `L118: let combo = 1;`
+- `L119: let maxCombo = 1;`
+- `L123: let spawnTimer = 1.5;`
+- `L124: let sceneCheckTimer = 2.8;`
+- `L129: let currentPhase = 0;`
+- `L130: let level = 1;`
+- `L131: let levelProgress = 0;`
+
+### `skate_or_die.html`
+**Control flow signals**
+- `L1050: if (this.audioCtx && this.audioCtx.state === 'running') {`
+- `L1055: if (this.audioCtx && this.audioCtx.state === 'suspended') {`
+- `L1675: document.addEventListener('keydown', this.handleKeyDown.bind(this));`
+- `L1688: button.addEventListener('touchstart', (e) => {`
+- `L1702: button.addEventListener('touchend', (e) => {`
+- `L2084: const gameState = new GameState();`
+- `L2105: document.addEventListener('keydown', this.handleNavigation.bind(this));`
+- `L2108: document.getElementById('play-button').addEventListener('click', () => controls.start());`
+- `L2110: btn.addEventListener('click', () => {`
+- `L2118: document.getElementById('restart-button').addEventListener('click', () => controls.start());`
+- `L2119: document.getElementById('back-to-menu-button').addEventListener('click', () => controls.returnToMenu());`
+- `L2122: document.getElementById('resume-button').addEventListener('click', () => controls.togglePause());`
+**Gameplay tuning signals**
+- `L955: ObstacleType[ObstacleType["ButcherKnife"] = 0] = "ButcherKnife";`
+- `L956: ObstacleType[ObstacleType["Kukri"] = 1] = "Kukri";`
+- `L957: ObstacleType[ObstacleType["TrenchKnife"] = 2] = "TrenchKnife";`
+- `L958: ObstacleType[ObstacleType["ThrowingKnife"] = 3] = "ThrowingKnife";`
+- `L959: ObstacleType[ObstacleType["Kunai"] = 4] = "Kunai";`
+- `L960: ObstacleType[ObstacleType["DaggerSwarm"] = 5] = "DaggerSwarm";`
+- `L966: PowerUpType[PowerUpType["Speed"] = 1] = "Speed";`
+- `L976: const GRAVITY = 0.8;`
+- `L979: const FAST_FALL_VELOCITY = 25;`
+- `L988: const COMBO_TIMEOUT = 180; // 3 seconds`
+- `L1013: compressor.threshold.value = -18;`
+- `L1487: this.bgmInterval = window.setTimeout(tick, stepDuration * 1000);`
+- `L1539: return savedScore ? parseInt(savedScore, 10) : 0;`
+- `L1572: totalScore: 0,`
+- `L1576: obstaclesHit: 0,`
+- `L1618: this.statsKey = 'ppg_minigames_stats_v1';`
+- `L1635: getStats() { const all = this.read(this.statsKey, {}); return all[this.gameId] || { starts: 0, totalSeconds: 0, longestStreak: 0, currentStreak: 0, lastDay: null, lastStarted: null, lastPlayed: null, bestScore: 0 }; }`
+- `L1647: st.longestStreak = Math.max(st.longestStreak || 0, st.currentStreak || 1);`
+- `L1656: markScore(score) { const st = this.getStats(); st.bestScore = Math.max(st.bestScore || 0, Math.floor(score)); st.lastPlayed = Date.now(); this.saveStats(st); }`
+- `L1659: const delta = Math.max(0, (now - this.lastTick) / 1000);`
+- `L1665: installLifecycle() { setInterval(() => this.flushTime(), 5000); addEventListener('pagehide', () => this.flushTime()); document.addEventListener('visibilitychange', () => { this.flushTime(); if (!document.hidden)`
+- `L1850: this.score = 0;`
+- `L1851: this.hiScore = 0;`
+- `L1854: this.gameSpeed = 8;`
+- `L1855: this.baseSpeed = 8;`
+- `L1856: this.speedMultiplier = 1;`
+- `L1857: this.playerSpeedModifier = 1.0;`
+- `L1860: this.invincibleTimer = 0;`
 
 ### `snowball_avalanche.html`
 **Control flow signals**
-- `L217: function resumeAudio(){let ctx=ensureAudio();if(!ctx)return Promise.resolve(null);if(ctx.state==='running')return Promise.resolve(ctx);if(audioResumePromise)return audioResumePromise;audioResumePromise=ctx.resume().catch(()=>null).then(()=>{audioResumePromise=null;return ctx.state==='running'?ctx:null});return audioResumePromise}`
-- `L219: function startCue(){if(!cfg.sound)return;duckMusic(.42,.52);tone(392,.055,'square',.055,'sfx',0);tone(523.25,.08,'square',.075,'sfx',.08);tone(659.25,.09,'square',.083,'sfx',.17);tone(783.99,.16,'square',.09,'sfx',.28);tone(130.81,.28,'triangle',.05,'sfx',.28)}`
-- `L222: function beginRunAudio(withCue=true){if(!cfg.sound)return;let token=++runAudioToken,ctx=ensureAudio();if(!ctx)return;resumeAudio().then(ok=>{if(!ok||token!==runAudioToken||state!=='play'||!cfg.sound)return;if(withCue)startCue();setTimeout(()=>{if(token===runAudioToken&&state==='play'&&cfg.sound)music()},withCue?430:0)})}`
-- `L223: function unlockAudioFromGesture(){if(!cfg.sound)return;resumeAudio().then(ok=>{if(ok&&state==='play'&&!seqTimer)music(musicKind||'normal')})}`
-- `L236: function music(kind='normal'){if(seqTimer){clearTimeout(seqTimer);seqTimer=null}let token=++musicToken;if(kind==='off'||!cfg.sound)return;musicKind=kind;musicStep=0;let ctx=ensureAudio();if(!ctx)return;if(ctx.state==='running')scheduleMusic(token);else resumeAudio().then(ok=>{if(ok&&token===musicToken&&cfg.sound&&state==='play')scheduleMusic(token)})}`
-- `L239: let input={x:0,y:1,keys:{},jump:false,trick:false,gpj:false,gpp:false},state='menu',world=[],snow=[],fx=[],trail=[],marks=[],santa=null,ufo=null,beast=null,deathCrash=null,nextSanta=210,nextUfo=95,mode='survival',time=0,dist=0,score=0,style=0,gates=0,miss=0,cam=0,shake=0,buried=0,life=100,timeLimit=60,terrainNotice=0;`
-- `L298: addEventListener('keydown',e=>{input.keys[e.code]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault();if(e.code==='Escape')pause();if(e.code==='F2'&&state==='play')reset(mode);if(e.code==='KeyH')$('#hud').classList.toggle('hidden')});addEventListener('keyup',e=>input.keys[e.code]=false);`
-- `L299: cv.addEventListener('mousemove',e=>{if(state!=='play')return;let r=cv.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*W,sy=(e.clientY-r.top)/r.height*H,m=screenToWorld(sx,sy);input.x=clamp((m.x-p.x)/92,-1,1);input.y=clamp((m.y-p.y)/115,-1,1);pointerSteerUntil=performance.now()+320});cv.oncontextmenu=e=>e.preventDefault();`
-- `L393: function pause(){if(state==='play'){state='pause';show('#pauseScreen');updateModeHud();music('off')}else if(state==='pause'){state='play';$$('.screen').forEach(x=>x.classList.add('hidden'));updateModeHud();music()}}`
-- `L394: function finish(reason='life'){if(state==='over'||state==='ending')return;fadeToGameOver(reason)}`
+- `L219: function resumeAudio(){let ctx=ensureAudio();if(!ctx)return Promise.resolve(null);if(ctx.state==='running')return Promise.resolve(ctx);if(audioResumePromise)return audioResumePromise;audioResumePromise=ctx.resume().catch(()=>null).then(()=>{audioResumePromise=null;return ctx.state==='running'?ctx:null});return audioResumePromise}`
+- `L221: function startCue(){if(!cfg.sound)return;duckMusic(.42,.52);tone(392,.055,'square',.055,'sfx',0);tone(523.25,.08,'square',.075,'sfx',.08);tone(659.25,.09,'square',.083,'sfx',.17);tone(783.99,.16,'square',.09,'sfx',.28);tone(130.81,.28,'triangle',.05,'sfx',.28)}`
+- `L224: function beginRunAudio(withCue=true){if(!cfg.sound)return;let token=++runAudioToken,ctx=ensureAudio();if(!ctx)return;resumeAudio().then(ok=>{if(!ok||token!==runAudioToken||state!=='play'||!cfg.sound)return;if(withCue)startCue();setTimeout(()=>{if(token===runAudioToken&&state==='play'&&cfg.sound)music()},withCue?430:0)})}`
+- `L225: function unlockAudioFromGesture(){if(!cfg.sound)return;resumeAudio().then(ok=>{if(ok&&state==='play'&&!seqTimer)music(musicKind||'normal')})}`
+- `L238: function music(kind='normal'){if(seqTimer){clearTimeout(seqTimer);seqTimer=null}let token=++musicToken;if(kind==='off'||!cfg.sound)return;musicKind=kind;musicStep=0;let ctx=ensureAudio();if(!ctx)return;if(ctx.state==='running')scheduleMusic(token);else resumeAudio().then(ok=>{if(ok&&token===musicToken&&cfg.sound&&state==='play')scheduleMusic(token)})}`
+- `L241: let input={x:0,y:1,keys:{},jump:false,trick:false,gpj:false,gpp:false},state='menu',world=[],snow=[],fx=[],trail=[],marks=[],santa=null,ufo=null,beast=null,deathCrash=null,nextSanta=210,nextUfo=95,mode='survival',time=0,dist=0,score=0,style=0,gates=0,miss=0,cam=0,shake=0,buried=0,life=100,timeLimit=60,terrainNotice=0;`
+- `L300: addEventListener('keydown',e=>{input.keys[e.code]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault();if(e.code==='Escape')pause();if(e.code==='F2'&&state==='play')reset(mode);if(e.code==='KeyH')$('#hud').classList.toggle('hidden')});addEventListener('keyup',e=>input.keys[e.code]=false);`
+- `L301: cv.addEventListener('mousemove',e=>{if(state!=='play')return;let r=cv.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width*W,sy=(e.clientY-r.top)/r.height*H,m=screenToWorld(sx,sy);input.x=clamp((m.x-p.x)/92,-1,1);input.y=clamp((m.y-p.y)/115,-1,1);pointerSteerUntil=performance.now()+320});cv.oncontextmenu=e=>e.preventDefault();`
+- `L395: function pause(){if(state==='play'){state='pause';show('#pauseScreen');updateModeHud();music('off')}else if(state==='pause'){state='play';$$('.screen').forEach(x=>x.classList.add('hidden'));updateModeHud();music()}}`
+- `L396: function finish(reason='life'){if(state==='over'||state==='ending')return;fadeToGameOver(reason)}`
 **Gameplay tuning signals**
-- `L105: const IS_MOBILE=matchMedia('(pointer: coarse)').matches,MIN_ZOOM=IS_MOBILE?.32:.34,MAX_ZOOM=1,MAX_RADIUS=600,DEBUG_CAMERA=false,MAX_SPAWN_PER_UPDATE=IS_MOBILE?4:7,MAX_ENTITIES=IS_MOBILE?125:170,MAX_PARTICLES=IS_MOBILE?280:450,MAX_MARKS=IS_MOBILE?220:350,MAX_TRAIL=500;`
-- `L106: const camera={x:W/2,y:H/2,zoom:1,targetZoom:1,impactZoom:1,growthZoom:1,lookAheadX:0,offsetY:30,finalZoom:1,bounds:null};`
-- `L107: const CHUNK_WIDTH=720,CHUNK_HEIGHT=620,MAX_CHUNKS_GENERATED_PER_UPDATE=IS_MOBILE?1:2,REBASE_DISTANCE=50000,WORLD_SEED=0x5a17c9d3;`
-- `L110: const deluxe={weather:'clear',weatherStrength:0,targetWeatherStrength:0,lastBiome:'alpine',combo:0,comboTimer:0,bestCombo:0,variety:new Set(),districtScore:0,eventBonus:0,wind:0,oneShotBiome:true};`
-- `L115: function updateCombo(type,value){deluxe.combo=Math.min(99,deluxe.combo+1);deluxe.comboTimer=2.8;deluxe.bestCombo=Math.max(deluxe.bestCombo,deluxe.combo);deluxe.variety.add(type);let varietyBonus=Math.min(2.5,1+deluxe.variety.size*.08),multi=1+Math.min(3,deluxe.combo*.035);return Math.round(value*varietyBonus*multi)}`
-- `L130: if(b==='frozen')return r<.24?'penguin':r<.37?'bear':r<.43?'yeti':r<.54?'rock':r<.65?'snowman':r<.74?'iceRink':r<.82?'eskimoVillage':r<.90?'dogSledHunter':r<.97?'snowPlow':'waterTower';`
-- `L131: if(b==='industrial')return r<.13?'warehouse':r<.24?'factory':r<.33?'garage':r<.42?'parking':r<.50?'train':r<.57?'maintenance':r<.64?'snowPlow':r<.71?'fireTruck':r<.77?'snowmobile':r<.84?'waterTower':r<.90?'billboard':r<.96?'powerPlant':r<.985?'villager':'monsterTruck';`
-- `L137: const STRUCTURE_COMBO_WINDOW=2.2;let structureCombo={count:0,lastAt:-99,expires:0,mult:1,best:0,lastTier:0};`
-- `L148: function featureEntity(chunk,type,x,y,extra={}){let st=OBJECT_STATS[type]||[10,10];return pushChunkEntity(chunk,{type,x,y,w:st[0]*1.2,h:st[0],size:st[0],value:st[1],variant:0,phase:0,hit:false,gone:false,chunkKey:chunk.key,biome:chunk.biome,material:materialFor(type),hp:1,maxHp:1,...extra})}`
-- `L151: function makeRiverPoints(random,height=CHUNK_HEIGHT*1.18,turns=7){let pts=[],phase=random()*TAU,amp=35+random()*90,drift=(random()-.5)*60;for(let i=0;i<turns;i++){let t=i/(turns-1),yy=-height/2+t*height,xx=Math.sin(phase+t*(2.2+random()*2.2)*Math.PI)*amp+(t-.5)*drift;pts.push([xx,yy])}return pts}`
-- `L163: function canOverrun(e){if(!e||e.terrainHazard||e.decorative)return false;let ballSpan=Math.max(p.r,p.targetR*.96)*2,objectSpan=Math.max(4,e.size||Math.max(e.w||0,e.h||0)*.5),need=overrunRequirement(e);return ballSpan>=objectSpan*need}`
-- `L164: function overrunImpact(e){let beforeSpeed=p.speed,beforeMass=p.mass;bury(e);p.speed=Math.max(beforeSpeed,p.speed,p.speedPeak||0);p.speedPeak=Math.max(p.speedPeak||0,p.speed);p.vx*=.985;camera.impactZoom=Math.max(camera.impactZoom,.985);shake=Math.min(shake,Math.max(1.2,(e.size||8)*.035));return p.mass>beforeMass}`
-- `L167: function clamp(v,a,b){return Math.max(a,Math.min(b,v))}function lerp(a,b,t){return a+(b-a)*clamp(t,0,1)}`
-- `L168: function radiusFromMass(mass){let raw=Math.sqrt(Math.max(0,mass));if(raw<=80)return raw;if(raw<=160)return 80+(raw-80)*.7;return Math.min(MAX_RADIUS,136+(raw-160)*.45)}`
-- `L169: function calculateTargetZoom(r){let z;if(r<=40)z=1;else if(r<=75)z=lerp(1,.9,(r-40)/35);else if(r<=130)z=lerp(.9,.79,(r-75)/55);else if(r<=180)z=lerp(.79,.70,(r-130)/50);else if(r<=300)z=lerp(.70,.58,(r-180)/120);else if(r<=450)z=lerp(.58,.46,(r-300)/150);else z=lerp(.46,IS_MOBILE?.35:.37,(r-450)/150);return clamp(z,MIN_ZOOM,MAX_ZOOM)}`
-- `L173: function getTargetEntityCount(){let factor=1/(camera.zoom*camera.zoom),raw=46*DIFF[cfg.dif].density*Math.min(2.8,factor);return clamp(Math.round(raw),40,MAX_ENTITIES)}`
-- `L204: const PREVIEW=new URLSearchParams(location.search).get('preview')==='1',GAME_ID='snowball_avalanche',SHARED_STATS='ppg_minigames_stats_v1';let statActive=false,statLast=performance.now();`
-- `L208: function flushShared(){if(PREVIEW||!statActive)return;let now=performance.now(),delta=Math.min(10,Math.max(0,(now-statLast)/1000));statLast=now;if(delta<.05)return;let all=sharedRead(),s=all[GAME_ID]||{};s.totalSeconds=(s.totalSeconds||0)+delta;all[GAME_ID]=s;sharedWrite(all)}`
-- `L213: let ac,seqTimer=null,musicToken=0,musicStep=0,musicKind='normal',noiseBuffer=null,windBuffer=null,crowdAudioTimer=0,windAudioTimer=0,bgmBus=null,bgmTone=null,sfxBus=null,masterBus=null,masterComp=null,audioResumePromise=null,runAudioToken=0,musicRecoveryCooldown=0,lastMusicBeat=0;const MUSIC_GAIN=2.52;`
-- `L216: function duckMusic(amount=.58,duration=.34){let ctx=ensureAudio();if(!ctx||!bgmBus)return;let now=ctx.currentTime,target=Math.max(.24,Math.min(1.06,amount));bgmBus.gain.cancelScheduledValues(now);bgmBus.gain.setTargetAtTime(target,now,.025);bgmBus.gain.setTargetAtTime(1.06,now+Math.max(.08,duration),.08)}`
-- `L236: function music(kind='normal'){if(seqTimer){clearTimeout(seqTimer);seqTimer=null}let token=++musicToken;if(kind==='off'||!cfg.sound)return;musicKind=kind;musicStep=0;let ctx=ensureAudio();if(!ctx)return;if(ctx.state==='running')scheduleMusic(token);else resumeAudio().then(ok=>{if(ok&&token===musicToken&&cfg.sound&&state==='play')scheduleMusic(token)})}`
-- `L237: const DIFF={easy:{base:126,density:.78,beast:66,accel:.62,lifeLoss:.82},normal:{base:148,density:1,beast:79,accel:.82,lifeLoss:1},hard:{base:170,density:1.22,beast:94,accel:1.05,lifeLoss:1.18}};`
-- `L239: let input={x:0,y:1,keys:{},jump:false,trick:false,gpj:false,gpp:false},state='menu',world=[],snow=[],fx=[],trail=[],marks=[],santa=null,ufo=null,beast=null,deathCrash=null,nextSanta=210,nextUfo=95,mode='survival',time=0,dist=0,score=0,style=0,gates=0,miss=0,cam=0,shake=0,buried=0,life=100,timeLimit=60,terrainNotice=0;`
-- `L241: let p={x:320,y:220,vx:0,speed:0,speedPeak:0,r:9,targetR:9,mass:81,roll:0,boost:100,growthPulse:0,trailTick:0,heading:0,rollDir:1,bloodiness:0};`
-- `L245: let sessionStats=freshSessionStats(),zenHudLast=-1,endFadeTimer=0;`
-- `L246: function formatDuration(sec){sec=Math.max(0,Math.floor(sec||0));let m=Math.floor(sec/60),s=sec%60;return m+':'+String(s).padStart(2,'0')}`
-- `L254: function msg(s){let e=$('#msg');e.textContent=s;e.style.opacity=1;e.classList.remove('signal');void e.offsetWidth;e.classList.add('signal');clearTimeout(e.t);e.t=setTimeout(()=>{e.style.opacity=0;e.classList.remove('signal')},1000)}`
-- `L262: function spawnX(size=10){let b=camera.bounds||getCameraBounds(),m=Math.max(30,size*.75);return rnd(b.left+m,b.right-m)}`
+- `L107: const IS_MOBILE=matchMedia('(pointer: coarse)').matches,MIN_ZOOM=IS_MOBILE?.32:.34,MAX_ZOOM=1,MAX_RADIUS=600,DEBUG_CAMERA=false,MAX_SPAWN_PER_UPDATE=IS_MOBILE?4:7,MAX_ENTITIES=IS_MOBILE?125:170,MAX_PARTICLES=IS_MOBILE?280:450,MAX_MARKS=IS_MOBILE?220:350,MAX_TRAIL=500;`
+- `L108: const camera={x:W/2,y:H/2,zoom:1,targetZoom:1,impactZoom:1,growthZoom:1,lookAheadX:0,offsetY:30,finalZoom:1,bounds:null};`
+- `L109: const CHUNK_WIDTH=720,CHUNK_HEIGHT=620,MAX_CHUNKS_GENERATED_PER_UPDATE=IS_MOBILE?1:2,REBASE_DISTANCE=50000,WORLD_SEED=0x5a17c9d3;`
+- `L112: const deluxe={weather:'clear',weatherStrength:0,targetWeatherStrength:0,lastBiome:'alpine',combo:0,comboTimer:0,bestCombo:0,variety:new Set(),districtScore:0,eventBonus:0,wind:0,oneShotBiome:true};`
+- `L117: function updateCombo(type,value){deluxe.combo=Math.min(99,deluxe.combo+1);deluxe.comboTimer=2.8;deluxe.bestCombo=Math.max(deluxe.bestCombo,deluxe.combo);deluxe.variety.add(type);let varietyBonus=Math.min(2.5,1+deluxe.variety.size*.08),multi=1+Math.min(3,deluxe.combo*.035);return Math.round(value*varietyBonus*multi)}`
+- `L132: if(b==='frozen')return r<.24?'penguin':r<.37?'bear':r<.43?'yeti':r<.54?'rock':r<.65?'snowman':r<.74?'iceRink':r<.82?'eskimoVillage':r<.90?'dogSledHunter':r<.97?'snowPlow':'waterTower';`
+- `L133: if(b==='industrial')return r<.13?'warehouse':r<.24?'factory':r<.33?'garage':r<.42?'parking':r<.50?'train':r<.57?'maintenance':r<.64?'snowPlow':r<.71?'fireTruck':r<.77?'snowmobile':r<.84?'waterTower':r<.90?'billboard':r<.96?'powerPlant':r<.985?'villager':'monsterTruck';`
+- `L139: const STRUCTURE_COMBO_WINDOW=2.2;let structureCombo={count:0,lastAt:-99,expires:0,mult:1,best:0,lastTier:0};`
+- `L150: function featureEntity(chunk,type,x,y,extra={}){let st=OBJECT_STATS[type]||[10,10];return pushChunkEntity(chunk,{type,x,y,w:st[0]*1.2,h:st[0],size:st[0],value:st[1],variant:0,phase:0,hit:false,gone:false,chunkKey:chunk.key,biome:chunk.biome,material:materialFor(type),hp:1,maxHp:1,...extra})}`
+- `L153: function makeRiverPoints(random,height=CHUNK_HEIGHT*1.18,turns=7){let pts=[],phase=random()*TAU,amp=35+random()*90,drift=(random()-.5)*60;for(let i=0;i<turns;i++){let t=i/(turns-1),yy=-height/2+t*height,xx=Math.sin(phase+t*(2.2+random()*2.2)*Math.PI)*amp+(t-.5)*drift;pts.push([xx,yy])}return pts}`
+- `L165: function canOverrun(e){if(!e||e.terrainHazard||e.decorative)return false;let ballSpan=Math.max(p.r,p.targetR*.96)*2,objectSpan=Math.max(4,e.size||Math.max(e.w||0,e.h||0)*.5),need=overrunRequirement(e);return ballSpan>=objectSpan*need}`
+- `L166: function overrunImpact(e){let beforeSpeed=p.speed,beforeMass=p.mass;bury(e);p.speed=Math.max(beforeSpeed,p.speed,p.speedPeak||0);p.speedPeak=Math.max(p.speedPeak||0,p.speed);p.vx*=.985;camera.impactZoom=Math.max(camera.impactZoom,.985);shake=Math.min(shake,Math.max(1.2,(e.size||8)*.035));return p.mass>beforeMass}`
+- `L169: function clamp(v,a,b){return Math.max(a,Math.min(b,v))}function lerp(a,b,t){return a+(b-a)*clamp(t,0,1)}`
+- `L170: function radiusFromMass(mass){let raw=Math.sqrt(Math.max(0,mass));if(raw<=80)return raw;if(raw<=160)return 80+(raw-80)*.7;return Math.min(MAX_RADIUS,136+(raw-160)*.45)}`
+- `L171: function calculateTargetZoom(r){let z;if(r<=40)z=1;else if(r<=75)z=lerp(1,.9,(r-40)/35);else if(r<=130)z=lerp(.9,.79,(r-75)/55);else if(r<=180)z=lerp(.79,.70,(r-130)/50);else if(r<=300)z=lerp(.70,.58,(r-180)/120);else if(r<=450)z=lerp(.58,.46,(r-300)/150);else z=lerp(.46,IS_MOBILE?.35:.37,(r-450)/150);return clamp(z,MIN_ZOOM,MAX_ZOOM)}`
+- `L175: function getTargetEntityCount(){let factor=1/(camera.zoom*camera.zoom),raw=46*DIFF[cfg.dif].density*Math.min(2.8,factor);return clamp(Math.round(raw),40,MAX_ENTITIES)}`
+- `L206: const PREVIEW=new URLSearchParams(location.search).get('preview')==='1',GAME_ID='snowball_avalanche',SHARED_STATS='ppg_minigames_stats_v1';let statActive=false,statLast=performance.now();`
+- `L210: function flushShared(){if(PREVIEW||!statActive)return;let now=performance.now(),delta=Math.min(10,Math.max(0,(now-statLast)/1000));statLast=now;if(delta<.05)return;let all=sharedRead(),s=all[GAME_ID]||{};s.totalSeconds=(s.totalSeconds||0)+delta;all[GAME_ID]=s;sharedWrite(all)}`
+- `L215: let ac,seqTimer=null,musicToken=0,musicStep=0,musicKind='normal',noiseBuffer=null,windBuffer=null,crowdAudioTimer=0,windAudioTimer=0,bgmBus=null,bgmTone=null,sfxBus=null,masterBus=null,masterComp=null,audioResumePromise=null,runAudioToken=0,musicRecoveryCooldown=0,lastMusicBeat=0;const MUSIC_GAIN=2.52;`
+- `L218: function duckMusic(amount=.58,duration=.34){let ctx=ensureAudio();if(!ctx||!bgmBus)return;let now=ctx.currentTime,target=Math.max(.24,Math.min(1.06,amount));bgmBus.gain.cancelScheduledValues(now);bgmBus.gain.setTargetAtTime(target,now,.025);bgmBus.gain.setTargetAtTime(1.06,now+Math.max(.08,duration),.08)}`
+- `L238: function music(kind='normal'){if(seqTimer){clearTimeout(seqTimer);seqTimer=null}let token=++musicToken;if(kind==='off'||!cfg.sound)return;musicKind=kind;musicStep=0;let ctx=ensureAudio();if(!ctx)return;if(ctx.state==='running')scheduleMusic(token);else resumeAudio().then(ok=>{if(ok&&token===musicToken&&cfg.sound&&state==='play')scheduleMusic(token)})}`
+- `L239: const DIFF={easy:{base:126,density:.78,beast:66,accel:.62,lifeLoss:.82},normal:{base:148,density:1,beast:79,accel:.82,lifeLoss:1},hard:{base:170,density:1.22,beast:94,accel:1.05,lifeLoss:1.18}};`
+- `L241: let input={x:0,y:1,keys:{},jump:false,trick:false,gpj:false,gpp:false},state='menu',world=[],snow=[],fx=[],trail=[],marks=[],santa=null,ufo=null,beast=null,deathCrash=null,nextSanta=210,nextUfo=95,mode='survival',time=0,dist=0,score=0,style=0,gates=0,miss=0,cam=0,shake=0,buried=0,life=100,timeLimit=60,terrainNotice=0;`
+- `L243: let p={x:320,y:220,vx:0,speed:0,speedPeak:0,r:9,targetR:9,mass:81,roll:0,boost:100,growthPulse:0,trailTick:0,heading:0,rollDir:1,bloodiness:0};`
+- `L247: let sessionStats=freshSessionStats(),zenHudLast=-1,endFadeTimer=0;`
+- `L248: function formatDuration(sec){sec=Math.max(0,Math.floor(sec||0));let m=Math.floor(sec/60),s=sec%60;return m+':'+String(s).padStart(2,'0')}`
+- `L256: function msg(s){let e=$('#msg');e.textContent=s;e.style.opacity=1;e.classList.remove('signal');void e.offsetWidth;e.classList.add('signal');clearTimeout(e.t);e.t=setTimeout(()=>{e.style.opacity=0;e.classList.remove('signal')},1000)}`
+- `L264: function spawnX(size=10){let b=camera.bounds||getCameraBounds(),m=Math.max(30,size*.75);return rnd(b.left+m,b.right-m)}`
 
 ### `sudoku.html`
 **Control flow signals**
@@ -614,6 +1243,36 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 - `L825: else if (level === 'medium') cellsToRemove = 40;`
 - `L826: else cellsToRemove = 60;`
 - `L828: while (cellsToRemove > 0) {`
+
+### `survive_ninja_mayhem.html`
+**Control flow signals**
+- `L469: function button(text,handler,cls=''){const b=el('button',cls,text);b.type='button';b.addEventListener('click',handler);return b}`
+- `L474: function startGame(){const api=window.__SURVIVE_API;if(!api)return;runSeen=false;runSaved=false;applySettings();appState.panel=null;appState.screen='game';shell.hidden=true;window.__SURVIVE_MENU_BLOCK_KEYS=false;api.startGame();}`
+- `L508: if(isSplash){shell.appendChild(el('div','survive-splash-label','✦ '+tr('start')+' ✦'));shell.addEventListener('click',skipSplash,{once:true});return}`
+- `L528: const state=api.getState();if(state==='PLAY')runSeen=true;`
+- `L529: if(runSeen&&!runSaved&&(state==='GAMEOVER'||state==='VICTORY')){`
+**Gameplay tuning signals**
+- `L66: ',t)),t!==-1)e=e.slice(0,t);else return'';return e}function Ae(e){if(lh===void 0)try{throw Error()}catch(e){var t=e.stack.trim().match(/\n( *(at )?)/);lh=t&&t[1]||'',uh=-1<e.stack.indexOf('`
+- `L70: ');for(o=a=0;a<l.length&&!l[a].includes('DetermineComponentFrameRoot');)a++;for(;o<u.length&&!u[o].includes('DetermineComponentFrameRoot');)o++;if(a===l.length||o===u.length)for(a=l.length-1,o=u.length-1;1<=a&&0<=o&&l[a]!==u[o];)o--;for(;1<=a&&0<=o;a--,o--)if(l[a]!==u[o]){if(a!==1||o!==1)do if(a--,o--,0>o||l[a]!==u[o]){var d='`
+- `L115: See this log for the ancestor stack trace.',r,o)})),!1}function tn(e,t,n){if(n||Zt('#text',t,!1))return!0;if(n='#text|'+t,Sg[n])return!1;Sg[n]=!0;var r=(n=ph)?$t(n,t):null;return n=n!==null&&r!==null?Yt(r,n,n.tag===6?null:{children:null}):'',/\S/.test(e)?console.error('In HTML, text nodes cannot be a child of <%s>.`
+- `L148: <%s>{%s}</%s>',t,t,n,t,n))}function ca(e,t){var n=ta();n===null?sa(e,t):n.run(sa.bind(null,e,t))}function la(e,t){var n=C(e)||'Component';rx[n]||(rx[n]=!0,t=String(t),e.tag===3?console.error('Symbols are not valid as a React child.`
+- `L174: ',e,t,n].slice(0),typeof e[0]=='string'?e.splice(0,1,eE+' '+e[0],tE,rE+r+rE,nE):e.splice(0,0,eE,tE,rE+r+rE,nE),e.unshift(console),r=iE.apply(console.error,e),r()}else console.error('%o`
+- `L241: Please update the following components: %s',o)}0<r.size&&(o=h(r),console.error('Using UNSAFE_componentWillReceiveProps in strict mode is not recommended and may indicate bugs in your code. See https://react.dev/link/unsafe-component-lifecycles for details.`
+- `L246: Please update the following components: %s',o)),0<a.size&&(o=h(a),console.error('Using UNSAFE_componentWillUpdate in strict mode is not recommended and may indicate bugs in your code. See https://react.dev/link/unsafe-component-lifecycles for details.`
+- `L293: w-full max-w-3xl max-h-[92%] flex flex-col`
+- `L442: else if(t.startsWith('NINJA MAYHEM · 15 FASES'))output='NINJA MAYHEM · 15 APOCALYPTIC STAGES';`
+- `L491: const wrap=el('div');wrap.appendChild(el('h2','',tr('scores')));`
+- `L493: const legacy=Math.max(0,Number(localStorage.getItem('survive_v12_hi')||0));`
+- `L494: if(!runs.length&&legacy)runs=[{score:legacy,mode:'RUNNER',distance:0,date:'—'}];`
+- `L498: runs.slice(0,10).forEach((run,i)=>{const r=el('div','survive-score-row');for(const text of [String(i+1),Number(run.score).toLocaleString(locale),Math.round(run.distance||0)+'m',run.mode==='WALKING'?tr('walking'):tr('runner')])r.appendChild(el('span','',text));top.appendChild(r)});`
+- `L499: wrap.appendChild(top);wrap.appendChild(el('p','survive-small',tr('highscore')+': '+Math.max(legacy,...runs.map(x=>x.score||0)).toLocaleString(locale)));`
+- `L506: const painted=locale==='pt-BR'&&matchMedia('(min-aspect-ratio: 4/3) and (min-width: 751px)').matches;`
+- `L531: const run={score:api.getScore?.()||0,distance:api.getDistance?.()||0,mode:api.getMode?.()||'RUNNER',date:new Date().toISOString()};`
+- `L533: best.push(run);best.sort((a,b)=>b.score-a.score);best=best.slice(0,10);`
+- `L537: setInterval(()=>{if(appState.screen!=='game')applySettings();if(window.__SURVIVE_API&&appState.screen==='game'){ /* keep controls owned by original game */ }},1600);`
+- `L552: const GAME_ID='survive_ninja_mayhem',KEY='ppg_minigames_stats_v1',preview=new URLSearchParams(location.search).get('preview')==='1';`
+- `L555: function time(){const now=Date.now(),delta=Math.min(30,Math.max(0,(now-lastTick)/1000));lastTick=now;if(preview||document.hidden||delta<.2)return;const db=read(),s=db[GAME_ID]||{};s.totalSeconds=Math.round((s.totalSeconds||0)+delta);s.lastPlayed=now;db[GAME_ID]=s;write(db)}`
+- `L556: if(preview){document.getElementById('quickplay-bar')?.remove()}else{start();setInterval(time,10000);addEventListener('pagehide',time);document.addEventListener('visibilitychange',time)}`
 
 ### `the_worm.html`
 **Control flow signals**
@@ -657,20 +1316,3 @@ Generated from the repository contents. Heuristics are intentionally conservativ
 - `L461: setTimeout(() => piece.remove(), 2600);`
 - `L489: await wait(Math.max(120, 500 - numDisks * 45));`
 - `L560: function setSound(on,fromNative=false){prefs.sound=!!on;write(PREF_KEY,prefs);document.getElementById('ppg-sound').textContent=prefs.sound?'🔊 Som ON':'🔇 Som OFF';if(GENERIC_AUDIO){initAudio();master.gain.setTargetAtTime(prefs.sound?.10:0,ac.currentTime,.02);if(prefs.sound)startBgm();else stopBgm()}if(!fromNative)applyNativeSound(prefs.sound)}`
-
-### `tron.html`
-**Control flow signals**
-- `L44: function restart(){if(paused)setPaused(false);if(typeof window.PPGGameRestart==='function'){window.PPGGameRestart();return}location.reload()}`
-**Gameplay tuning signals**
-- `L15: const qs=new URLSearchParams(location.search);if(qs.get('preview')==='1'||qs.has('preview'))return;`
-- `L25: window.setTimeout=(fn,ms,...args)=>{if(typeof fn!=='function')return nativeSetTimeout(fn,ms,...args);const run=()=>{if(paused)return nativeSetTimeout(run,50);fn(...args)};return nativeSetTimeout(run,ms)};`
-- `L61: const DIRS={up:{x:0,y:-1,opp:'down'},down:{x:0,y:1,opp:'up'},left:{x:-1,y:0,opp:'right'},right:{x:1,y:0,opp:'left'}};let territory,player,ai,running=false,last=0,elapsed=0,rafId=0,powerups=[],powerSpawn=8,damageParticles=[],damageShake=0,damageFlash=0;`
-- `L62: let audioCtx=null,sfxOn=true,musicOn=true,musicTimer=null,musicStep=0;const key=(x,y)=>x+','+y,inside=(x,y)=>x>=0&&x<COLS&&y>=0&&y<ROWS,idx=(x,y)=>y*COLS+x;`
-- `L64: function makeRider(x,y,dir,owner,color){return{x,y,dir,owner,color,trail:[],trailSet:new Set(),alive:true,area:0,life:100,lastDamage:-99,hitCooldown:0,shieldUntil:0,boostUntil:0,moveCredit:0,powerText:'',burnUntil:0,burnDps:0,burnReason:''}}`
-- `L68: function legalDirs(r){return Object.keys(DIRS).filter(d=>d!==DIRS[r.dir].opp)}function nextCell(r,d){return{x:r.x+DIRS[d].x,y:r.y+DIRS[d].y}}function isEnemyWall(r,x,y){return inside(x,y)&&territory[idx(x,y)]&&territory[idx(x,y)]!==r.owner}function isEnemyTrail(r,x,y){const op=r.owner===1?ai:player;return op.trailSet.has(key(x,y))}`
-- `L72: function applyBurn(r,dt){if(!r.alive||elapsed>=r.burnUntil){r.burnDps=0;return}if(elapsed<r.shieldUntil){r.burnUntil=elapsed;return}const loss=Math.min(r.life,r.burnDps*dt);if(loss<=0)return;r.life-=loss;r.lastDamage=elapsed;if(Math.random()<dt*20)spawnDamageFx(r.x,r.y,r,.28);if(r.life<=0){r.life=0;r.alive=false;finish()}}`
-- `L73: function regen(r,dt){if(!r.alive||r.life>=100||elapsed-r.lastDamage<5)return;r.life=Math.min(100,r.life+4*dt)}`
-- `L76: function respawn(r){let best=null,bd=1e9;for(let y=0;y<ROWS;y+=2)for(let x=0;x<COLS;x+=2)if(territory[idx(x,y)]===r.owner){const d=Math.abs(x-r.x)+Math.abs(y-r.y);if(d<bd){bd=d;best={x,y}}}if(best){r.x=best.x;r.y=best.y;r.trail=[];r.trailSet.clear()}}`
-- `L78: function spawnPower(){const types=['boost','shield','repair','pulse'];for(let tries=0;tries<80;tries++){const x=5+Math.floor(Math.random()*(COLS-10)),y=5+Math.floor(Math.random()*(ROWS-10));if(territory[idx(x,y)]===0&&!player.trailSet.has(key(x,y))&&!ai.trailSet.has(key(x,y))){powerups.push({x,y,type:types[(Math.random()*types.length)|0],ttl:18});break}}}`
-- `L82: function recount(){let p=0,a=0;for(const v of territory){if(v===1)p++;else if(v===2)a++}player.area=p;ai.area=a;updateHUD()}`
-- `L89: function loop(now){const dt=Math.min(.045,(now-last)/1000||0);last=now;update(dt);draw();if(running||damageParticles.length||damageFlash>0||damageShake>0)rafId=requestAnimationFrame(loop)}`
