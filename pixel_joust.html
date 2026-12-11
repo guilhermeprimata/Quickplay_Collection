@@ -27,12 +27,15 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block;image-rend
 #summaryStats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}.stat{background:#0a1120;border:2px solid #28354a;padding:10px}.stat b{display:block;color:#f2c14e;font-size:22px}.shake{animation:shake .22s linear}.bigshake{animation:bigshake .28s linear}@keyframes shake{25%{transform:translate(4px,-2px)}50%{transform:translate(-4px,2px)}75%{transform:translate(2px,1px)}}@keyframes bigshake{20%{transform:translate(-8px,3px) scale(1.005)}40%{transform:translate(7px,-4px)}60%{transform:translate(-5px,3px)}80%{transform:translate(3px,-2px)}}
 @media(max-width:760px){#gameShell{width:100vw;height:100vh;border:0;aspect-ratio:auto}.hudBlock{width:42%;top:43px;padding:6px}.hudBlock.player{left:5px}.hudBlock.enemy{right:5px}.subRow{font-size:9px}.nameRow{font-size:11px}#scoreCenter{top:40px;min-width:145px;font-size:11px;padding:5px}.panel{padding:18px}.rules{grid-template-columns:1fr}.legend{display:none}#touch{display:flex}#aimHelp{bottom:68px;font-size:10px}.mini{padding:5px 7px;font-size:11px}}
 @media(pointer:coarse){#touch{display:flex}}
+#topbar{z-index:13}#langBtn{max-width:min(31vw,180px)}.rules{text-align:start}
+.kbd{direction:ltr}#pScore,#eScore,.stat b{unicode-bidi:isolate}
+@media(max-width:760px){#topbar .cluster{gap:4px}#topbar{left:5px;right:5px}.hudBlock{top:74px}#scoreCenter{top:41px}}
 </style>
 </head>
 <body>
 <div id="wrap"><div id="gameShell">
 <canvas id="game" width="1200" height="720"></canvas>
-<div id="topbar"><div class="cluster"><button class="mini" id="hallBtn">⌂ HALL</button><button class="mini" id="langBtn">PT</button></div><div class="cluster"><button class="mini" id="soundBtn">🔊 SOM</button><button class="mini" id="fsBtn" title="Tela cheia">⛶</button><button class="mini" id="pauseBtn" style="display:none">Ⅱ</button></div></div>
+<div id="topbar"><div class="cluster"><button class="mini" id="hallBtn">⌂ HALL</button><select class="mini" id="langBtn" aria-label="Idioma"></select></div><div class="cluster"><button class="mini" id="soundBtn">🔊 SOM</button><button class="mini" id="fsBtn" title="Tela cheia">⛶</button><button class="mini" id="pauseBtn" style="display:none">Ⅱ</button></div></div>
 <div id="hud">
   <div class="hudBlock player"><div class="nameRow"><span id="pName">VOCÊ</span><span id="pScore">0</span></div><div class="bar"><div id="pBal" class="fill balance"></div></div><div class="subRow"><span id="pPower">ESPADA 0%</span><span id="pShield">ESCUDO ↑</span></div></div>
   <div id="scoreCenter"><div id="passText">PASSADA 1 / 5</div><div class="passDots" id="passDots"></div></div>
@@ -67,12 +70,133 @@ const T={
  pt:{sub:'Duelo de cavalaria com aço, escudo e decisões questionáveis tomadas a 40 km/h.',play:'⚔ JOGAR',rules:[['W / S','Escudo alto / baixo. Intercepte a lâmina antes que ela encontre você.'],['N / M','Espada alta / baixa. Segure para armar o golpe e acumular potência.'],['FINTA','Trocar N↔M muda o alvo, mas sacrifica parte da potência acumulada.'],['OBJETIVO','Marque pontos em 5 passadas ou desmonte o rival.']],legend:'A espada agora colide de verdade com escudo, elmo e corpo. O chão continua invicto.',pass:'PASSADA',lance:'ESPADA',shield:'ESCUDO',high:'↑ ALTO',low:'↓ BAIXO',you:'VOCÊ',pause:'PAUSADO',ready:'PREPARE-SE',readSub:'W/S protege • N/M arma o golpe. O cavalo cuida da parte de correr sem perguntar.',impact:'IMPACTO!',blocked:'APARADO!',glance:'RASPÃO!',clean:'ACERTO LIMPO',break:'ESPADA QUEBROU!',dismount:'DESMONTADO!',miss:'PASSOU LONGE!',draw:'EMPATE — MORTE SÚBITA',victory:'VITÓRIA!',defeat:'DERROTA',again:'↻ NOVAMENTE',menu:'MENU',restart:'ENTER / ESPAÇO / R — NOVA CORRIDA',pts:'PTS',best:'RECORDE',acc:'PRECISÃO',breaks:'QUEBRAS',passes:'PASSADAS',endWin:'Você dominou a pista. Seu cavalo exige participação nos lucros.',endLose:'O rival levou a melhor. O chão, como sempre, permaneceu neutro.',perfect:'GOLPE PERFEITO',soundOn:'🔊 SOM',soundOff:'🔇 MUDO',help:'W/S: escudo alto/baixo • N/M: espada alta/baixa (segure para potência)'},
  en:{sub:'Mounted steel, shield work, and questionable decisions made at full gallop.',play:'⚔ PLAY',rules:[['W / S','Shield high / low. Put metal between blade and knight.'],['N / M','Sword high / low. Hold to wind up and build power.'],['FEINT','Switching N↔M changes target but sacrifices some stored power.'],['GOAL','Score through 5 passes or dismount your rival.']],legend:'The sword now physically collides with shield, helmet and body. Gravity remains undefeated.',pass:'PASS',lance:'SWORD',shield:'SHIELD',high:'↑ HIGH',low:'↓ LOW',you:'YOU',pause:'PAUSED',ready:'GET READY',readSub:'W/S guards • N/M attacks. The horse handles the running without a committee meeting.',impact:'IMPACT!',blocked:'PARRIED!',glance:'GLANCING HIT!',clean:'CLEAN HIT',break:'SWORD BROKE!',dismount:'DISMOUNTED!',miss:'WIDE MISS!',draw:'DRAW — SUDDEN DEATH',victory:'VICTORY!',defeat:'DEFEAT',again:'↻ AGAIN',menu:'MENU',restart:'ENTER / SPACE / R — NEW RUN',pts:'PTS',best:'BEST',acc:'ACCURACY',breaks:'BREAKS',passes:'PASSES',endWin:'You ruled the lists. Your horse requests royalties.',endLose:'Your rival had the better run. Gravity stayed impartial.',perfect:'PERFECT STRIKE',soundOn:'🔊 SOUND',soundOff:'🔇 MUTED',help:'W/S: shield high/low • N/M: sword high/low (hold for power)'}
 };
-let lang=Store.get('pixelJoustLang')||'pt', difficulty=Store.get('pixelJoustDifficulty')||'Normal';
+const localeNames = {
+  pt: ['pt-BR','Português do Brasil'], en: ['en-US','English'], es: ['es','Español'],
+  fr: ['fr','Français'], de: ['de','Deutsch'], it: ['it','Italiano'], tr: ['tr','Türkçe'],
+  ru: ['ru','Русский'], ja: ['ja','日本語'], ko: ['ko','한국어'], zh: ['zh-CN','简体中文'], ar: ['ar','العربية'],
+};
+
+const compactKeys = 'language hall fullscreen pauseAction resumeAction easy normal hard balance play pass lance shield high low you pause ready impact blocked glance clean break dismount miss draw victory defeat again menu pts best acc breaks passes perfect soundOn soundOff'.split(' ');
+const proseKeys = 'sub legend readSub help endWin endLose restart fell rivalFell doubleFall warranty'.split(' ');
+const ruleKeys = ['W / S','N / M'];
+const quipKeys = ['miss','block','glance','hit','perfect'];
+
+function installCopy(code, labels, prose, rules, jokes) {
+  const [shieldRule, swordRule, feintName, feintRule, goalName, goalRule] = rules.split('|');
+  const captions = labels.split('|');
+  T[code] = Object.fromEntries(compactKeys.map((key,i) => [key,captions[i]]));
+  Object.assign(T[code], Object.fromEntries(proseKeys.map((key,i) => [key,prose[i]])), {
+    rules: [[ruleKeys[0],shieldRule],[ruleKeys[1],swordRule],[feintName,feintRule],[goalName,goalRule]],
+    quips: Object.fromEntries(quipKeys.map((key,i) => [key,[jokes[i]]])),
+  });
+}
+
+Object.assign(T.pt,{
+  language:'Idioma',hall:'⌂ COLEÇÃO',fullscreen:'Tela cheia',pauseAction:'Pausar',resumeAction:'Retomar',
+  easy:'FÁCIL',normal:'NORMAL',hard:'DIFÍCIL',balance:'EQUILÍBRIO',
+  fell:'Você caiu. O chão agradece a preferência.',rivalFell:'Rival no chão. A gravidade marca +1.',
+  doubleFall:'Duplo desmonte. O cavalo de ambos pediu demissão.',warranty:'Garantia não cobre cavaleiros.',
+  quips:{miss:['A plateia viu. Infelizmente.','Golpe destinado ao Reino de Nárnia.','O ar foi severamente atingido.'],
+    block:['Escudo: 1. Ortodontista: 0.','Metal na frente do rosto: tecnologia comprovada.','O escudeiro pede adicional de insalubridade.'],
+    glance:['Foi por um fio. Um fio de aço.','Quase. O “quase” fez barulho.'],
+    hit:['A armadura abriu um chamado no suporte.','Isso vai aparecer na avaliação de desempenho.'],
+    perfect:['O ferreiro sentiu uma perturbação na Forja.','Precisão cirúrgica. Cirurgia não recomendada.']},
+});
+Object.assign(T.en,{
+  language:'Language',hall:'⌂ COLLECTION',fullscreen:'Fullscreen',pauseAction:'Pause',resumeAction:'Resume',
+  easy:'EASY',normal:'NORMAL',hard:'HARD',balance:'BALANCE',
+  fell:'You fell. The ground appreciates your business.',rivalFell:'Rival down. Gravity scores +1.',
+  doubleFall:'Double dismount. Both horses resign.',warranty:'Warranty does not cover knights.',
+  quips:{miss:['The crowd saw that. Sadly.','A decisive blow against the atmosphere.','Excellent strike on absolutely nobody.'],
+    block:['Shield: 1. Dentist: 0.','Metal in front of face: proven technology.','The squire requests hazard pay.'],
+    glance:['Close. Very metallic close.','Almost counts for dramatic purposes.'],
+    hit:['The armor just filed a support ticket.','That will be in the performance review.'],
+    perfect:['Somewhere, a blacksmith felt a disturbance.','Surgical precision. Surgery not advised.']},
+});
+
+installCopy('es',
+  'Idioma|⌂ COLECCIÓN|Pantalla completa|Pausar|Continuar|FÁCIL|NORMAL|DIFÍCIL|EQUILIBRIO|⚔ JUGAR|PASADA|ESPADA|ESCUDO|↑ ALTO|↓ BAJO|TÚ|PAUSA|PREPÁRATE|¡IMPACTO!|¡BLOQUEADO!|¡ROCE!|GOLPE LIMPIO|¡ESPADA ROTA!|¡DERRIBADO!|¡FALLASTE!|EMPATE — MUERTE SÚBITA|¡VICTORIA!|DERROTA|↻ OTRA VEZ|MENÚ|PTS|RÉCORD|PRECISIÓN|ROTURAS|PASADAS|GOLPE PERFECTO|🔊 SONIDO|🔇 SILENCIO',
+  ['Acero, escudo y decisiones dudosas a todo galope.','La espada choca con el escudo, el casco y el cuerpo. La gravedad sigue invicta.','W/S protege · N/M prepara el golpe. El caballo se encarga de correr.','W/S: escudo alto/bajo · N/M: espada alta/baja (mantén para cargar)','Dominaste la pista. Tu caballo exige su parte de los beneficios.','El rival ganó. La gravedad se mantuvo imparcial.','ENTER / ESPACIO / R — NUEVO DUELO','Caíste. El suelo agradece tu visita.','Rival derribado. La gravedad suma uno.','Doble caída. Los dos caballos dimiten.','La garantía no cubre a los caballeros.'],
+  'Escudo alto o bajo. Intercepta la hoja antes de que te alcance.|Espada alta o baja. Mantén para acumular potencia.|FINTA|Cambia entre N y M para apuntar a otra zona a costa de potencia.|OBJETIVO|Suma puntos en cinco pasadas o derriba al rival.',
+  ['El público lo vio. Por desgracia.','Escudo: 1. Dentista: 0.','Por un pelo de acero.','La armadura acaba de pedir ayuda.','Un herrero sintió una perturbación.']);
+
+installCopy('fr',
+  'Langue|⌂ COLLECTION|Plein écran|Mettre en pause|Reprendre|FACILE|NORMAL|DIFFICILE|ÉQUILIBRE|⚔ JOUER|PASSE|ÉPÉE|BOUCLIER|↑ HAUT|↓ BAS|VOUS|PAUSE|PRÉPAREZ-VOUS|IMPACT !|PARÉ !|EFFLEURÉ !|COUP NET|ÉPÉE BRISÉE !|DÉSARÇONNÉ !|RATÉ !|ÉGALITÉ — MORT SUBITE|VICTOIRE !|DÉFAITE|↻ REJOUER|MENU|PTS|RECORD|PRÉCISION|BRIS|PASSES|COUP PARFAIT|🔊 SON|🔇 MUET',
+  ['Acier, bouclier et décisions douteuses au grand galop.','L’épée heurte le bouclier, le casque et le corps. La gravité reste invaincue.','W/S protège · N/M prépare le coup. Le cheval se charge de courir.','W/S : bouclier haut/bas · N/M : épée haute/basse (maintenez pour charger)','Vous avez dominé la lice. Votre cheval réclame sa part des bénéfices.','Le rival a gagné. La gravité est restée impartiale.','ENTRÉE / ESPACE / R — NOUVELLE JOUTE','Vous êtes tombé. Le sol vous remercie.','Rival à terre. Un point pour la gravité.','Double chute. Les deux chevaux démissionnent.','La garantie ne couvre pas les chevaliers.'],
+  'Bouclier haut ou bas. Interceptez la lame avant qu’elle vous atteigne.|Épée haute ou basse. Maintenez pour accumuler de la puissance.|FEINTE|Alternez N et M pour changer de cible en sacrifiant de la puissance.|OBJECTIF|Marquez en cinq passes ou désarçonnez le rival.',
+  ['Le public a tout vu. Hélas.','Bouclier : 1. Dentiste : 0.','À un fil d’acier près.','L’armure demande de l’aide.','Un forgeron a senti une perturbation.']);
+
+installCopy('de',
+  'Sprache|⌂ SAMMLUNG|Vollbild|Pausieren|Fortsetzen|LEICHT|NORMAL|SCHWER|GLEICHGEWICHT|⚔ SPIELEN|RITT|SCHWERT|SCHILD|↑ HOCH|↓ TIEF|DU|PAUSE|MACH DICH BEREIT|AUFPRALL!|PARIERT!|STREIFTREFFER!|SAUBERER TREFFER|SCHWERT ZERBROCHEN!|AUS DEM SATTEL!|DANEBEN!|GLEICHSTAND — ENTSCHEIDUNGSRITT|SIEG!|NIEDERLAGE|↻ NOCH MAL|MENÜ|PKT|REKORD|PRÄZISION|BRÜCHE|RITTE|PERFEKTER TREFFER|🔊 TON|🔇 STUMM',
+  ['Stahl, Schild und fragwürdige Entscheidungen im Galopp.','Das Schwert trifft Schild, Helm und Körper. Die Schwerkraft bleibt unbesiegt.','W/S schützt · N/M holt zum Schlag aus. Das Pferd übernimmt das Rennen.','W/S: Schild hoch/tief · N/M: Schwert hoch/tief (zum Aufladen halten)','Du hast die Bahn beherrscht. Dein Pferd verlangt eine Gewinnbeteiligung.','Der Rivale war besser. Die Schwerkraft blieb unparteiisch.','ENTER / LEERTASTE / R — NEUES DUELL','Du bist gefallen. Der Boden bedankt sich.','Rivale am Boden. Ein Punkt für die Schwerkraft.','Beide fallen. Beide Pferde kündigen.','Die Garantie gilt nicht für Ritter.'],
+  'Schild hoch oder tief. Fange die Klinge ab, bevor sie dich trifft.|Schwert hoch oder tief. Halte die Taste für einen stärkeren Schlag.|FINTE|Wechsle N und M, um das Ziel auf Kosten der Schlagkraft zu ändern.|ZIEL|Hole Punkte in fünf Ritten oder wirf den Rivalen aus dem Sattel.',
+  ['Das Publikum hat es gesehen. Leider.','Schild: 1. Zahnarzt: 0.','Um einen Stahlfaden verfehlt.','Die Rüstung hat Hilfe angefordert.','Ein Schmied spürte eine Störung.']);
+
+installCopy('it',
+  'Lingua|⌂ RACCOLTA|Schermo intero|Metti in pausa|Riprendi|FACILE|NORMALE|DIFFICILE|EQUILIBRIO|⚔ GIOCA|PASSAGGIO|SPADA|SCUDO|↑ ALTO|↓ BASSO|TU|PAUSA|PREPARATI|IMPATTO!|PARATO!|COLPO DI STRISCIO!|COLPO NETTO|SPADA ROTTA!|DISARCIONATO!|MANCATO!|PAREGGIO — SPAREGGIO|VITTORIA!|SCONFITTA|↻ RIPROVA|MENU|PT|RECORD|PRECISIONE|ROTTURE|PASSAGGI|COLPO PERFETTO|🔊 AUDIO|🔇 MUTO',
+  ['Acciaio, scudo e decisioni discutibili al galoppo.','La spada urta scudo, elmo e corpo. La gravità resta imbattuta.','W/S protegge · N/M prepara il colpo. A correre ci pensa il cavallo.','W/S: scudo alto/basso · N/M: spada alta/bassa (tieni premuto per caricare)','Hai dominato la pista. Il tuo cavallo chiede una quota dei guadagni.','Il rivale ha vinto. La gravità è rimasta imparziale.','INVIO / SPAZIO / R — NUOVO DUELLO','Sei caduto. Il terreno ti ringrazia.','Rivale a terra. Un punto per la gravità.','Caduta doppia. Entrambi i cavalli si dimettono.','La garanzia non copre i cavalieri.'],
+  'Scudo alto o basso. Intercetta la lama prima che ti raggiunga.|Spada alta o bassa. Tieni premuto per accumulare potenza.|FINTA|Alterna N e M per cambiare bersaglio a costo di parte della potenza.|OBIETTIVO|Segna in cinque passaggi o disarciona il rivale.',
+  ['Il pubblico ha visto. Purtroppo.','Scudo: 1. Dentista: 0.','Per un filo d’acciaio.','L’armatura ha chiesto assistenza.','Un fabbro ha avvertito qualcosa.']);
+
+installCopy('tr',
+  'Dil|⌂ KOLEKSİYON|Tam ekran|Duraklat|Sürdür|KOLAY|NORMAL|ZOR|DENGE|⚔ OYNA|TUR|KILIÇ|KALKAN|↑ YUKARI|↓ AŞAĞI|SEN|DURAKLATILDI|HAZIRLAN|DARBE!|SAVUŞTURULDU!|SIYIRDI!|TEMİZ VURUŞ|KILIÇ KIRILDI!|ATTAN DÜŞTÜ!|ISKA!|BERABERLİK — SON DARBE|ZAFER!|YENİLGİ|↻ TEKRAR|MENÜ|PUAN|REKOR|İSABET|KIRILANLAR|TURLAR|KUSURSUZ VURUŞ|🔊 SES|🔇 SESSİZ',
+  ['Dörtnala giderken çelik, kalkan ve kuşkulu kararlar.','Kılıç kalkana, miğfere ve gövdeye çarpar. Yer çekimi hâlâ yenilmedi.','W/S savunur · N/M vuruşu hazırlar. Koşma işi ata ait.','W/S: kalkan yukarı/aşağı · N/M: kılıç yukarı/aşağı (güç toplamak için basılı tut)','Pisti ele geçirdin. Atın kârdan pay istiyor.','Rakibin kazandı. Yer çekimi tarafsız kaldı.','ENTER / BOŞLUK / R — YENİ DÜELLO','Düştün. Yer, ziyaretin için teşekkür eder.','Rakip yerde. Yer çekimine bir puan.','İki binici de düştü. İki at da istifa etti.','Garanti şövalyeleri kapsamaz.'],
+  'Kalkanı yukarı veya aşağı tut. Kılıç sana ulaşmadan onu durdur.|Kılıcı yukarı veya aşağı tut. Daha güçlü vuruş için basılı tut.|ALDATMA|N ile M arasında geçerek hedefi değiştir, ama biraz güç kaybedersin.|HEDEF|Beş turda puan kazan veya rakibini attan düşür.',
+  ['Seyirciler gördü. Maalesef.','Kalkan: 1. Dişçi: 0.','Çelik tel kadar yakındı.','Zırh yardım çağırdı.','Bir demirci bir tuhaflık hissetti.']);
+
+installCopy('ru',
+  'Язык|⌂ КОЛЛЕКЦИЯ|Полный экран|Пауза|Продолжить|ЛЕГКО|ОБЫЧНО|СЛОЖНО|РАВНОВЕСИЕ|⚔ ИГРАТЬ|ЗАЕЗД|МЕЧ|ЩИТ|↑ ВВЕРХ|↓ ВНИЗ|ВЫ|ПАУЗА|ПРИГОТОВЬТЕСЬ|УДАР!|ПАРИРОВАНО!|ПО КАСАТЕЛЬНОЙ!|ЧИСТЫЙ УДАР|МЕЧ СЛОМАН!|ВЫБИТ ИЗ СЕДЛА!|ПРОМАХ!|НИЧЬЯ — РЕШАЮЩИЙ ЗАЕЗД|ПОБЕДА!|ПОРАЖЕНИЕ|↻ ЕЩЁ РАЗ|МЕНЮ|ОЧКИ|РЕКОРД|ТОЧНОСТЬ|ПОЛОМКИ|ЗАЕЗДЫ|ИДЕАЛЬНЫЙ УДАР|🔊 ЗВУК|🔇 БЕЗ ЗВУКА',
+  ['Сталь, щит и сомнительные решения на полном скаку.','Меч сталкивается со щитом, шлемом и телом. Гравитация непобедима.','W/S — защита · N/M — замах. Бежать будет лошадь.','W/S: щит вверх/вниз · N/M: меч вверх/вниз (удерживайте для усиления)','Вы покорили арену. Ваша лошадь требует долю прибыли.','Соперник победил. Гравитация осталась беспристрастной.','ENTER / ПРОБЕЛ / R — НОВЫЙ ПОЕДИНОК','Вы упали. Земля благодарит за визит.','Соперник на земле. Гравитации — одно очко.','Оба упали. Обе лошади увольняются.','Гарантия на рыцарей не распространяется.'],
+  'Щит вверх или вниз. Перехватите клинок, пока он не достиг цели.|Меч вверх или вниз. Удерживайте клавишу для усиления удара.|ФИНТ|Переключайте N и M, чтобы сменить цель ценой части силы.|ЦЕЛЬ|Наберите очки за пять заездов или выбейте соперника из седла.',
+  ['Зрители всё видели. Увы.','Щит — 1. Стоматолог — 0.','Не хватило стальной нити.','Доспехи попросили помощи.','Один кузнец почувствовал неладное.']);
+
+installCopy('ja',
+  '言語|⌂ コレクション|全画面|一時停止|再開|やさしい|ふつう|むずかしい|バランス|⚔ プレイ|走行|剣|盾|↑ 上段|↓ 下段|あなた|一時停止中|構えろ|衝突！|防がれた！|かすり傷！|クリーンヒット|剣が折れた！|落馬！|空振り！|引き分け — 延長戦|勝利！|敗北|↻ もう一度|メニュー|点|最高記録|命中率|破損数|走行数|完璧な一撃|🔊 サウンド|🔇 ミュート',
+  ['剣と盾、そして全速力で下すあやしい判断。','剣は盾、兜、体に当たります。重力は今日も無敗です。','W/Sで防御、N/Mで剣を構える。走るのは馬の仕事。','W/S：盾を上下 · N/M：剣を上下（長押しで力をためる）','試合場を制覇した。馬が取り分を要求している。','相手の勝ち。重力はどちらにも公平だった。','ENTER / SPACE / R — 再戦','落馬した。地面はご来訪に感謝しています。','相手が落馬。重力に1点。','両者落馬。馬は2頭とも辞表を出した。','騎士は保証対象外です。'],
+  '盾を上段・下段に構え、相手の剣を受け止める。|剣を上段・下段に構え、長押しで力をためる。|フェイント|NとMを切り替えると狙いが変わるが、たまった力が減る。|目標|5回の走行で得点するか、相手を落馬させる。',
+  ['残念ながら観客は見ていた。','盾1点、歯医者0点。','鋼の糸一本分の差だった。','鎧がサポートに連絡した。','どこかで鍛冶屋が胸騒ぎを覚えた。']);
+
+installCopy('ko',
+  '언어|⌂ 컬렉션|전체 화면|일시 정지|계속|쉬움|보통|어려움|균형|⚔ 시작|왕복|검|방패|↑ 위|↓ 아래|나|일시 정지|준비|충돌!|막혔다!|스쳤다!|정확한 타격|검이 부러졌다!|낙마!|빗나갔다!|무승부 — 연장전|승리!|패배|↻ 다시|메뉴|점|최고 기록|명중률|파손 수|왕복 수|완벽한 일격|🔊 소리|🔇 음소거',
+  ['말을 타고 달리며 검과 방패로 내리는 수상한 결정.','검은 방패, 투구, 몸에 부딪힙니다. 중력은 여전히 무패입니다.','W/S로 방어, N/M으로 공격 준비. 달리는 건 말의 몫입니다.','W/S: 방패 위/아래 · N/M: 검 위/아래 (길게 눌러 힘을 모으세요)','경기장을 제패했습니다. 말이 수익 배분을 요구합니다.','상대가 이겼습니다. 중력은 공정했습니다.','ENTER / SPACE / R — 새 대결','낙마했습니다. 땅이 방문에 감사드립니다.','상대가 낙마했습니다. 중력에 1점.','둘 다 낙마했습니다. 두 말 모두 사표를 냈습니다.','기사에게는 보증이 적용되지 않습니다.'],
+  '방패를 위나 아래로 들어 상대 검을 막으세요.|검을 위나 아래로 들고 길게 눌러 힘을 모으세요.|속임수|N과 M을 바꾸면 조준 위치가 바뀌지만 힘이 줄어듭니다.|목표|다섯 번의 왕복에서 점수를 내거나 상대를 낙마시키세요.',
+  ['안타깝게도 관중이 다 봤습니다.','방패 1점, 치과 의사 0점.','쇠실 하나 차이였습니다.','갑옷이 도움을 요청했습니다.','어딘가 대장장이가 이상한 기운을 느꼈습니다.']);
+
+installCopy('zh',
+  '语言|⌂ 游戏合集|全屏|暂停|继续|简单|普通|困难|平衡|⚔ 开始|交锋|剑|盾|↑ 上方|↓ 下方|你|已暂停|做好准备|撞击！|格挡！|擦伤！|准确命中|剑断了！|落马！|打空了！|平局 — 加赛|胜利！|失败|↻ 再来|菜单|分|最高纪录|命中率|断剑数|交锋次数|完美一击|🔊 开启声音|🔇 静音',
+  ['策马疾驰、剑盾相交，顺便做几个可疑的决定。','剑会撞上盾、头盔和身体。重力依然无敌。','W/S 防守 · N/M 蓄力。跑步交给马。','W/S：盾牌上/下 · N/M：剑上/下（长按蓄力）','你称霸赛场。你的马要求分红。','对手获胜。重力保持中立。','ENTER / 空格 / R — 新对决','你落马了。地面感谢你的光临。','对手落马。重力加一分。','双方落马。两匹马都辞职了。','骑士不在保修范围内。'],
+  '盾牌可举高或压低，挡住来袭的剑。|剑可举高或压低，按住可以蓄力。|佯攻|切换 N 和 M 可改变目标，但会损失部分蓄力。|目标|在五次交锋中得分，或者把对手打落马下。',
+  ['遗憾的是，观众全看见了。','盾牌 1 分，牙医 0 分。','只差一根钢丝。','盔甲提出了求助。','某处有个铁匠感到一丝异样。']);
+
+installCopy('ar',
+  'اللغة|⌂ المجموعة|ملء الشاشة|إيقاف مؤقت|استئناف|سهل|عادي|صعب|التوازن|⚔ العب|جولة|السيف|الدرع|↑ عالٍ|↓ منخفض|أنت|متوقفة مؤقتًا|استعد|اصطدام!|صُدّت الضربة!|ضربة ملامسة!|إصابة مباشرة|انكسر السيف!|سقط الفارس!|ضربة ضائعة!|تعادل — جولة حاسمة|فوز!|هزيمة|↻ مجددًا|القائمة|نقاط|أفضل نتيجة|الدقة|الكسور|الجولات|ضربة مثالية|🔊 الصوت|🔇 صامت',
+  ['فولاذ ودرع وقرارات مشكوك فيها على ظهر حصان يعدو بكامل سرعته.','يصطدم السيف بالدرع والخوذة والجسد. الجاذبية ما زالت بلا هزيمة.','W/S للدفاع وN/M لتجهيز الضربة. أما الركض فاتركه للحصان.','W/S: الدرع عالٍ أو منخفض · N/M: السيف عالٍ أو منخفض (اضغط باستمرار لجمع القوة)','سيطرت على الحلبة. حصانك يطالب بحصة من الأرباح.','فاز الخصم. ظلت الجاذبية على الحياد.','ENTER / المسافة / R — مبارزة جديدة','سقطت. الأرض تشكرك على الزيارة.','سقط الخصم. نقطة للجاذبية.','سقط الفارسان. استقال الحصانان.','الضمان لا يغطي الفرسان.'],
+  'ارفع الدرع أو اخفضه لصد النصل قبل أن يصل إليك.|ارفع السيف أو اخفضه. اضغط باستمرار لتقوية الضربة.|خدعة|بدّل بين N وM لتغيّر الهدف مقابل خسارة بعض القوة.|الهدف|أحرز النقاط خلال خمس جولات أو أسقط خصمك عن الحصان.',
+  ['للأسف، رأى الجمهور كل شيء.','الدرع 1، طبيب الأسنان 0.','لم يفصل بينكما سوى خيط من فولاذ.','طلب الدرع المساعدة.','شعر حدّاد في مكان ما باضطراب.']);
+
+function normalizeLanguage(value) {
+  if (typeof value !== 'string') return null;
+  const base = value.toLowerCase().split(/[-_]/)[0];
+  return Object.hasOwn(localeNames,base) ? base : null;
+}
+
+const supportedLanguages = Object.entries(localeNames);
+const languageSelect = $('langBtn');
+for (const [key,[locale,label]] of supportedLanguages) {
+  const option = new Option(label,key);
+  option.lang = locale;
+  languageSelect.add(option);
+}
+let lang = normalizeLanguage(Store.get('pixelJoustLang'))
+  || normalizeLanguage(Store.get('quickplay.locale.preference.v1'))
+  || (navigator.languages || []).map(normalizeLanguage).find(Boolean) || 'pt';
+let difficulty = Store.get('pixelJoustDifficulty') || 'Normal';
 const DIF={Easy:{run:4.7,react:.60,skill:.42,feint:.10,wobble:1.15},Normal:{run:4.15,react:.34,skill:.68,feint:.28,wobble:1},Hard:{run:3.65,react:.20,skill:.84,feint:.48,wobble:.88}};
-let state='menu',paused=false,last=0,simTime=0,slow=1,messageUntil=0,messageText='',messageSub='',shakeTimer=0,flash=0;
+let state='menu',paused=false,last=0,simTime=0,slow=1,messageUntil=0,shakeTimer=0,flash=0;
 const keys={}; const pointerButtons=[...document.querySelectorAll('.touchBtn')];
 let pass=1,maxPasses=5,sudden=false,suddenCount=0,runT=0,impactDone=false,postT=0,scoreP=0,scoreE=0,judgeP=0,judgeE=0,totalHits=0,totalAttacks=0,breaks=0;
 let particles=[],crowdPulse=0,confetti=[];
+let currentMessage = null, result = null;
 const makeFighter=(player)=>({player,x:player?125:1075,y:515,aim:.48,aimVis:.48,shield:'high',couched:false,couchT:0,power:0,balance:100,lanceIntegrity:100,broken:false,recoil:0,fall:0,fallRot:0,hitFlash:0,scoreFlash:0,weaponDir:null,lastWeaponDir:null,aiTarget:.34,aiGuard:'high',aiThink:0,aiCommit:0,aiFeintDone:false});
 let P=makeFighter(true),E=makeFighter(false);
 
@@ -85,15 +209,83 @@ function sfx(k){audioInit();if(AC.state==='suspended')AC.resume();if(k==='ui'){t
 function musicStep(dt){if(!AC||muted||state!=='playing'||paused)return;musicTimer-=dt;if(musicTimer<=0){musicTimer=.32;let seq=[110,147,165,147,123,147,196,165],i=Math.floor(simTime/.32)%seq.length;tone(seq[i],.22,'triangle',.035,0,musicGain);if(i%2===0)tone(seq[i]*2,.07,'square',.018,.04,musicGain)}}
 function gallopSound(dt){if(state!=='playing'||impactDone||paused)return;gallopTick-=dt;if(gallopTick<=0){gallopTick=.22-rnd(0,.025);noise(.045,.045,420);tone(72,.035,'triangle',.035)}}
 
-function setLang(){let t=T[lang];document.documentElement.lang=lang==='pt'?'pt-BR':'en';$('langBtn').textContent=lang.toUpperCase();$('menuSub').textContent=t.sub;$('playBtn').textContent=t.play;$('legend').textContent=t.legend;$('rules').innerHTML=t.rules.map(r=>`<div class="rule"><span class="kbd">${r[0]}</span><br>${r[1]}</div>`).join('');$('againBtn').textContent=t.again;$('menuBtn').textContent=t.menu;$('restartHint').textContent=t.restart;$('pName').textContent=t.you;$('soundBtn').textContent=muted?t.soundOff:t.soundOn;$('aimHelp').textContent=t.help;updateHUD()}
+function setLang(){
+  const t = T[lang];
+  document.documentElement.lang = localeNames[lang][0];
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  languageSelect.value = lang;
+  languageSelect.setAttribute('aria-label',t.language);
+  languageSelect.title = t.language;
+  $('hallBtn').textContent = t.hall;
+  $('fsBtn').title = t.fullscreen;
+  $('fsBtn').setAttribute('aria-label',t.fullscreen);
+  updatePauseLabel();
+  for (const button of document.querySelectorAll('[data-diff]')) {
+    button.textContent = t[button.dataset.diff.toLowerCase()];
+  }
+  for (const [id,key] of Object.entries({menuSub:'sub',playBtn:'play',legend:'legend',againBtn:'again',
+    menuBtn:'menu',restartHint:'restart',pName:'you',aimHelp:'help'})) {
+    $(id).textContent = t[key];
+  }
+  for (const button of pointerButtons) {
+    const key = button.dataset.key;
+    const action = ['KeyW','KeyS'].includes(key) ? t.shield : t.lance;
+    const direction = ['KeyW','KeyN'].includes(key) ? t.high : t.low;
+    button.setAttribute('aria-label',`${action} ${direction}`);
+  }
+  $('rules').innerHTML=t.rules.map(([key,detail])=>`<div class="rule"><span class="kbd">${key}</span><br>${detail}</div>`).join('');
+  $('soundBtn').textContent = muted ? t.soundOff : t.soundOn;
+  $('soundBtn').setAttribute('aria-pressed',String(!muted));
+  updateHUD();
+  renderMessage();
+  if (state === 'end') renderResult();
+}
+function updatePauseLabel(){
+  const label = paused ? T[lang].resumeAction : T[lang].pauseAction;
+  $('pauseBtn').setAttribute('aria-label',label);
+  $('pauseBtn').title = label;
+}
 function updateHUD(){let t=T[lang];$('pScore').textContent=scoreP;$('eScore').textContent=scoreE;$('pBal').style.width=P.balance+'%';$('eBal').style.width=E.balance+'%';$('pPower').textContent=`${t.lance} ${Math.round(P.power*100)}%`;$('ePower').textContent=`${t.lance} ${Math.round(E.power*100)}%`;$('pShield').textContent=`${t.shield} ${P.shield==='high'?t.high:t.low}`;$('eShield').textContent=`${t.shield} ${E.shield==='high'?t.high:t.low}`;$('passText').textContent=sudden?t.draw:`${t.pass} ${pass} / ${maxPasses}`;$('passDots').innerHTML=Array.from({length:maxPasses},(_,i)=>`<i class="dot ${i<pass-1?'done':''}"></i>`).join('')}
-function showMsg(main,sub='',sec=1){messageText=main;messageSub=sub;messageUntil=simTime+sec;let el=$('message');el.innerHTML=main+(sub?`<span class="smallMessage">${sub}</span>`:'');el.style.opacity=1}
+function showMsg(message, seconds){
+  currentMessage=message;
+  messageUntil=simTime+seconds;
+  renderMessage();
+  $('message').style.opacity=1;
+}
+function renderMessage(){
+  if (!currentMessage) return;
+  const {title,subtitle,quip,points}=currentMessage;
+  const t=T[lang], element=$('message');
+  const variants=t.quips[quip?.label];
+  let detail=subtitle ? t[subtitle] : variants?.[quip.index%variants.length] || '';
+  if (points !== undefined) detail=`+${points} ${t.pts} • ${detail}`;
+  element.textContent=t[title];
+  if (detail) {
+    const small=document.createElement('span');
+    small.className='smallMessage';
+    small.textContent=detail;
+    element.appendChild(small);
+  }
+}
 function hideMsg(){if(simTime>messageUntil)$('message').style.opacity=0}
 function setDiff(d){difficulty=d;Store.set('pixelJoustDifficulty',d);document.querySelectorAll('[data-diff]').forEach(b=>b.classList.toggle('active',b.dataset.diff===d))}
 
-function startGame(){audioInit();sfx('ui');portalStartRun();state='playing';paused=false;pass=1;maxPasses=5;sudden=false;suddenCount=0;scoreP=scoreE=judgeP=judgeE=0;totalHits=totalAttacks=breaks=0;P=makeFighter(true);E=makeFighter(false);$('menu').style.display='none';$('end').style.display='none';$('hud').style.display='block';$('pauseBtn').style.display='block';$('aimHelp').style.display='block';beginPass()}
-function beginPass(){runT=0;impactDone=false;postT=0;P.x=125;E.x=1075;P.aim=.48;P.aimVis=.48;E.aim=.48;E.aimVis=.48;P.shield='high';E.shield=Math.random()<.5?'high':'low';P.couched=E.couched=false;P.couchT=E.couchT=0;P.power=E.power=0;P.weaponDir=E.weaponDir=null;P.lastWeaponDir=E.lastWeaponDir=null;P.broken=E.broken=false;P.lanceIntegrity=E.lanceIntegrity=100;P.recoil=E.recoil=0;P.fall=E.fall=0;P.fallRot=E.fallRot=0;E.aiTarget=Math.random()<.5?.30:.69;E.aiGuard=Math.random()<.5?'high':'low';E.aiThink=DIF[difficulty].react;E.aiCommit=rnd(.75,1.28);E.aiFeintDone=false;particles.length=0;showMsg(T[lang].ready,T[lang].readSub,1.2);updateHUD()}
-function endGame(playerWon){portalPauseTime();portalSessionActive=false;state='end';$('hud').style.display='none';$('pauseBtn').style.display='none';$('aimHelp').style.display='none';$('end').style.display='grid';let t=T[lang];$('endTitle').textContent=playerWon?t.victory:t.defeat;$('endSub').textContent=playerWon?t.endWin:t.endLose;let acc=totalAttacks?Math.round(totalHits/totalAttacks*100):0;let best=+Store.get('pixelJoustHighScore')||0;if(scoreP>best){best=scoreP;Store.set('pixelJoustHighScore',String(best))}$('summaryStats').innerHTML=`<div class="stat"><b>${scoreP}</b>${t.pts}</div><div class="stat"><b>${best}</b>${t.best}</div><div class="stat"><b>${acc}%</b>${t.acc}</div><div class="stat"><b>${breaks}</b>${t.breaks}</div><div class="stat"><b>${pass}</b>${t.passes}</div><div class="stat"><b>${Math.round(P.balance)}</b>BAL</div>`;sfx(playerWon?'win':'lose');if(playerWon)for(let i=0;i<90;i++)confetti.push({x:rnd(0,W),y:rnd(-400,-20),vx:rnd(-45,45),vy:rnd(80,180),r:rnd(0,6),life:rnd(2,5),c:['#f2c14e','#d7deea','#7fb3ff','#cf8e3b'][i%4]});if(PREVIEW)setTimeout(()=>{if(state==='end')startGame()},900)}
+function startGame(){audioInit();sfx('ui');portalStartRun();state='playing';paused=false;updatePauseLabel();pass=1;maxPasses=5;sudden=false;suddenCount=0;scoreP=scoreE=judgeP=judgeE=0;totalHits=totalAttacks=breaks=0;P=makeFighter(true);E=makeFighter(false);$('menu').style.display='none';$('end').style.display='none';$('hud').style.display='block';$('pauseBtn').style.display='block';$('aimHelp').style.display='block';beginPass()}
+function beginPass(){runT=0;impactDone=false;postT=0;P.x=125;E.x=1075;P.aim=.48;P.aimVis=.48;E.aim=.48;E.aimVis=.48;P.shield='high';E.shield=Math.random()<.5?'high':'low';P.couched=E.couched=false;P.couchT=E.couchT=0;P.power=E.power=0;P.weaponDir=E.weaponDir=null;P.lastWeaponDir=E.lastWeaponDir=null;P.broken=E.broken=false;P.lanceIntegrity=E.lanceIntegrity=100;P.recoil=E.recoil=0;P.fall=E.fall=0;P.fallRot=E.fallRot=0;E.aiTarget=Math.random()<.5?.30:.69;E.aiGuard=Math.random()<.5?'high':'low';E.aiThink=DIF[difficulty].react;E.aiCommit=rnd(.75,1.28);E.aiFeintDone=false;particles.length=0;showMsg({title:'ready',subtitle:'readSub'},1.2);updateHUD()}
+function endGame(playerWon){portalPauseTime();portalSessionActive=false;state='end';$('hud').style.display='none';$('pauseBtn').style.display='none';$('aimHelp').style.display='none';$('end').style.display='grid';let best=+Store.get('pixelJoustHighScore')||0;
+  if(scoreP>best){best=scoreP;Store.set('pixelJoustHighScore',String(best));}
+  result={playerWon,best};
+  renderResult();
+  sfx(playerWon?'win':'lose');if(playerWon)for(let i=0;i<90;i++)confetti.push({x:rnd(0,W),y:rnd(-400,-20),vx:rnd(-45,45),vy:rnd(80,180),r:rnd(0,6),life:rnd(2,5),c:['#f2c14e','#d7deea','#7fb3ff','#cf8e3b'][i%4]});if(PREVIEW)setTimeout(()=>{if(state==='end')startGame()},900)}
+function renderResult(){
+  const t=T[lang], {playerWon,best}=result;
+  $('endTitle').textContent=playerWon?t.victory:t.defeat;
+  $('endSub').textContent=playerWon?t.endWin:t.endLose;
+  const accuracy=totalAttacks?Math.round(totalHits/totalAttacks*100):0;
+  const stats=[[scoreP,t.pts],[best,t.best],[`${accuracy}%`,t.acc],[breaks,t.breaks],
+    [pass,t.passes],[Math.round(P.balance),t.balance]];
+  $('summaryStats').innerHTML=stats.map(([value,label])=>`<div class="stat"><b>${value}</b>${label}</div>`).join('');
+}
 
 function setWeaponDirection(f,dir){
  let target=dir==='high'?.30:.69;
@@ -127,14 +319,28 @@ function attack(att,def){let power=att.power,quality=clamp(power*.82+(1-Math.abs
  let c=contacts[0],pts=0,bal=0,broke=false,label='hit';if(c.type==='shield'){let y=seg.y1+(seg.y2-seg.y1)*c.t,edge=Math.abs(y-m.shield.cy);if(edge>23){label='glance';pts=1;bal=5+power*10}else{label='block';bal=4+power*12}if(power>.92&&quality>.82&&Math.random()<.12){broke=true;bal+=8}}
  else{let mult=c.type==='helm'?1.22:c.type==='chest'?1:.82,base=c.type==='helm'?3:c.type==='chest'?2:1;pts=base;bal=(17+power*25)*mult;if(power>.90&&quality>.86){label='perfect';pts+=1;bal+=11}if(power>.96&&quality>.90&&Math.random()<.10){broke=true;bal+=6}}
  return{pts,bal,broke,label,quality,zone:c.type,contact:{x:lerp(seg.x1,seg.x2,c.t),y:lerp(seg.y1,seg.y2,c.t)}}}
-function combatQuip(r){let pt=lang==='pt';let q={miss:pt?['A plateia viu. Infelizmente.','Golpe destinado ao Reino de Nárnia.','O ar foi severamente atingido.']:['The crowd saw that. Sadly.','A decisive blow against the atmosphere.','Excellent strike on absolutely nobody.'],block:pt?['Escudo: 1. Ortodontista: 0.','Metal na frente do rosto: tecnologia comprovada.','O escudeiro pede adicional de insalubridade.']:['Shield: 1. Dentist: 0.','Metal in front of face: proven technology.','The squire requests hazard pay.'],glance:pt?['Foi por um fio. Um fio de aço.','Quase. O “quase” fez barulho.']:['Close. Very metallic close.','Almost counts for dramatic purposes.'],hit:pt?['A armadura abriu um chamado no suporte.','Isso vai aparecer na avaliação de desempenho.']:['The armor just filed a support ticket.','That will be in the performance review.'],perfect:pt?['O ferreiro sentiu uma perturbação na Forja.','Precisão cirúrgica. Cirurgia não recomendada.']:['Somewhere, a blacksmith felt a disturbance.','Surgical precision. Surgery not advised.']}[r.label]||[];return q.length?q[Math.floor(Math.random()*q.length)]:''}
-function resolveImpact(){impactDone=true;totalAttacks++;let pr=attack(P,E),er=attack(E,P);if(pr.label!=='miss')totalHits++;if(pr.broke)breaks++;P.lanceIntegrity=pr.broke?0:Math.max(20,100-pr.bal*1.2);E.lanceIntegrity=er.broke?0:Math.max(20,100-er.bal*1.2);P.broken=pr.broke;E.broken=er.broke;E.balance=clamp(E.balance-pr.bal,0,100);P.balance=clamp(P.balance-er.bal,0,100);scoreP+=pr.pts;scoreE+=er.pts;judgeP+=pr.quality+(pr.label!=='miss'?.35:0)+pr.pts*.45;judgeE+=er.quality+(er.label!=='miss'?.35:0)+er.pts*.45;P.recoil=er.bal*.15;E.recoil=pr.bal*.15;flash=1;shakeTimer=.25;let cp=pr.contact||er.contact||{x:(P.x+E.x)/2,y:450};spawnImpact(cp.x,cp.y,pr.broke||er.broke?34:22,pr.broke||er.broke);let t=T[lang],label=t.impact,sub=combatQuip(pr);if(P.balance<=0||E.balance<=0){let pDown=P.balance<=0,eDown=E.balance<=0;if(pDown&&!eDown){P.fall=1;label=t.dismount;sub=lang==='pt'?'Você caiu. O chão agradece a preferência.':'You fell. The ground appreciates your business.'}else if(eDown&&!pDown){E.fall=1;label=t.dismount;sub=lang==='pt'?'Rival no chão. A gravidade marca +1.':'Rival down. Gravity scores +1.'}else{P.fall=E.fall=1;label=t.impact;sub=lang==='pt'?'Duplo desmonte. O cavalo de ambos pediu demissão.':'Double dismount. Both horses resign.'}}else if(pr.broke){label=t.break;sub=lang==='pt'?'Garantia não cobre cavaleiros.':"Warranty does not cover knights."}else if(pr.label==='perfect'){label=t.perfect;sub=`+${pr.pts} ${t.pts} • ${sub}`}else if(pr.label==='hit'){label=t.clean;sub=`+${pr.pts} ${t.pts} • ${sub}`}else if(pr.label==='glance'){label=t.glance;sub=`+${pr.pts} ${t.pts} • ${sub}`}else if(pr.label==='block'){label=t.blocked}else label=t.miss;
- showMsg(label,sub,1.25);if(pr.broke||er.broke)sfx('break');else if(pr.label==='block'||pr.label==='glance'||er.label==='block'||er.label==='glance')sfx('block');else if(pr.label==='miss'&&er.label==='miss')sfx('swish');else sfx('hit');sfx('cheer');updateHUD();postT=0}
+
+function resolveImpact(){impactDone=true;totalAttacks++;let pr=attack(P,E),er=attack(E,P);if(pr.label!=='miss')totalHits++;if(pr.broke)breaks++;P.lanceIntegrity=pr.broke?0:Math.max(20,100-pr.bal*1.2);E.lanceIntegrity=er.broke?0:Math.max(20,100-er.bal*1.2);P.broken=pr.broke;E.broken=er.broke;E.balance=clamp(E.balance-pr.bal,0,100);P.balance=clamp(P.balance-er.bal,0,100);scoreP+=pr.pts;scoreE+=er.pts;judgeP+=pr.quality+(pr.label!=='miss'?.35:0)+pr.pts*.45;judgeE+=er.quality+(er.label!=='miss'?.35:0)+er.pts*.45;P.recoil=er.bal*.15;E.recoil=pr.bal*.15;flash=1;shakeTimer=.25;let cp=pr.contact||er.contact||{x:(P.x+E.x)/2,y:450};spawnImpact(cp.x,cp.y,pr.broke||er.broke?34:22,pr.broke||er.broke);
+  const quip={label:pr.label,index:Math.floor(Math.random()*T.en.quips[pr.label].length)};
+  let message={title:'impact',quip};
+  if(P.balance<=0||E.balance<=0){
+    const pDown=P.balance<=0,eDown=E.balance<=0;
+    if(pDown&&!eDown){P.fall=1;message={title:'dismount',subtitle:'fell'};}
+    else if(eDown&&!pDown){E.fall=1;message={title:'dismount',subtitle:'rivalFell'};}
+    else{P.fall=E.fall=1;message={title:'impact',subtitle:'doubleFall'};}
+  }else if(pr.broke){
+    message={title:'break',subtitle:'warranty'};
+  }else if(['perfect','hit','glance'].includes(pr.label)){
+    message={title:pr.label==='hit'?'clean':pr.label,quip,points:pr.pts};
+  }else{
+    message={title:pr.label==='block'?'blocked':'miss',quip};
+  }
+ showMsg(message,1.25);if(pr.broke||er.broke)sfx('break');else if(pr.label==='block'||pr.label==='glance'||er.label==='block'||er.label==='glance')sfx('block');else if(pr.label==='miss'&&er.label==='miss')sfx('swish');else sfx('hit');sfx('cheer');updateHUD();postT=0}
 function postImpact(dt){postT+=dt;P.x+=195*dt;E.x-=195*dt;P.recoil*=Math.pow(.05,dt);E.recoil*=Math.pow(.05,dt);if(P.fall)P.fallRot=clamp(P.fallRot+dt*105,0,88);if(E.fall)E.fallRot=clamp(E.fallRot-dt*105,-88,0);if(postT>1.7){if(P.balance<=0||E.balance<=0){if(P.balance===E.balance){scoreP===scoreE?beginSudden():endGame(scoreP>scoreE)}else endGame(E.balance<=0&&P.balance>0);return}
  if(sudden){if(scoreP!==scoreE){endGame(scoreP>scoreE);return}if(suddenCount>=3){if(Math.abs(P.balance-E.balance)>.5)endGame(P.balance>E.balance);else endGame(judgeP>=judgeE);return}beginSudden();return}
  if(pass>=maxPasses){if(scoreP===scoreE)beginSudden();else endGame(scoreP>scoreE);return}
  pass++;P.balance=clamp(P.balance+12,0,100);E.balance=clamp(E.balance+12,0,100);beginPass()}}
-function beginSudden(){sudden=true;suddenCount++;pass++;postT=-999;P.balance=clamp(P.balance+18,1,100);E.balance=clamp(E.balance+18,1,100);showMsg(T[lang].draw,'',1.3);setTimeout(()=>{if(state==='playing')beginPass()},750)}
+function beginSudden(){sudden=true;suddenCount++;pass++;postT=-999;P.balance=clamp(P.balance+18,1,100);E.balance=clamp(E.balance+18,1,100);showMsg({title:'draw'},1.3);setTimeout(()=>{if(state==='playing')beginPass()},750)}
 
 function spawnImpact(x,y,n,big){for(let i=0;i<n;i++){let a=rnd(0,Math.PI*2),sp=rnd(big?100:70,big?420:260);particles.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-rnd(20,160),g:420,life:rnd(.35,.9),size:rnd(2,big?10:7),kind:i%4===0?'wood':i%5===0?'metal':'spark',rot:rnd(0,6)})}}
 function updateParticles(dt){for(let p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=p.g*dt;p.life-=dt;p.rot+=dt*8}particles=particles.filter(p=>p.life>0);for(let q of confetti){q.x+=q.vx*dt;q.y+=q.vy*dt;q.vy+=70*dt;q.r+=dt*4;q.life-=dt}confetti=confetti.filter(q=>q.life>0&&q.y<H+30)}
@@ -176,10 +382,14 @@ function tick(ts){requestAnimationFrame(tick);let dt=Math.min(.033,(ts-last)/100
 requestAnimationFrame(tick);
 
 // -------- input --------
-window.addEventListener('keydown',e=>{if(['KeyW','KeyS','KeyN','KeyM','Space','Enter','KeyR','ArrowUp','ArrowDown'].includes(e.code))e.preventDefault();if(state==='end'&&['Enter','Space','KeyR'].includes(e.code)){startGame();return}if(state==='menu'&&e.code==='Enter'){startGame();return}if(e.code==='KeyP'||e.code==='Escape'){if(state==='playing')togglePause();return}keys[e.code]=true;if(state==='playing'&&e.code==='KeyW')P.shield='high';if(state==='playing'&&e.code==='KeyS')P.shield='low'});window.addEventListener('keyup',e=>{keys[e.code]=false});
+window.addEventListener('keydown',e=>{if(e.target===languageSelect)return;if(['KeyW','KeyS','KeyN','KeyM','Space','Enter','KeyR','ArrowUp','ArrowDown'].includes(e.code))e.preventDefault();if(state==='end'&&['Enter','Space','KeyR'].includes(e.code)){startGame();return}if(state==='menu'&&e.code==='Enter'){startGame();return}if(e.code==='KeyP'||e.code==='Escape'){if(state==='playing')togglePause();return}keys[e.code]=true;if(state==='playing'&&e.code==='KeyW')P.shield='high';if(state==='playing'&&e.code==='KeyS')P.shield='low'});window.addEventListener('keyup',e=>{keys[e.code]=false});
 pointerButtons.forEach(b=>{let code=b.dataset.key;const on=e=>{e.preventDefault();keys[code]=true;b.classList.add('on')},off=e=>{e.preventDefault();keys[code]=false;b.classList.remove('on')};b.addEventListener('pointerdown',on);b.addEventListener('pointerup',off);b.addEventListener('pointercancel',off);b.addEventListener('pointerleave',off)});
-function togglePause(){paused=!paused;if(paused)portalPauseTime();else portalResumeTime();sfx('ui')}
-$('playBtn').onclick=startGame;$('againBtn').onclick=startGame;$('menuBtn').onclick=()=>{portalPauseTime();portalSessionActive=false;sfx('ui');state='menu';$('end').style.display='none';$('menu').style.display='grid';confetti.length=0};$('hallBtn').onclick=leaveToHall;$('fsBtn').onclick=toggleFullscreen;$('pauseBtn').onclick=togglePause;$('soundBtn').onclick=()=>{audioInit();muted=!muted;if(master)master.gain.value=muted?0:.7;setLang()};$('langBtn').onclick=()=>{lang=lang==='pt'?'en':'pt';Store.set('pixelJoustLang',lang);setLang()};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{sfx('ui');setDiff(b.dataset.diff)});
+function togglePause(){paused=!paused;updatePauseLabel();if(paused)portalPauseTime();else portalResumeTime();sfx('ui')}
+$('playBtn').onclick=startGame;$('againBtn').onclick=startGame;$('menuBtn').onclick=()=>{portalPauseTime();portalSessionActive=false;sfx('ui');state='menu';$('end').style.display='none';$('menu').style.display='grid';confetti.length=0};$('hallBtn').onclick=leaveToHall;$('fsBtn').onclick=toggleFullscreen;$('pauseBtn').onclick=togglePause;$('soundBtn').onclick=()=>{audioInit();muted=!muted;if(master)master.gain.value=muted?0:.7;setLang()};languageSelect.onchange=()=>{
+  lang=normalizeLanguage(languageSelect.value)||'pt';
+  Store.set('pixelJoustLang',lang);
+  setLang();
+};document.querySelectorAll('[data-diff]').forEach(b=>b.onclick=()=>{sfx('ui');setDiff(b.dataset.diff)});
 setDiff(difficulty);setLang();if(PREVIEW){muted=true;if(master)master.gain.value=0;setLang();setTimeout(startGame,50)}
 })();
 </script>
